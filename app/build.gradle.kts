@@ -12,8 +12,8 @@ android {
         minSdk = 23
         targetSdk = 36
         // Last published version was 5 / "5.0" (Aug 2018)
-        versionCode = 6
-        versionName = "6.0"
+        versionCode = 7
+        versionName = "7.0"
     }
 
     buildTypes {

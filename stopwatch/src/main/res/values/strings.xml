@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Stopwatch with Milliseconds</string>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ADMOB_APP_ID</string>
+    <string name="banner_id" translatable="false">BANNER_ID</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="lap">Lap</string>
+    <string name="reset">Reset</string>
+</resources>

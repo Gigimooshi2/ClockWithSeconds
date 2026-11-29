@@ -1,5 +1,8 @@
-name: Build release bundle
-on: workflow_dispatch
+name: Build release bundles
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -9,6 +12,12 @@ jobs:
         with: { distribution: temurin, java-version: "17" }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: "8.14.3" }
-      - run: gradle :app:bundleRelease
+      - run: gradle :app:bundleRelease :stopwatch:bundleRelease :timer:bundleRelease :analogclock:bundleRelease
       - uses: actions/upload-artifact@v4
-        with: { name: app-release-unsigned, path: app/build/outputs/bundle/release/*.aab }
+        with:
+          name: suit-apps-unsigned
+          path: |
+            app/build/outputs/bundle/release/*.aab
+            stopwatch/build/outputs/bundle/release/*.aab
+            timer/build/outputs/bundle/release/*.aab
+            analogclock/build/outputs/bundle/release/*.aab

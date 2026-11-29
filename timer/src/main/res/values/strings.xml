@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Timer with Seconds</string>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ADMOB_APP_ID</string>
+    <string name="banner_id" translatable="false">BANNER_ID</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="reset">Reset</string>
+    <string name="stop_alarm">Stop alarm</string>
+</resources>

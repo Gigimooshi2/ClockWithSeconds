@@ -17,6 +17,16 @@
         android:textSize="50sp"
         android:textStyle="bold" />
 
+    <TextView
+        android:id="@+id/hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textClock"
+        android:gravity="center"
+        android:text="@string/tap_hint"
+        android:textSize="14sp"
+        android:alpha="0.6" />
+
     <com.google.android.gms.ads.AdView
         android:id="@+id/adView"
         android:layout_width="wrap_content"

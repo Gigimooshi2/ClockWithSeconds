@@ -1,0 +1,64 @@
+package com.suit.analogclockwithseconds;
+
+import android.content.SharedPreferences;
+import android.os.Bundle;
+import android.view.View;
+
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
+
+import com.google.android.gms.ads.AdRequest;
+import com.google.android.gms.ads.AdView;
+import com.google.android.gms.ads.MobileAds;
+
+public class MainActivity extends AppCompatActivity {
+
+    private AdView adView;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.main_activity);
+
+        View root = findViewById(R.id.root);
+        ViewCompat.setOnApplyWindowInsetsListener(root, (v, insets) -> {
+            Insets bars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(bars.left, bars.top, bars.right, bars.bottom);
+            return insets;
+        });
+
+        // Tap the clock to show or hide the digital time underneath; the choice is remembered.
+        View digital = findViewById(R.id.digital);
+        SharedPreferences prefs = getPreferences(MODE_PRIVATE);
+        digital.setVisibility(prefs.getBoolean("digital", true) ? View.VISIBLE : View.INVISIBLE);
+        findViewById(R.id.clock).setOnClickListener(v -> {
+            boolean show = digital.getVisibility() != View.VISIBLE;
+            digital.setVisibility(show ? View.VISIBLE : View.INVISIBLE);
+            prefs.edit().putBoolean("digital", show).apply();
+        });
+
+        adView = findViewById(R.id.adView);
+        new Thread(() -> MobileAds.initialize(this, status -> {})).start();
+        adView.loadAd(new AdRequest.Builder().build());
+    }
+
+    @Override
+    protected void onPause() {
+        if (adView != null) adView.pause();
+        super.onPause();
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (adView != null) adView.resume();
+    }
+
+    @Override
+    protected void onDestroy() {
+        if (adView != null) adView.destroy();
+        super.onDestroy();
+    }
+}

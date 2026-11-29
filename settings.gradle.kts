@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "ClockWithSeconds"
-include(":app")
+include(":app", ":stopwatch", ":timer", ":analogclock")

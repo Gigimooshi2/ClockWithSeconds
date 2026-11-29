@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">Basic Clock With Seconds</string>
+    <string name="app_name">Clock with Seconds</string>
+    <string name="tap_hint">Tap the clock to switch 12h / 24h</string>
 </resources>

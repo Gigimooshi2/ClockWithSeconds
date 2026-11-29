@@ -1,7 +1,9 @@
 package com.ClockwithSeconds.gigim.basicclockwithseconds;
 
+import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.view.View;
+import android.widget.TextClock;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -29,10 +31,26 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
+        // Tap the clock to switch between 12-hour and 24-hour time; the choice is remembered.
+        TextClock clock = findViewById(R.id.textClock);
+        SharedPreferences prefs = getSharedPreferences("clock", MODE_PRIVATE);
+        applyFormat(clock, prefs.getBoolean("is24", false));
+        clock.setOnClickListener(v -> {
+            boolean is24 = !prefs.getBoolean("is24", false);
+            prefs.edit().putBoolean("is24", is24).apply();
+            applyFormat(clock, is24);
+        });
+
         mAdView = findViewById(R.id.adView);
         new Thread(() -> MobileAds.initialize(this, status -> {})).start();
         AdRequest adRequest = new AdRequest.Builder().build();
         mAdView.loadAd(adRequest);
+    }
+
+    private static void applyFormat(TextClock clock, boolean is24) {
+        String format = is24 ? "HH:mm:ss" : "hh:mm:ss a";
+        clock.setFormat12Hour(format);
+        clock.setFormat24Hour(format);
     }
 
     @Override
