@@ -3,4 +3,12 @@
     <!-- AdMob IDs in the talieveandgigi AdMob account -->
     <string name="admob_app_id" translatable="false">ADMOB_APP_ID</string>
     <string name="banner_id" translatable="false">BANNER_ID</string>
+    <string name="hint">Tap the top clock for 12h / 24h · Long-press a city to remove it</string>
+    <string name="add_city">+ Add city</string>
+    <string name="remove">Remove</string>
+    <string name="remove_q">Remove %1$s?</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="same_time">same time</string>
 </resources>

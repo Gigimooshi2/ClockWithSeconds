@@ -3,4 +3,15 @@
     <!-- AdMob IDs in the talieveandgigi AdMob account -->
     <string name="admob_app_id" translatable="false">ADMOB_APP_ID</string>
     <string name="banner_id" translatable="false">BANNER_ID</string>
+    <string name="tap_a_side">Tap a side to test your speakers or headphones</string>
+    <string name="left">Left</string>
+    <string name="right">Right</string>
+    <string name="both">Both</string>
+    <string name="sweep">Sweep left ↔ right</string>
+    <string name="tone">Tone: %1$d Hz</string>
+    <string name="note">Start at a low volume. Headphones: the sound should come only from the side you tap.</string>
+    <string name="playing_left">Playing LEFT</string>
+    <string name="playing_right">Playing RIGHT</string>
+    <string name="playing_both">Playing BOTH</string>
+    <string name="playing_sweep">Sweeping left → right → left</string>
 </resources>
