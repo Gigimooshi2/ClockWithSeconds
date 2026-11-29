@@ -44,6 +44,20 @@ for attr in ('text','content-desc'):
 PY
 }
 tap_any() { local xy; xy=$(xy_of "$1"); if [ -n "$xy" ]; then adb shell input tap $xy; else echo "  (could not find '$1')" >> $REPORT; fi; }
+tap_id() {  # tap a view by its resource id (e.g. tsInput)
+  adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
+  adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1
+  local xy
+  xy=$(python3 - "$1" <<'PY'
+import re,sys
+want=':id/'+sys.argv[1]; x=open('/tmp/ui.xml',encoding='utf-8').read()
+for m in re.finditer(r'<node [^>]*?resource-id="([^"]*)"[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x):
+    if m.group(1).endswith(want):
+        a,b,c,d=map(int,m.group(2,3,4,5)); print((a+c)//2,(b+d)//2); break
+PY
+)
+  if [ -n "$xy" ]; then adb shell input tap $xy; else echo "  (could not find id '$1')" >> $REPORT; fi
+}
 dark() { adb shell cmd uimode night "$1" >/dev/null 2>&1; sleep 2; }
 
 center_tap() { adb shell input tap 540 700; }
@@ -107,6 +121,27 @@ M=speakertest; P=com.suit.speakertestleftright
 run_app $M $P; tap_text left; sleep 1; shot speaker_1; tap_text right; sleep 1; shot speaker_2_right; tap_text "sweep left ↔ right"; sleep 1; shot speaker_3_sweep
 dark yes; sleep 2; tap_text both; sleep 1; shot speaker_4_dark; dark no; check $M $P
 
+M=unixtime; P=com.suit.unixtimestampconverter
+run_app $M $P; shot unix_1; tap_text now; sleep 1; adb shell input keyevent 4; sleep 1; shot unix_2_converted
+adb shell input swipe 540 1400 540 600 300; sleep 1; shot unix_3_date; dark yes; sleep 2; shot unix_4_dark; dark no; check $M $P
+
+M=militarytime; P=com.suit.militarytimeconverter
+run_app $M $P; shot military_1; tap_id militaryInput; adb shell input text 1945; sleep 1; adb shell input keyevent 4; sleep 1; shot military_2_converted
+adb shell input swipe 540 1500 540 300 300; sleep 1; shot military_3_chart; dark yes; sleep 2; shot military_4_dark; dark no; check $M $P
+
+M=bigcalc; P=com.suit.bigbuttoncalculator
+run_app $M $P; shot calc_1; for k in b1 b2 b5 b0 bMul b3 bEq; do tap_id $k; sleep 0.4; done; sleep 1; shot calc_2_result
+for k in bClear b8 bDiv b0 bEq; do tap_id $k; sleep 0.4; done; sleep 1; shot calc_3_divzero
+for k in bClear b2 b0 b0 bAdd b1 b5 bPercent; do tap_id $k; sleep 0.4; done; dark yes; sleep 2; shot calc_4_dark; dark no; check $M $P
+
+M=teethtimer; P=com.suit.teethbrushingtimer
+run_app $M $P; shot teeth_1; tap_id start; sleep 5; shot teeth_2_running; sleep 28; shot teeth_3_zone2; tap_id start; sleep 1
+dark yes; sleep 2; shot teeth_4_dark; dark no; tap_id reset; check $M $P
+
+M=daysbetween; P=com.suit.daysbetweendates
+run_app $M $P; shot days_1; tap_id includeEnd; sleep 1; tap_id addDays; adb shell input text 100; sleep 1; adb shell input keyevent 4; sleep 1; shot days_2_add
+tap_id label; adb shell input text Vacation; adb shell input keyevent 4; sleep 1; shot days_3_label; dark yes; sleep 2; shot days_4_dark; dark no; check $M $P
+
 # ---- Widgets: use each app's "Add widget to home screen" menu option, then photograph the home screen ----
 echo "== widgets" >> $REPORT
 add_widget() {  # module package
@@ -135,6 +170,15 @@ add_widget speakertest com.suit.speakertestleftright
 adb shell input keyevent KEYCODE_HOME; sleep 3; shot widgets_home_2
 adb shell input swipe 900 1000 150 1000 300; sleep 2; shot widgets_home_3
 adb shell input swipe 900 1000 150 1000 300; sleep 2; shot widgets_home_4
+add_widget flipclock com.suit.flipclockwithseconds
+add_widget moonphase com.suit.moonphasetoday
+add_widget unixtime com.suit.unixtimestampconverter
+add_widget militarytime com.suit.militarytimeconverter
+add_widget bigcalc com.suit.bigbuttoncalculator
+add_widget teethtimer com.suit.teethbrushingtimer
+add_widget daysbetween com.suit.daysbetweendates
+adb shell input keyevent KEYCODE_HOME; sleep 3; shot widgets_home_5
+for i in 6 7 8 9; do adb shell input swipe 900 1000 150 1000 300; sleep 2; shot widgets_home_$i; done
 
 cat $REPORT
 if grep -q -E "CRASH|NOT RUNNING" $REPORT; then echo "Some apps crashed"; exit 1; fi

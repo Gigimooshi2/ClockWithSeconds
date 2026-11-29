@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Unix Timestamp Converter</string>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="now_title">Current Unix time (seconds)</string>
+    <string name="millis_value">%1$d ms</string>
+    <string name="copy_seconds">Copy seconds</string>
+    <string name="copy_millis">Copy ms</string>
+    <string name="ts_to_date">Timestamp → date</string>
+    <string name="ts_input_hint">Paste a timestamp</string>
+    <string name="now">Now</string>
+    <string name="ts_hint">Type or paste a timestamp in seconds, milliseconds or microseconds. The unit is detected from its length.</string>
+    <string name="ts_invalid">That doesn\'t look like a whole number.</string>
+    <string name="unit_sec">seconds</string>
+    <string name="unit_milli">milliseconds</string>
+    <string name="unit_micro">microseconds</string>
+    <string name="ts_result">Read as %1$s\n\nUTC:  %2$s\nLocal:  %3$s\nISO 8601:  %4$s\nRelative:  %5$s</string>
+    <string name="date_to_ts">Date → timestamp</string>
+    <string name="pick_date">Pick date</string>
+    <string name="pick_time">Pick time</string>
+    <string name="treat_as_utc">The date and time are in UTC</string>
+    <string name="picked">%1$s (%2$s)</string>
+    <string name="result_seconds">%1$d</string>
+    <string name="result_millis">%1$d ms</string>
+    <string name="tap_to_copy">Tap a result to copy it.</string>
+    <string name="copied">Copied %1$s</string>
+    <string name="widget_title">Unix time · tap number to copy</string>
+    <string name="widget_hint">tap to refresh &amp; copy</string>
+    <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Current Unix timestamp, copied with one tap</string>
+    <string name="add_widget">Add widget to home screen</string>
+</resources>

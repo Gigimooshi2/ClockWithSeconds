@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Big Button Calculator</string>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="copied">Copied</string>
+    <string name="widget_title">Calculator</string>
+    <string name="widget_tap">Tap to calculate</string>
+    <string name="widget_last">Last: %1$s</string>
+    <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Open the big-button calculator in one tap</string>
+    <string name="add_widget">Add widget to home screen</string>
+</resources>

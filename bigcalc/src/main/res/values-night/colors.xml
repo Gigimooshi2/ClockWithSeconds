@@ -1,0 +1,7 @@
+<resources>
+    <color name="keyDigit">#37474F</color>
+    <color name="keyDigitPressed">#455A64</color>
+    <color name="keyFn">#546E7A</color>
+    <color name="keyFnPressed">#607D8B</color>
+    <color name="keyText">#FFFFFF</color>
+</resources>

@@ -12,7 +12,7 @@ jobs:
         with: { distribution: temurin, java-version: "17" }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: "8.14.3" }
-      - run: gradle :app:bundleRelease :stopwatch:bundleRelease :timer:bundleRelease :analogclock:bundleRelease :worldclock:bundleRelease :flipclock:bundleRelease :hebrewdate:bundleRelease :moonphase:bundleRelease :speakertest:bundleRelease
+      - run: gradle :app:bundleRelease :stopwatch:bundleRelease :timer:bundleRelease :analogclock:bundleRelease :worldclock:bundleRelease :flipclock:bundleRelease :hebrewdate:bundleRelease :moonphase:bundleRelease :speakertest:bundleRelease :unixtime:bundleRelease :militarytime:bundleRelease :bigcalc:bundleRelease :teethtimer:bundleRelease :daysbetween:bundleRelease
       - uses: actions/upload-artifact@v4
         with:
           name: suit-apps-unsigned
@@ -26,6 +26,11 @@ jobs:
             hebrewdate/build/outputs/bundle/release/*.aab
             moonphase/build/outputs/bundle/release/*.aab
             speakertest/build/outputs/bundle/release/*.aab
+            unixtime/build/outputs/bundle/release/*.aab
+            militarytime/build/outputs/bundle/release/*.aab
+            bigcalc/build/outputs/bundle/release/*.aab
+            teethtimer/build/outputs/bundle/release/*.aab
+            daysbetween/build/outputs/bundle/release/*.aab
       - name: Download-size report (bundletool)
         run: |
           curl -sSL -o bundletool.jar https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar

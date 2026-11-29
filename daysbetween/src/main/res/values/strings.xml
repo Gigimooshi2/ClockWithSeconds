@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Days Between Dates</string>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="from">From</string>
+    <string name="to">To</string>
+    <string name="today">Today</string>
+    <string name="swap">Swap</string>
+    <string name="include_end">Include the end date (+1 day)</string>
+    <plurals name="days">
+        <item quantity="one">%1$s day</item>
+        <item quantity="other">%1$s days</item>
+    </plurals>
+    <string name="weeks_days">= %1$s weeks and %2$d days</string>
+    <string name="ymd">= %1$d years, %2$d months and %3$d days</string>
+    <string name="business">Weekdays (Mon–Fri): %1$s</string>
+    <string name="hours_minutes">= %1$s hours = %2$s minutes</string>
+    <string name="end_before_start">(The second date is before the first.)</string>
+    <string name="add_title">Add or subtract days</string>
+    <string name="number_of_days">Number of</string>
+    <string name="days_word">days</string>
+    <string name="add_hint">Type a number of days to see the date.</string>
+    <string name="countdown_title">Home-screen countdown</string>
+    <string name="label_hint">Name it (e.g. Vacation)</string>
+    <string name="pin_countdown">Count down to the \"To\" date</string>
+    <string name="countdown_saved">Countdown updated</string>
+    <string name="widget_today">Today: %1$s!</string>
+    <plurals name="widget_until">
+        <item quantity="one">day until %1$s</item>
+        <item quantity="other">days until %1$s</item>
+    </plurals>
+    <plurals name="widget_since">
+        <item quantity="one">day since %1$s</item>
+        <item quantity="other">days since %1$s</item>
+    </plurals>
+    <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Countdown in days to any date</string>
+    <string name="add_widget">Add widget to home screen</string>
+</resources>

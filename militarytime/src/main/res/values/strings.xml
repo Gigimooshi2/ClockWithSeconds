@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Military Time Converter</string>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="now_title">Military time now</string>
+    <string name="hours">hours</string>
+    <string name="to_military">Standard → military</string>
+    <string name="military_result">%1$s hours\n%2$s</string>
+    <string name="to_standard">Military → standard</string>
+    <string name="military_input_hint">e.g. 1435</string>
+    <string name="military_hint">Type a military time (4 digits, like 0730 or 1945).</string>
+    <string name="military_need_more">Keep typing: military time has 4 digits.</string>
+    <string name="military_invalid">Not a valid time. Hours go from 00 to 23, minutes from 00 to 59.</string>
+    <string name="standard_result">%1$s%2$s</string>
+    <string name="midnight_end">\n(2400 = midnight at the end of the day)</string>
+    <string name="chart_title">Conversion chart</string>
+    <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Military time with seconds on your home screen</string>
+    <string name="add_widget">Add widget to home screen</string>
+</resources>

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Teeth Brushing Timer</string>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="ready">Ready to brush?</string>
+    <string name="zone_top_left">Brush top left</string>
+    <string name="zone_top_right">Brush top right</string>
+    <string name="zone_bottom_right">Brush bottom right</string>
+    <string name="zone_bottom_left">Brush bottom left</string>
+    <string name="done">Great job! Sparkling teeth ✨</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="again">Brush again</string>
+    <string name="reset">Reset</string>
+    <string name="two_minutes">2 minutes</string>
+    <string name="three_minutes">3 minutes</string>
+    <string name="today_status">Today: ☀️ %1$s   🌙 %2$s   ·   🔥 %3$d-day streak</string>
+    <string name="tip">A beep and a buzz tell you when to move to the next part of your mouth. Dentists recommend brushing twice a day for two minutes.</string>
+    <string name="widget_title">🪥 Brush your teeth</string>
+    <string name="widget_start">▶ Start</string>
+    <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Start the brushing timer and see today\'s checkmarks</string>
+    <string name="add_widget">Add widget to home screen</string>
+</resources>
