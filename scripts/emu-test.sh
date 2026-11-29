@@ -107,5 +107,34 @@ M=speakertest; P=com.suit.speakertestleftright
 run_app $M $P; tap_text left; sleep 1; shot speaker_1; tap_text right; sleep 1; shot speaker_2_right; tap_text "sweep left ↔ right"; sleep 1; shot speaker_3_sweep
 dark yes; sleep 2; tap_text both; sleep 1; shot speaker_4_dark; dark no; check $M $P
 
+# ---- Widgets: use each app's "Add widget to home screen" menu option, then photograph the home screen ----
+echo "== widgets" >> $REPORT
+add_widget() {  # module package
+  adb shell monkey -p $2 -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5
+  adb shell input keyevent KEYCODE_MENU; sleep 1
+  local xy; xy=$(xy_of "add widget to home screen")
+  if [ -z "$xy" ]; then echo "  $1: no menu item" >> $REPORT; adb shell input keyevent 4; return; fi
+  adb shell input tap $xy; sleep 2
+  local ok=""
+  for label in "add to home screen" "add automatically" "add"; do
+    xy=$(xy_of "$label"); if [ -n "$xy" ]; then adb shell input tap $xy; ok=1; break; fi
+  done
+  [ -n "$ok" ] && echo "  $1: widget added" >> $REPORT || { echo "  $1: no pin dialog" >> $REPORT; shot widget_dialog_$1; }
+  sleep 2; adb shell am force-stop $2
+  if adb logcat -d -b crash | grep -q "$2"; then echo "  $1: CRASH" >> $REPORT; adb logcat -d -b crash | head -30 >> $REPORT; fi
+}
+adb logcat -c
+add_widget app com.ClockwithSeconds.gigim.basicclockwithseconds
+add_widget analogclock com.suit.analogclockwithseconds
+add_widget worldclock com.suit.worldclockwithseconds
+add_widget stopwatch com.suit.stopwatchwithmilliseconds
+adb shell input keyevent KEYCODE_HOME; sleep 3; shot widgets_home_1
+add_widget timer com.suit.timerwithseconds
+add_widget hebrewdate com.suit.hebrewdatetoday
+add_widget speakertest com.suit.speakertestleftright
+adb shell input keyevent KEYCODE_HOME; sleep 3; shot widgets_home_2
+adb shell input swipe 900 1000 150 1000 300; sleep 2; shot widgets_home_3
+adb shell input swipe 900 1000 150 1000 300; sleep 2; shot widgets_home_4
+
 cat $REPORT
 if grep -q -E "CRASH|NOT RUNNING" $REPORT; then echo "Some apps crashed"; exit 1; fi

@@ -8,6 +8,8 @@ android {
 
     defaultConfig {
         applicationId = "com.suit.worldclockwithseconds"
+        // The app is English-only: drop the 80+ translations that libraries bring along.
+        resourceConfigurations += listOf("en")
         minSdk = 23
         targetSdk = 36
         versionCode = 1
