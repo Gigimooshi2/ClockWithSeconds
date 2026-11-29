@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">World Clock with Seconds</string>
     <!-- AdMob IDs in the talieveandgigi AdMob account -->
-    <string name="admob_app_id" translatable="false">ADMOB_APP_ID</string>
-    <string name="banner_id" translatable="false">BANNER_ID</string>
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~2947257101</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/8087903147</string>
     <string name="hint">Tap the top clock for 12h / 24h · Long-press a city to remove it</string>
     <string name="add_city">+ Add city</string>
     <string name="remove">Remove</string>

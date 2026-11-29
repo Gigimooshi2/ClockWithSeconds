@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">Hebrew Date Today</string>
     <!-- AdMob IDs in the talieveandgigi AdMob account -->
-    <string name="admob_app_id" translatable="false">ADMOB_APP_ID</string>
-    <string name="banner_id" translatable="false">BANNER_ID</string>
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~5762664699</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/6967935151</string>
     <string name="today">Today</string>
     <string name="after_sunset">It\'s after sunset</string>
     <string name="sunset_note">The Hebrew day starts at sunset. Turn this on in the evening to see the date that has already begun.</string>

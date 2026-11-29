@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">Speaker Test Left Right</string>
     <!-- AdMob IDs in the talieveandgigi AdMob account -->
-    <string name="admob_app_id" translatable="false">ADMOB_APP_ID</string>
-    <string name="banner_id" translatable="false">BANNER_ID</string>
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~3270690738</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/5649442063</string>
     <string name="tap_a_side">Tap a side to test your speakers or headphones</string>
     <string name="left">Left</string>
     <string name="right">Right</string>
