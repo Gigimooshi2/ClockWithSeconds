@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">Military Time Converter</string>
     <!-- AdMob IDs in the talieveandgigi AdMob account -->
-    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
-    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~2500534541</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/3060158938</string>
     <string name="now_title">Military time now</string>
     <string name="hours">hours</string>
     <string name="to_military">Standard → military</string>

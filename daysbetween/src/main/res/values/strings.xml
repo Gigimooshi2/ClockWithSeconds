@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">Days Between Dates</string>
     <!-- AdMob IDs in the talieveandgigi AdMob account -->
-    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
-    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~5894526631</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/7561289538</string>
     <string name="from">From</string>
     <string name="to">To</string>
     <string name="today">Today</string>

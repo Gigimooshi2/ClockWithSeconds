@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">Teeth Brushing Timer</string>
     <!-- AdMob IDs in the talieveandgigi AdMob account -->
-    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
-    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~1187452877</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/1747077265</string>
     <string name="ready">Ready to brush?</string>
     <string name="zone_top_left">Brush top left</string>
     <string name="zone_top_right">Brush top right</string>
