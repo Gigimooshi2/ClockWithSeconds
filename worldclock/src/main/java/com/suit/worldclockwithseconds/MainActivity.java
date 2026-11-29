@@ -45,7 +45,7 @@ public class MainActivity extends AppCompatActivity {
             "Toronto|America/Toronto", "Vancouver|America/Vancouver", "Vienna|Europe/Vienna", "Warsaw|Europe/Warsaw",
             "Zurich|Europe/Zurich", "UTC|UTC"
     };
-    private static final String DEFAULT_CITIES =
+    static final String DEFAULT_CITIES =
             "New York|America/New_York;London|Europe/London;Paris|Europe/Paris;Dubai|Asia/Dubai;Tokyo|Asia/Tokyo;Sydney|Australia/Sydney";
 
     private AdView adView;
@@ -91,6 +91,7 @@ public class MainActivity extends AppCompatActivity {
             is24 = !is24;
             prefs.edit().putBoolean("is24", is24).apply();
             refresh();
+            AppWidget.updateAll(this);
         });
         findViewById(R.id.add).setOnClickListener(v -> showAddDialog());
 
@@ -128,6 +129,7 @@ public class MainActivity extends AppCompatActivity {
 
     private void save() {
         prefs.edit().putString("cities", TextUtils.join(";", cities)).apply();
+        AppWidget.updateAll(this);
     }
 
     private void rebuildRows() {
@@ -222,21 +224,31 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private static final int MENU_PRIVACY = 1001;
+    private static final int MENU_WIDGET = 1002;
 
     @Override
     public boolean onCreateOptionsMenu(android.view.Menu menu) {
-        menu.add(0, MENU_PRIVACY, 0, R.string.privacy_settings);
+        menu.add(0, MENU_WIDGET, 0, R.string.add_widget);
+        menu.add(0, MENU_PRIVACY, 1, R.string.privacy_settings);
         return true;
     }
 
     @Override
     public boolean onPrepareOptionsMenu(android.view.Menu menu) {
         menu.findItem(MENU_PRIVACY).setVisible(AdsConsent.privacyOptionsRequired(this));
+        menu.findItem(MENU_WIDGET).setVisible(android.os.Build.VERSION.SDK_INT >= 26
+                && getSystemService(android.appwidget.AppWidgetManager.class).isRequestPinAppWidgetSupported());
         return true;
     }
 
     @Override
     public boolean onOptionsItemSelected(android.view.MenuItem item) {
+        if (item.getItemId() == MENU_WIDGET && android.os.Build.VERSION.SDK_INT >= 26) {
+            // Asks the home screen to place this app's widget (the user confirms in a system dialog).
+            getSystemService(android.appwidget.AppWidgetManager.class).requestPinAppWidget(
+                    new android.content.ComponentName(this, AppWidget.class), null, null);
+            return true;
+        }
         if (item.getItemId() == MENU_PRIVACY) {
             AdsConsent.showPrivacyOptions(this);
             return true;

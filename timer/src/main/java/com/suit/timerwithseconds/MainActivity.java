@@ -94,9 +94,30 @@ public class MainActivity extends AppCompatActivity {
             }
         });
         reset.setOnClickListener(v -> resetToIdle());
+        handleWidgetIntent(getIntent());
 
         adView = findViewById(R.id.adView);
         AdsConsent.start(this, adView, null);
+    }
+
+    @Override
+    protected void onNewIntent(android.content.Intent intent) {
+        super.onNewIntent(intent);
+        handleWidgetIntent(intent);
+    }
+
+    /** A quick-timer button on the widget opens the app with a countdown that starts right away. */
+    private void handleWidgetIntent(android.content.Intent intent) {
+        if (intent == null) return;
+        String secs = intent.getStringExtra(AppWidget.EXTRA_START_SECONDS);
+        if (secs == null) return;
+        intent.removeExtra(AppWidget.EXTRA_START_SECONDS);
+        int total = Integer.parseInt(secs);
+        if (state != State.IDLE) resetToIdle();
+        hours.setValue(total / 3600);
+        minutes.setValue((total / 60) % 60);
+        seconds.setValue(total % 60);
+        startFromPickers();
     }
 
     private static void setupPicker(NumberPicker p, int max) {
@@ -218,21 +239,31 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private static final int MENU_PRIVACY = 1001;
+    private static final int MENU_WIDGET = 1002;
 
     @Override
     public boolean onCreateOptionsMenu(android.view.Menu menu) {
-        menu.add(0, MENU_PRIVACY, 0, R.string.privacy_settings);
+        menu.add(0, MENU_WIDGET, 0, R.string.add_widget);
+        menu.add(0, MENU_PRIVACY, 1, R.string.privacy_settings);
         return true;
     }
 
     @Override
     public boolean onPrepareOptionsMenu(android.view.Menu menu) {
         menu.findItem(MENU_PRIVACY).setVisible(AdsConsent.privacyOptionsRequired(this));
+        menu.findItem(MENU_WIDGET).setVisible(android.os.Build.VERSION.SDK_INT >= 26
+                && getSystemService(android.appwidget.AppWidgetManager.class).isRequestPinAppWidgetSupported());
         return true;
     }
 
     @Override
     public boolean onOptionsItemSelected(android.view.MenuItem item) {
+        if (item.getItemId() == MENU_WIDGET && android.os.Build.VERSION.SDK_INT >= 26) {
+            // Asks the home screen to place this app's widget (the user confirms in a system dialog).
+            getSystemService(android.appwidget.AppWidgetManager.class).requestPinAppWidget(
+                    new android.content.ComponentName(this, AppWidget.class), null, null);
+            return true;
+        }
         if (item.getItemId() == MENU_PRIVACY) {
             AdsConsent.showPrivacyOptions(this);
             return true;

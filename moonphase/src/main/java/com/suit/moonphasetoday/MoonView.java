@@ -12,15 +12,10 @@ import android.view.View;
 /** Draws the moon lit to match a phase fraction (0 = new, 0.5 = full), as seen from the northern hemisphere. */
 public class MoonView extends View {
 
-    private final Paint dark = new Paint(Paint.ANTI_ALIAS_FLAG);
-    private final Paint lit = new Paint(Paint.ANTI_ALIAS_FLAG);
-    private final Path path = new Path();
     private float phase = 0f;
 
     public MoonView(Context context, AttributeSet attrs) {
         super(context, attrs);
-        dark.setColor(Color.rgb(55, 60, 78));
-        lit.setColor(Color.rgb(245, 240, 215));
     }
 
     public void setPhase(float phase) {
@@ -30,7 +25,16 @@ public class MoonView extends View {
 
     @Override
     protected void onDraw(Canvas c) {
-        float cx = getWidth() / 2f, cy = getHeight() / 2f;
+        drawMoon(c, getWidth(), getHeight(), phase);
+    }
+
+    /** Draws the moon for a phase fraction into any canvas (also used by the home-screen widget). */
+    static void drawMoon(Canvas c, int width, int height, float phase) {
+        Paint dark = new Paint(Paint.ANTI_ALIAS_FLAG);
+        dark.setColor(Color.rgb(55, 60, 78));
+        Paint lit = new Paint(Paint.ANTI_ALIAS_FLAG);
+        lit.setColor(Color.rgb(245, 240, 215));
+        float cx = width / 2f, cy = height / 2f;
         float r = Math.min(cx, cy) * 0.9f;
         c.drawCircle(cx, cy, r, dark);
 
@@ -41,7 +45,7 @@ public class MoonView extends View {
 
         RectF circle = new RectF(cx - r, cy - r, cx + r, cy + r);
         RectF ellipse = new RectF(cx - rx, cy - r, cx + rx, cy + r);
-        path.reset();
+        Path path = new Path();
         path.moveTo(cx, cy - r);
         // Lit half of the disc: right side while waxing, left side while waning.
         path.arcTo(circle, -90, waxing ? 180 : -180);

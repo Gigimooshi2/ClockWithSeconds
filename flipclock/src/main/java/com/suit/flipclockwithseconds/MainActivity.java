@@ -61,6 +61,7 @@ public class MainActivity extends AppCompatActivity {
             is24 = !is24;
             prefs.edit().putBoolean("is24", is24).apply();
             update(false);
+            AppWidget.updateAll(this);
         });
 
         adView = findViewById(R.id.adView);

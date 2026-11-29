@@ -8,4 +8,7 @@
     <string name="sunset_note">The Hebrew day starts at sunset. Turn this on in the evening to see the date that has already begun.</string>
     <string name="convert">Convert another date</string>
     <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Today\'s Hebrew date</string>
+    <string name="widget_from_sunset">From sunset: %1$s</string>
+    <string name="add_widget">Add widget to home screen</string>
 </resources>

@@ -15,4 +15,6 @@
     <string name="playing_both">Playing BOTH</string>
     <string name="playing_sweep">Sweeping left → right → left</string>
     <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Test left, right or both speakers with one tap</string>
+    <string name="add_widget">Add widget to home screen</string>
 </resources>

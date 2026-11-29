@@ -8,4 +8,6 @@
     <string name="lap">Lap</string>
     <string name="reset">Reset</string>
     <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Start, stop and reset a stopwatch from your home screen</string>
+    <string name="add_widget">Add widget to home screen</string>
 </resources>

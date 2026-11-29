@@ -15,4 +15,7 @@
     <string name="waning_crescent">Waning Crescent</string>
     <string name="details">%1$s%% illuminated · Moon age %2$s days\nNext full moon: %3$s\nNext new moon: %4$s</string>
     <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Tonight\'s moon phase</string>
+    <string name="widget_lit">%1$s%% lit tonight</string>
+    <string name="add_widget">Add widget to home screen</string>
 </resources>

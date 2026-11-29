@@ -5,4 +5,6 @@
     <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/7760600080</string>
     <string name="tap_hint">Tap the clock to show or hide the digital time</string>
     <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Analog clock with a ticking second hand</string>
+    <string name="add_widget">Add widget to home screen</string>
 </resources>

@@ -73,7 +73,7 @@ public class MainActivity extends AppCompatActivity {
         return f < 0 ? f + 1 : f;
     }
 
-    private int phaseNameRes(double f) {
+    static int phaseNameRes(double f) {
         if (f < 0.0339 || f >= 0.9661) return R.string.new_moon;
         if (f < 0.216) return R.string.waxing_crescent;
         if (f < 0.284) return R.string.first_quarter;

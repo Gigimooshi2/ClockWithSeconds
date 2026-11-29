@@ -9,4 +9,6 @@
     <string name="reset">Reset</string>
     <string name="stop_alarm">Stop alarm</string>
     <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Start a 1, 5 or 10 minute timer with one tap</string>
+    <string name="add_widget">Add widget to home screen</string>
 </resources>

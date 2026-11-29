@@ -12,4 +12,6 @@
     <string name="yesterday">Yesterday</string>
     <string name="same_time">same time</string>
     <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Your cities and their time, with seconds</string>
+    <string name="add_widget">Add widget to home screen</string>
 </resources>

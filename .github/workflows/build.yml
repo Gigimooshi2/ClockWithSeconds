@@ -26,3 +26,16 @@ jobs:
             hebrewdate/build/outputs/bundle/release/*.aab
             moonphase/build/outputs/bundle/release/*.aab
             speakertest/build/outputs/bundle/release/*.aab
+      - name: Download-size report (bundletool)
+        run: |
+          curl -sSL -o bundletool.jar https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar
+          keytool -genkeypair -keystore size.jks -storepass android -keypass android -alias k -keyalg RSA -keysize 2048 -validity 1 -dname "CN=size" >/dev/null 2>&1
+          echo "| App | Download size (min-max, bytes) |" >> $GITHUB_STEP_SUMMARY
+          echo "|---|---|" >> $GITHUB_STEP_SUMMARY
+          for f in */build/outputs/bundle/release/*.aab; do
+            java -jar bundletool.jar build-apks --bundle="$f" --output=/tmp/x.apks --overwrite --ks=size.jks --ks-pass=pass:android --ks-key-alias=k --key-pass=pass:android
+            s=$(java -jar bundletool.jar get-size total --apks=/tmp/x.apks | tail -1)
+            echo "| $(dirname $(dirname $(dirname $(dirname $(dirname $f))))) | $s |" | tee -a $GITHUB_STEP_SUMMARY sizes.txt
+          done
+      - uses: actions/upload-artifact@v4
+        with: { name: size-report, path: sizes.txt }

@@ -57,9 +57,27 @@ public class MainActivity extends AppCompatActivity {
             @Override public void onStopTrackingTouch(SeekBar s) { }
         });
         updateFreqLabel();
+        status.post(() -> handleWidgetIntent(getIntent()));
 
         adView = findViewById(R.id.adView);
         AdsConsent.start(this, adView, null);
+    }
+
+    @Override
+    protected void onNewIntent(android.content.Intent intent) {
+        super.onNewIntent(intent);
+        handleWidgetIntent(intent);
+    }
+
+    /** The widget's L / Both / R buttons open the app and play that side straight away. */
+    private void handleWidgetIntent(android.content.Intent intent) {
+        if (intent == null) return;
+        String side = intent.getStringExtra(AppWidget.EXTRA_PLAY);
+        if (side == null) return;
+        intent.removeExtra(AppWidget.EXTRA_PLAY);
+        if ("left".equals(side)) play(1, 0, 1.5, R.string.playing_left);
+        else if ("right".equals(side)) play(0, 1, 1.5, R.string.playing_right);
+        else play(1, 1, 1.5, R.string.playing_both);
     }
 
     private void updateFreqLabel() {
@@ -146,21 +164,31 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private static final int MENU_PRIVACY = 1001;
+    private static final int MENU_WIDGET = 1002;
 
     @Override
     public boolean onCreateOptionsMenu(android.view.Menu menu) {
-        menu.add(0, MENU_PRIVACY, 0, R.string.privacy_settings);
+        menu.add(0, MENU_WIDGET, 0, R.string.add_widget);
+        menu.add(0, MENU_PRIVACY, 1, R.string.privacy_settings);
         return true;
     }
 
     @Override
     public boolean onPrepareOptionsMenu(android.view.Menu menu) {
         menu.findItem(MENU_PRIVACY).setVisible(AdsConsent.privacyOptionsRequired(this));
+        menu.findItem(MENU_WIDGET).setVisible(android.os.Build.VERSION.SDK_INT >= 26
+                && getSystemService(android.appwidget.AppWidgetManager.class).isRequestPinAppWidgetSupported());
         return true;
     }
 
     @Override
     public boolean onOptionsItemSelected(android.view.MenuItem item) {
+        if (item.getItemId() == MENU_WIDGET && android.os.Build.VERSION.SDK_INT >= 26) {
+            // Asks the home screen to place this app's widget (the user confirms in a system dialog).
+            getSystemService(android.appwidget.AppWidgetManager.class).requestPinAppWidget(
+                    new android.content.ComponentName(this, AppWidget.class), null, null);
+            return true;
+        }
         if (item.getItemId() == MENU_PRIVACY) {
             AdsConsent.showPrivacyOptions(this);
             return true;
