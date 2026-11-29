@@ -11,4 +11,5 @@
     <string name="tomorrow">Tomorrow</string>
     <string name="yesterday">Yesterday</string>
     <string name="same_time">same time</string>
+    <string name="privacy_settings">Privacy settings</string>
 </resources>

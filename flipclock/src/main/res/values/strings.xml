@@ -4,4 +4,5 @@
     <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~9409944860</string>
     <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/4583772401</string>
     <string name="hint">Tap anywhere to switch 12h / 24h · Screen stays on while open</string>
+    <string name="privacy_settings">Privacy settings</string>
 </resources>

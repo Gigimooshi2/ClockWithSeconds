@@ -64,38 +64,75 @@ public class MainActivity extends AppCompatActivity {
         });
 
         adView = findViewById(R.id.adView);
-        AdsConsent.start(this, adView);
+        AdsConsent.start(this, adView, findViewById(R.id.privacyLink));
     }
 
     private void buildDigits() {
-        float dp = getResources().getDisplayMetrics().density;
+        digitsRow.removeAllViews();
         boolean landscape = getResources().getConfiguration().orientation == Configuration.ORIENTATION_LANDSCAPE;
-        int gap = (int) (4 * dp);
-        for (int i = 0; i < 6; i++) {
-            if (i == 2 || i == 4) {
+        digitsRow.setOrientation(landscape ? LinearLayout.HORIZONTAL : LinearLayout.VERTICAL);
+        for (int i = 0; i < 6; i++) digits[i] = new FlipDigit(this);
+        // Size the cards once the space is known: one row in landscape, HH:MM over SS in portrait.
+        digitsRow.getViewTreeObserver().addOnGlobalLayoutListener(
+                new android.view.ViewTreeObserver.OnGlobalLayoutListener() {
+                    @Override
+                    public void onGlobalLayout() {
+                        if (digitsRow.getWidth() == 0) return;
+                        boolean wide = digitsRow.getWidth() > digitsRow.getHeight();
+                        if (wide != landscape && digitsRow.getHeight() > 0) return; // old size, wait for relayout
+                        digitsRow.getViewTreeObserver().removeOnGlobalLayoutListener(this);
+                        layoutCards(landscape);
+                    }
+                });
+        digitsRow.requestLayout();
+    }
+
+    private void layoutCards(boolean landscape) {
+        float dp = getResources().getDisplayMetrics().density;
+        int gap = (int) (5 * dp);
+        int w = digitsRow.getWidth() - digitsRow.getPaddingLeft() - digitsRow.getPaddingRight();
+        int h = digitsRow.getHeight();
+        int cardW, cardH;
+        if (landscape) {
+            cardW = (int) Math.min(w / 7.0f, h * 0.85f / 1.4f);
+        } else {
+            cardW = (int) Math.min(w / 4.8f, h * 0.44f / 1.4f);
+        }
+        cardH = (int) (cardW * 1.4f);
+        if (landscape) {
+            digitsRow.addView(row(0, 6, cardW, cardH, gap));
+        } else {
+            digitsRow.addView(row(0, 4, cardW, cardH, gap));
+            LinearLayout seconds = row(4, 6, cardW, cardH, gap);
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+            lp.topMargin = (int) (cardH * 0.12f);
+            digitsRow.addView(seconds, lp);
+        }
+        update(false);
+    }
+
+    /** A centered row of cards digits[from..to), with a colon between each pair. */
+    private LinearLayout row(int from, int to, int cardW, int cardH, int gap) {
+        LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        row.setGravity(Gravity.CENTER);
+        for (int i = from; i < to; i++) {
+            if (i > from && i % 2 == 0) {
                 TextView colon = new TextView(this);
                 colon.setText(":");
                 colon.setTextColor(Color.rgb(200, 200, 200));
-                colon.setTextSize(landscape ? 56 : 32);
+                colon.setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, cardH * 0.4f);
                 colon.setGravity(Gravity.CENTER);
-                digitsRow.addView(colon, new LinearLayout.LayoutParams(
+                row.addView(colon, new LinearLayout.LayoutParams(
                         LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT));
             }
-            digits[i] = new FlipDigit(this);
-            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, 0, 1);
+            if (digits[i].getParent() != null) ((android.view.ViewGroup) digits[i].getParent()).removeView(digits[i]);
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(cardW, cardH);
             lp.setMargins(gap, 0, gap, 0);
-            digitsRow.addView(digits[i], lp);
+            row.addView(digits[i], lp);
         }
-        // Cards are 1.45x taller than wide.
-        digitsRow.post(() -> {
-            int w = digits[0].getWidth();
-            int h = (int) Math.min(w * 1.45f, digitsRow.getHeight() * 0.9f);
-            for (FlipDigit d : digits) {
-                LinearLayout.LayoutParams lp = (LinearLayout.LayoutParams) d.getLayoutParams();
-                lp.height = h;
-                d.setLayoutParams(lp);
-            }
-        });
+        return row;
     }
 
     private void update(boolean animate) {
@@ -115,9 +152,7 @@ public class MainActivity extends AppCompatActivity {
     @Override
     public void onConfigurationChanged(Configuration newConfig) {
         super.onConfigurationChanged(newConfig);
-        digitsRow.removeAllViews();
         buildDigits();
-        update(false);
     }
 
     @Override

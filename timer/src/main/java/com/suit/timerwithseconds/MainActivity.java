@@ -96,7 +96,7 @@ public class MainActivity extends AppCompatActivity {
         reset.setOnClickListener(v -> resetToIdle());
 
         adView = findViewById(R.id.adView);
-        AdsConsent.start(this, adView);
+        AdsConsent.start(this, adView, null);
     }
 
     private static void setupPicker(NumberPicker p, int max) {
@@ -215,5 +215,28 @@ public class MainActivity extends AppCompatActivity {
         if (vib != null) vib.cancel();
         if (adView != null) adView.destroy();
         super.onDestroy();
+    }
+
+    private static final int MENU_PRIVACY = 1001;
+
+    @Override
+    public boolean onCreateOptionsMenu(android.view.Menu menu) {
+        menu.add(0, MENU_PRIVACY, 0, R.string.privacy_settings);
+        return true;
+    }
+
+    @Override
+    public boolean onPrepareOptionsMenu(android.view.Menu menu) {
+        menu.findItem(MENU_PRIVACY).setVisible(AdsConsent.privacyOptionsRequired(this));
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(android.view.MenuItem item) {
+        if (item.getItemId() == MENU_PRIVACY) {
+            AdsConsent.showPrivacyOptions(this);
+            return true;
+        }
+        return super.onOptionsItemSelected(item);
     }
 }

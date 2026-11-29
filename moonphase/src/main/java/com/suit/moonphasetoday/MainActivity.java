@@ -63,7 +63,7 @@ public class MainActivity extends AppCompatActivity {
         });
 
         adView = findViewById(R.id.adView);
-        AdsConsent.start(this, adView);
+        AdsConsent.start(this, adView, findViewById(R.id.privacyLink));
     }
 
     /** Fraction of the lunar cycle at a moment: 0 = new moon, 0.5 = full moon. */

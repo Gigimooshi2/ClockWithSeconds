@@ -14,4 +14,5 @@
     <string name="playing_right">Playing RIGHT</string>
     <string name="playing_both">Playing BOTH</string>
     <string name="playing_sweep">Sweeping left → right → left</string>
+    <string name="privacy_settings">Privacy settings</string>
 </resources>

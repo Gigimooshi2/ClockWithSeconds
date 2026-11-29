@@ -40,7 +40,7 @@ public class MainActivity extends AppCompatActivity {
         });
 
         mAdView = findViewById(R.id.adView);
-        AdsConsent.start(this, mAdView);
+        AdsConsent.start(this, mAdView, null);
     }
 
     private static void applyFormat(TextClock clock, boolean is24) {
@@ -65,5 +65,28 @@ public class MainActivity extends AppCompatActivity {
     protected void onDestroy() {
         if (mAdView != null) mAdView.destroy();
         super.onDestroy();
+    }
+
+    private static final int MENU_PRIVACY = 1001;
+
+    @Override
+    public boolean onCreateOptionsMenu(android.view.Menu menu) {
+        menu.add(0, MENU_PRIVACY, 0, R.string.privacy_settings);
+        return true;
+    }
+
+    @Override
+    public boolean onPrepareOptionsMenu(android.view.Menu menu) {
+        menu.findItem(MENU_PRIVACY).setVisible(AdsConsent.privacyOptionsRequired(this));
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(android.view.MenuItem item) {
+        if (item.getItemId() == MENU_PRIVACY) {
+            AdsConsent.showPrivacyOptions(this);
+            return true;
+        }
+        return super.onOptionsItemSelected(item);
     }
 }

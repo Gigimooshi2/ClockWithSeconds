@@ -7,4 +7,5 @@
     <string name="after_sunset">It\'s after sunset</string>
     <string name="sunset_note">The Hebrew day starts at sunset. Turn this on in the evening to see the date that has already begun.</string>
     <string name="convert">Convert another date</string>
+    <string name="privacy_settings">Privacy settings</string>
 </resources>

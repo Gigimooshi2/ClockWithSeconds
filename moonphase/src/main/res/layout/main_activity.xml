@@ -64,6 +64,17 @@
             android:text="@string/today" />
     </LinearLayout>
 
+    <TextView
+        android:id="@+id/privacyLink"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:padding="6dp"
+        android:text="@string/privacy_settings"
+        android:textColor="#9AA0B4"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
     <com.google.android.gms.ads.AdView
         android:id="@+id/adView"
         android:layout_width="wrap_content"

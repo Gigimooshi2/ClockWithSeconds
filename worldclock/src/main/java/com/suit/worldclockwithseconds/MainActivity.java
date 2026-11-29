@@ -95,7 +95,7 @@ public class MainActivity extends AppCompatActivity {
         findViewById(R.id.add).setOnClickListener(v -> showAddDialog());
 
         adView = findViewById(R.id.adView);
-        AdsConsent.start(this, adView);
+        AdsConsent.start(this, adView, null);
     }
 
     private void showAddDialog() {
@@ -219,5 +219,28 @@ public class MainActivity extends AppCompatActivity {
     protected void onDestroy() {
         if (adView != null) adView.destroy();
         super.onDestroy();
+    }
+
+    private static final int MENU_PRIVACY = 1001;
+
+    @Override
+    public boolean onCreateOptionsMenu(android.view.Menu menu) {
+        menu.add(0, MENU_PRIVACY, 0, R.string.privacy_settings);
+        return true;
+    }
+
+    @Override
+    public boolean onPrepareOptionsMenu(android.view.Menu menu) {
+        menu.findItem(MENU_PRIVACY).setVisible(AdsConsent.privacyOptionsRequired(this));
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(android.view.MenuItem item) {
+        if (item.getItemId() == MENU_PRIVACY) {
+            AdsConsent.showPrivacyOptions(this);
+            return true;
+        }
+        return super.onOptionsItemSelected(item);
     }
 }

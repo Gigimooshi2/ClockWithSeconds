@@ -8,4 +8,5 @@
     <string name="resume">Resume</string>
     <string name="reset">Reset</string>
     <string name="stop_alarm">Stop alarm</string>
+    <string name="privacy_settings">Privacy settings</string>
 </resources>
