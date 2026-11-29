@@ -14,9 +14,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-import com.google.android.gms.ads.AdRequest;
 import com.google.android.gms.ads.AdView;
-import com.google.android.gms.ads.MobileAds;
 
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
@@ -97,8 +95,7 @@ public class MainActivity extends AppCompatActivity {
         findViewById(R.id.add).setOnClickListener(v -> showAddDialog());
 
         adView = findViewById(R.id.adView);
-        new Thread(() -> MobileAds.initialize(this, status -> {})).start();
-        adView.loadAd(new AdRequest.Builder().build());
+        AdsConsent.start(this, adView);
     }
 
     private void showAddDialog() {

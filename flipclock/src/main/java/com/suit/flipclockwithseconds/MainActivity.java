@@ -15,9 +15,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-import com.google.android.gms.ads.AdRequest;
 import com.google.android.gms.ads.AdView;
-import com.google.android.gms.ads.MobileAds;
 
 import java.util.Calendar;
 import java.util.Locale;
@@ -66,8 +64,7 @@ public class MainActivity extends AppCompatActivity {
         });
 
         adView = findViewById(R.id.adView);
-        new Thread(() -> MobileAds.initialize(this, status -> {})).start();
-        adView.loadAd(new AdRequest.Builder().build());
+        AdsConsent.start(this, adView);
     }
 
     private void buildDigits() {

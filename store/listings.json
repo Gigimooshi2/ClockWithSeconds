@@ -1,0 +1,50 @@
+{
+  "stopwatch": {
+    "title": "Stopwatch with Milliseconds",
+    "short": "A precise stopwatch that shows milliseconds, with lap times. Simple and fast.",
+    "full": "Stopwatch with Milliseconds is a simple, precise stopwatch that shows every millisecond.\n\nFEATURES\n• Big, easy-to-read time: minutes, seconds and milliseconds (00:00.000)\n• Lap button: each lap shows its own time and the running total\n• Start, stop and resume as many times as you like\n• The screen stays on while the stopwatch is running\n• Works offline\n\nGreat for sports, science experiments, cooking, reaction tests, or any time you need more than just seconds.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+    "tagline": "Every millisecond counts"
+  },
+  "timer": {
+    "title": "Timer with Seconds",
+    "short": "A simple countdown timer: set hours, minutes and seconds, get a loud alarm.",
+    "full": "Timer with Seconds is a simple countdown timer that lets you set the exact time down to the second.\n\nFEATURES\n• Set hours, minutes and seconds with easy scroll wheels\n• Big countdown display\n• Pause, resume and reset\n• Rings with your alarm sound and vibrates when time is up\n• Remembers the last time you set, so repeating a timer is one tap\n• The screen stays on while the timer runs\n\nPerfect for cooking, workouts, studying, games, naps, or anything you need to time.\n\nTip: keep the app open while the timer runs.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+    "tagline": "Count down to the exact second"
+  },
+  "analogclock": {
+    "title": "Analog Clock with Seconds",
+    "short": "A clean classic analog clock with a ticking red second hand.",
+    "full": "Analog Clock with Seconds is a clean, classic clock face with hour, minute and a ticking red second hand.\n\nFEATURES\n• Clear analog clock that fills the screen\n• Red second hand that ticks every second\n• Optional digital time underneath: tap the clock to show or hide it\n• Looks great in light and dark mode\n• Works offline\n\nUse it as a desk clock, a bedside clock, or to teach kids how to read an analog clock.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+    "tagline": "The classic clock, second by second"
+  },
+  "worldclock": {
+    "title": "World Clock with Seconds",
+    "short": "See the exact time in cities around the world, with live seconds.",
+    "full": "World Clock with Seconds shows the time in your favorite cities around the world, updating every second.\n\nFEATURES\n• Your local time and date at the top\n• Add cities from a list of 57 major cities and time zones (including UTC)\n• See whether it's today, tomorrow or yesterday there, and the hour difference from you\n• Daylight saving time handled automatically\n• Tap the top clock to switch between 12-hour and 24-hour time\n• Long-press a city to remove it\n• Works offline\n\nPerfect for calling family abroad, remote work, travel and trading hours.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+    "tagline": "Every city, every second"
+  },
+  "flipclock": {
+    "title": "Flip Clock with Seconds",
+    "short": "A big retro flip clock with seconds. Perfect desk clock or screensaver.",
+    "full": "Flip Clock with Seconds turns your phone or tablet into a big retro flip clock, with hours, minutes and seconds.\n\nFEATURES\n• Large flip-card digits with a flip animation every second\n• Hours, minutes and seconds\n• Tap anywhere to switch between 12-hour and 24-hour time\n• Dark background, easy on the eyes at night\n• Works in portrait and landscape\n• The screen stays on while the app is open\n• Works offline\n\nGreat as a desk clock, nightstand clock, or a clock for your workspace.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+    "tagline": "The retro flip clock, now with seconds"
+  },
+  "hebrewdate": {
+    "title": "Hebrew Date Today",
+    "short": "Today's Hebrew date in Hebrew letters and English, plus a date converter.",
+    "full": "Hebrew Date Today shows today's Jewish (Hebrew) calendar date the moment you open it.\n\nFEATURES\n• Today's Hebrew date in Hebrew letters (for example ט׳ בכסלו תשפ״ז)\n• The same date in English (for example Kislev 9, 5787)\n• Today's regular (Gregorian) date\n• \"After sunset\" switch: the Hebrew day begins at sunset, so in the evening you can see the date that has already started\n• Convert any date to its Hebrew date\n• Works offline\n\nUseful for birthdays, yahrzeits, holidays and filling in forms.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+    "tagline": "Today's Hebrew date, instantly"
+  },
+  "moonphase": {
+    "title": "Moon Phase Today",
+    "short": "Tonight's moon phase, % illuminated, and the next full and new moon.",
+    "full": "Moon Phase Today shows tonight's moon the moment you open the app.\n\nFEATURES\n• A picture of the moon as it looks tonight\n• Phase name: new moon, waxing crescent, first quarter, waxing gibbous, full moon and more\n• How much of the moon is lit (%) and the moon's age in days\n• Dates of the next full moon and next new moon\n• Pick any date to see its moon phase\n• Works offline\n\nGreat for photographers, gardeners, fishing, stargazing and anyone curious about the moon.\n\nThe moon picture shows the view from the northern hemisphere.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+    "tagline": "Tonight's moon, at a glance"
+  },
+  "speakertest": {
+    "title": "Speaker Test Left Right",
+    "short": "Test your left and right speakers or headphones with a clear tone.",
+    "full": "Speaker Test Left Right checks that your left and right audio channels work and aren't swapped.\n\nFEATURES\n• Play a tone on the LEFT side, the RIGHT side, or BOTH\n• Sweep the sound smoothly from left to right and back\n• Choose the tone frequency from 50 Hz to 15,000 Hz\n• Works with headphones, earbuds, Bluetooth speakers and phone speakers\n• Nothing is recorded; works offline\n\nUse it to check new headphones, find a broken earbud, set up a stereo, or check that left and right are the right way round.\n\nStart at a low volume.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+    "tagline": "Left, right, or both?"
+  }
+}
