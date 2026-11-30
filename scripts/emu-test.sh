@@ -58,6 +58,9 @@ PY
 )
   if [ -n "$xy" ]; then adb shell input tap $xy; else echo "  (could not find id '$1')" >> $REPORT; fi
 }
+hide_kb() {  # press Back only if the keyboard is open (otherwise Back would leave the app)
+  if adb shell dumpsys input_method | grep -q "mInputShown=true"; then adb shell input keyevent 4; sleep 1; fi
+}
 dark() { adb shell cmd uimode night "$1" >/dev/null 2>&1; sleep 2; }
 
 center_tap() { adb shell input tap 540 700; }
@@ -122,11 +125,11 @@ run_app $M $P; tap_text left; sleep 1; shot speaker_1; tap_text right; sleep 1; 
 dark yes; sleep 2; tap_text both; sleep 1; shot speaker_4_dark; dark no; check $M $P
 
 M=unixtime; P=com.suit.unixtimestampconverter
-run_app $M $P; shot unix_1; tap_text now; sleep 1; adb shell input keyevent 4; sleep 1; shot unix_2_converted
+run_app $M $P; shot unix_1; tap_id useNow; sleep 1; hide_kb; shot unix_2_converted
 adb shell input swipe 540 1400 540 600 300; sleep 1; shot unix_3_date; dark yes; sleep 2; shot unix_4_dark; dark no; check $M $P
 
 M=militarytime; P=com.suit.militarytimeconverter
-run_app $M $P; shot military_1; tap_id militaryInput; adb shell input text 1945; sleep 1; adb shell input keyevent 4; sleep 1; shot military_2_converted
+run_app $M $P; shot military_1; adb shell input swipe 540 1400 540 700 300; sleep 1; tap_id militaryInput; adb shell input text 1945; sleep 1; hide_kb; shot military_2_converted
 adb shell input swipe 540 1500 540 300 300; sleep 1; shot military_3_chart; dark yes; sleep 2; shot military_4_dark; dark no; check $M $P
 
 M=bigcalc; P=com.suit.bigbuttoncalculator
@@ -139,8 +142,8 @@ run_app $M $P; shot teeth_1; tap_id start; sleep 5; shot teeth_2_running; sleep 
 dark yes; sleep 2; shot teeth_4_dark; dark no; tap_id reset; check $M $P
 
 M=daysbetween; P=com.suit.daysbetweendates
-run_app $M $P; shot days_1; tap_id includeEnd; sleep 1; tap_id addDays; adb shell input text 100; sleep 1; adb shell input keyevent 4; sleep 1; shot days_2_add
-tap_id label; adb shell input text Vacation; adb shell input keyevent 4; sleep 1; shot days_3_label; dark yes; sleep 2; shot days_4_dark; dark no; check $M $P
+run_app $M $P; shot days_1; tap_id includeEnd; sleep 1; tap_id addDays; adb shell input text 100; sleep 1; hide_kb; shot days_2_add
+tap_id label; adb shell input text Vacation; sleep 1; hide_kb; shot days_3_label; dark yes; sleep 2; shot days_4_dark; dark no; check $M $P
 
 # ---- Widgets: use each app's "Add widget to home screen" menu option, then photograph the home screen ----
 echo "== widgets" >> $REPORT
@@ -149,10 +152,13 @@ add_widget() {  # module package
   adb shell input keyevent KEYCODE_MENU; sleep 1
   local xy; xy=$(xy_of "add widget to home screen")
   if [ -z "$xy" ]; then echo "  $1: no menu item" >> $REPORT; adb shell input keyevent 4; return; fi
-  adb shell input tap $xy; sleep 2
+  adb shell input tap $xy; sleep 3
   local ok=""
-  for label in "add to home screen" "add automatically" "add"; do
-    xy=$(xy_of "$label"); if [ -n "$xy" ]; then adb shell input tap $xy; ok=1; break; fi
+  for try in 1 2; do
+    for label in "add to home screen" "add automatically" "add"; do
+      xy=$(xy_of "$label"); if [ -n "$xy" ]; then adb shell input tap $xy; ok=1; break; fi
+    done
+    [ -n "$ok" ] && break; sleep 2
   done
   [ -n "$ok" ] && echo "  $1: widget added" >> $REPORT || { echo "  $1: no pin dialog" >> $REPORT; shot widget_dialog_$1; }
   sleep 2; adb shell am force-stop $2

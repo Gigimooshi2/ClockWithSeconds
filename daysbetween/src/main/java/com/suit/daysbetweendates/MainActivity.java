@@ -133,11 +133,25 @@ public class MainActivity extends AppCompatActivity {
         }
         StringBuilder sb = new StringBuilder();
         sb.append(getString(R.string.weeks_days, nf.format(shown / 7), shown % 7)).append('\n');
-        sb.append(getString(R.string.ymd, ymd[0], ymd[1], ymd[2])).append('\n');
+        sb.append(ymdText(ymd)).append('\n');
         sb.append(getString(R.string.business, nf.format(business))).append('\n');
         sb.append(getString(R.string.hours_minutes, nf.format(shown * 24), nf.format(shown * 1440)));
         if (days < 0) sb.append('\n').append(getString(R.string.end_before_start));
         details.setText(sb.toString());
+    }
+
+    /** "1 year, 2 months and 3 days", leaving out parts that are zero. */
+    private String ymdText(int[] ymd) {
+        java.util.List<String> parts = new java.util.ArrayList<>();
+        if (ymd[0] > 0) parts.add(getResources().getQuantityString(R.plurals.years, ymd[0], ymd[0]));
+        if (ymd[1] > 0) parts.add(getResources().getQuantityString(R.plurals.months, ymd[1], ymd[1]));
+        if (ymd[2] > 0 || parts.isEmpty()) parts.add(getResources().getQuantityString(R.plurals.days_n, ymd[2], ymd[2]));
+        StringBuilder b = new StringBuilder("= ");
+        for (int i = 0; i < parts.size(); i++) {
+            if (i > 0) b.append(i == parts.size() - 1 ? " and " : ", ");
+            b.append(parts.get(i));
+        }
+        return b.toString();
     }
 
     private void addSubtract() {

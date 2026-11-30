@@ -13,7 +13,9 @@
         <item quantity="other">%1$s days</item>
     </plurals>
     <string name="weeks_days">= %1$s weeks and %2$d days</string>
-    <string name="ymd">= %1$d years, %2$d months and %3$d days</string>
+    <plurals name="years"><item quantity="one">%d year</item><item quantity="other">%d years</item></plurals>
+    <plurals name="months"><item quantity="one">%d month</item><item quantity="other">%d months</item></plurals>
+    <plurals name="days_n"><item quantity="one">%d day</item><item quantity="other">%d days</item></plurals>
     <string name="business">Weekdays (Mon–Fri): %1$s</string>
     <string name="hours_minutes">= %1$s hours = %2$s minutes</string>
     <string name="end_before_start">(The second date is before the first.)</string>
