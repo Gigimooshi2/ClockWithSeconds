@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Đồng hồ có giây</string>
+    <string name="tap_hint">Chạm vào đồng hồ để chuyển giữa 12 giờ và 24 giờ</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+    <string name="widget_description">Đồng hồ có giây trên màn hình chính</string>
+    <string name="add_widget">Thêm tiện ích vào màn hình chính</string>
+</resources>

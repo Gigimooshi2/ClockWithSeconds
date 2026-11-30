@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reloj con segundos</string>
+    <string name="tap_hint">Toca el reloj para cambiar entre 12 h y 24 h</string>
+    <string name="privacy_settings">Configuración de privacidad</string>
+    <string name="widget_description">Reloj con segundos en tu pantalla de inicio</string>
+    <string name="add_widget">Añadir widget a la pantalla de inicio</string>
+</resources>

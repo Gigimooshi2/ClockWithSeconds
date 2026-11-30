@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">秒表示 時計</string>
+    <string name="tap_hint">時計をタップすると12時間表示と24時間表示が切り替わります</string>
+    <string name="privacy_settings">プライバシー設定</string>
+    <string name="widget_description">ホーム画面に秒まで表示する時計</string>
+    <string name="add_widget">ホーム画面にウィジェットを追加</string>
+</resources>

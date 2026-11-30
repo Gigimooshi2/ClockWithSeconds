@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ساعة بالثواني</string>
+    <string name="tap_hint">اضغط على الساعة للتبديل بين نظامي 12 و24 ساعة</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+    <string name="widget_description">ساعة بالثواني على الشاشة الرئيسية</string>
+    <string name="add_widget">إضافة أداة إلى الشاشة الرئيسية</string>
+</resources>

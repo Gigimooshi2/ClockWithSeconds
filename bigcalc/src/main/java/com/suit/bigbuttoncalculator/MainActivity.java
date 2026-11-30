@@ -79,7 +79,8 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void refresh() {
-        display.setText(calc.display());
+        String shown = calc.display();
+        display.setText(Calc.DIVIDE_BY_ZERO.equals(shown) ? getString(R.string.divide_by_zero) : shown);
         expression.setText(calc.expression);
     }
 

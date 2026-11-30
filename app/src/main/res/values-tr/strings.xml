@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Saniyeli Saat</string>
+    <string name="tap_hint">12 ve 24 saat arasında geçiş yapmak için saate dokunun</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+    <string name="widget_description">Ana ekranınızda saniyeli saat</string>
+    <string name="add_widget">Ana ekrana widget ekle</string>
+</resources>

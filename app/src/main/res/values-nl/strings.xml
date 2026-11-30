@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Klok met seconden</string>
+    <string name="tap_hint">Tik op de klok om te wisselen tussen 12 en 24 uur</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+    <string name="widget_description">Klok met seconden op je startscherm</string>
+    <string name="add_widget">Widget toevoegen aan startscherm</string>
+</resources>

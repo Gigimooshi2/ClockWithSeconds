@@ -4,6 +4,7 @@
     <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~3893507267</string>
     <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/6052766744</string>
     <string name="copied">Copied</string>
+    <string name="divide_by_zero">Can't divide by 0</string>
     <string name="widget_title">Calculator</string>
     <string name="widget_tap">Tap to calculate</string>
     <string name="widget_last">Last: %1$s</string>

@@ -96,8 +96,8 @@ public class MainActivity extends AppCompatActivity {
         row.setTypeface(android.graphics.Typeface.MONOSPACE);
         row.setTextSize(18);
         row.setPadding(0, 12, 0, 12);
-        row.setText(String.format(Locale.US, "Lap %-3d  %s   %s",
-                lapCount, format(total - lastLapTotal), format(total)));
+        row.setText(String.format(Locale.US, "%s %-3d  %s   %s",
+                getString(R.string.lap), lapCount, format(total - lastLapTotal), format(total)));
         lapsView.addView(row, 0);
         lastLapTotal = total;
     }

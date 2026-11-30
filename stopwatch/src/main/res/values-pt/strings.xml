@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cronômetro com milissegundos</string>
+    <string name="start">Iniciar</string>
+    <string name="stop">Parar</string>
+    <string name="lap">Volta</string>
+    <string name="reset">Zerar</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+    <string name="widget_description">Inicie, pare e zere o cronômetro na tela inicial</string>
+    <string name="add_widget">Adicionar widget à tela inicial</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jam Digital Detik</string>
+    <string name="tap_hint">Ketuk jam untuk beralih antara 12 jam dan 24 jam</string>
+    <string name="privacy_settings">Setelan privasi</string>
+    <string name="widget_description">Jam dengan detik di layar utama</string>
+    <string name="add_widget">Tambahkan widget ke layar utama</string>
+</resources>

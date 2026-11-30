@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Orologio con secondi</string>
+    <string name="tap_hint">Tocca l\'orologio per passare tra 12 e 24 ore</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+    <string name="widget_description">Orologio con secondi nella schermata Home</string>
+    <string name="add_widget">Aggiungi widget alla schermata Home</string>
+</resources>

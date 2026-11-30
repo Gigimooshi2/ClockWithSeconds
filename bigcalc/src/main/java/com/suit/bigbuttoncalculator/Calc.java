@@ -18,6 +18,7 @@ final class Calc {
     char op = 0;                // '+', '−', '×', '÷'
     boolean justEvaluated = false;
     String expression = "";     // the small line above the number
+    static final String DIVIDE_BY_ZERO = "div0";
     String error = null;
 
     void clear() {
@@ -105,7 +106,7 @@ final class Calc {
             case '−': return a.subtract(b, MC);
             case '×': return a.multiply(b, MC);
             case '÷':
-                if (b.signum() == 0) { error = "Can't divide by 0"; expression = ""; entry = ""; acc = null; op = 0; return null; }
+                if (b.signum() == 0) { error = DIVIDE_BY_ZERO; expression = ""; entry = ""; acc = null; op = 0; return null; }
                 return a.divide(b, MC);
             default: return b;
         }

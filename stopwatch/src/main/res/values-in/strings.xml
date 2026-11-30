@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stopwatch Milidetik</string>
+    <string name="start">Mulai</string>
+    <string name="stop">Berhenti</string>
+    <string name="lap">Putaran</string>
+    <string name="reset">Ulang</string>
+    <string name="privacy_settings">Setelan privasi</string>
+    <string name="widget_description">Mulai, hentikan, dan ulang stopwatch dari layar utama</string>
+    <string name="add_widget">Tambahkan widget ke layar utama</string>
+</resources>

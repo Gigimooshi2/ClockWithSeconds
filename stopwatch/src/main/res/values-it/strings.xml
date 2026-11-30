@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cronometro con millesimi</string>
+    <string name="start">Avvia</string>
+    <string name="stop">Ferma</string>
+    <string name="lap">Giro</string>
+    <string name="reset">Azzera</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+    <string name="widget_description">Avvia, ferma e azzera il cronometro dalla schermata Home</string>
+    <string name="add_widget">Aggiungi widget alla schermata Home</string>
+</resources>

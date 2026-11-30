@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">초 단위 시계</string>
+    <string name="tap_hint">시계를 탭하면 12시간/24시간 형식이 바뀝니다</string>
+    <string name="privacy_settings">개인정보 설정</string>
+    <string name="widget_description">홈 화면에 초까지 보이는 시계</string>
+    <string name="add_widget">홈 화면에 위젯 추가</string>
+</resources>

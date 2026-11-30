@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Секундомер с миллисекундами</string>
+    <string name="start">Старт</string>
+    <string name="stop">Стоп</string>
+    <string name="lap">Круг</string>
+    <string name="reset">Сброс</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+    <string name="widget_description">Запуск, остановка и сброс секундомера с главного экрана</string>
+    <string name="add_widget">Добавить виджет на главный экран</string>
+</resources>

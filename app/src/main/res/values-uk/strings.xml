@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Годинник з секундами</string>
+    <string name="tap_hint">Торкніться годинника, щоб перемкнути формат 12/24 год</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+    <string name="widget_description">Годинник із секундами на головному екрані</string>
+    <string name="add_widget">Додати віджет на головний екран</string>
+</resources>

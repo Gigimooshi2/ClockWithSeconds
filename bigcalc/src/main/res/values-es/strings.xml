@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculadora botones grandes</string>
+    <string name="copied">Copiado</string>
+    <string name="divide_by_zero">No se puede dividir entre 0</string>
+    <string name="widget_title">Calculadora</string>
+    <string name="widget_tap">Toca para calcular</string>
+    <string name="widget_last">Último: %1$s</string>
+    <string name="privacy_settings">Configuración de privacidad</string>
+    <string name="widget_description">Abre la calculadora de botones grandes con un toque</string>
+    <string name="add_widget">Añadir widget a la pantalla de inicio</string>
+</resources>

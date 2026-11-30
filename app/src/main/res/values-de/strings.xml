@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Uhr mit Sekunden</string>
+    <string name="tap_hint">Tippe auf die Uhr, um zwischen 12 und 24 Stunden zu wechseln</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+    <string name="widget_description">Uhr mit Sekunden auf deinem Startbildschirm</string>
+    <string name="add_widget">Widget zum Startbildschirm hinzufügen</string>
+</resources>

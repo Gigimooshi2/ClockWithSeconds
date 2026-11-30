@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ceas cu secunde</string>
+    <string name="tap_hint">Atinge ceasul pentru a comuta între 12 și 24 de ore</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+    <string name="widget_description">Ceas cu secunde pe ecranul de pornire</string>
+    <string name="add_widget">Adaugă widgetul pe ecranul de pornire</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zegar z sekundami</string>
+    <string name="tap_hint">Dotknij zegara, aby przełączyć tryb 12/24 h</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+    <string name="widget_description">Zegar z sekundami na ekranie głównym</string>
+    <string name="add_widget">Dodaj widżet do ekranu głównego</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stoppuhr mit Millisekunden</string>
+    <string name="start">Start</string>
+    <string name="stop">Stopp</string>
+    <string name="lap">Runde</string>
+    <string name="reset">Zurücksetzen</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+    <string name="widget_description">Stoppuhr vom Startbildschirm aus starten, stoppen und zurücksetzen</string>
+    <string name="add_widget">Widget zum Startbildschirm hinzufügen</string>
+</resources>

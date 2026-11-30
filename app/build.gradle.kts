@@ -10,7 +10,7 @@ android {
         // Same package as the live Play Store listing
         applicationId = "com.ClockwithSeconds.gigim.basicclockwithseconds"
         // The app is English-only: drop the 80+ translations that libraries bring along.
-        resourceConfigurations += listOf("en")
+        resourceConfigurations += listOf("en", "es", "pt", "de", "ru", "iw", "it", "tr", "in", "ar", "ja", "ko", "pl", "nl", "ro", "th", "uk", "vi")
         minSdk = 23
         targetSdk = 36
         // Last published version was 5 / "5.0" (Aug 2018)

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Relógio com segundos</string>
+    <string name="tap_hint">Toque no relógio para alternar entre 12 h e 24 h</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+    <string name="widget_description">Relógio com segundos na sua tela inicial</string>
+    <string name="add_widget">Adicionar widget à tela inicial</string>
+</resources>

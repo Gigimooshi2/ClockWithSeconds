@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">นาฬิกาบอกวินาที</string>
+    <string name="tap_hint">แตะที่นาฬิกาเพื่อสลับระหว่าง 12 ชม. และ 24 ชม.</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+    <string name="widget_description">นาฬิกาบอกวินาทีบนหน้าจอหลัก</string>
+    <string name="add_widget">เพิ่มวิดเจ็ตในหน้าจอหลัก</string>
+</resources>

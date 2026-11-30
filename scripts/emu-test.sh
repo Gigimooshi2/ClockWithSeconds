@@ -145,6 +145,25 @@ M=daysbetween; P=com.suit.daysbetweendates
 run_app $M $P; shot days_1; tap_id includeEnd; sleep 1; tap_id addDays; adb shell input text 100; sleep 1; hide_kb; shot days_2_add
 tap_id label; adb shell input text Vacation; sleep 1; hide_kb; shot days_3_label; dark yes; sleep 2; shot days_4_dark; dark no; check $M $P
 
+# ---- Translations: open apps in other languages (per-app language, Android 13+)
+echo "== translations" >> $REPORT
+lang_shot() {  # package, locale, screenshot name
+  adb shell cmd locale set-app-locales $1 --locales $2 >/dev/null 2>&1
+  adb shell am force-stop $1; adb shell monkey -p $1 -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 4
+  shot $3
+  adb shell cmd locale set-app-locales $1 --locales "" >/dev/null 2>&1; adb shell am force-stop $1
+}
+lang_shot com.ClockwithSeconds.gigim.basicclockwithseconds es-MX lang_clock_es
+lang_shot com.ClockwithSeconds.gigim.basicclockwithseconds iw-IL lang_clock_he
+lang_shot com.ClockwithSeconds.gigim.basicclockwithseconds ja-JP lang_clock_ja
+lang_shot com.ClockwithSeconds.gigim.basicclockwithseconds ar-SA lang_clock_ar
+lang_shot com.suit.stopwatchwithmilliseconds de-DE lang_stopwatch_de
+adb shell cmd locale set-app-locales com.suit.bigbuttoncalculator --locales es-MX >/dev/null 2>&1
+adb shell am force-stop com.suit.bigbuttoncalculator; adb shell monkey -p com.suit.bigbuttoncalculator -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 4
+for k in b8 bDiv b0 bEq; do tap_id $k; sleep 0.4; done; sleep 1; shot lang_calc_es
+adb shell cmd locale set-app-locales com.suit.bigbuttoncalculator --locales "" >/dev/null 2>&1
+check_all_crashes_note="translations checked"
+
 # ---- Widgets: use each app's "Add widget to home screen" menu option, then photograph the home screen ----
 echo "== widgets" >> $REPORT
 add_widget() {  # module package

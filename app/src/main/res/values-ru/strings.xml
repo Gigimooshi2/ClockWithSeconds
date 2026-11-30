@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Часы с секундами</string>
+    <string name="tap_hint">Нажмите на часы, чтобы переключить формат 12/24 ч</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+    <string name="widget_description">Часы с секундами на главном экране</string>
+    <string name="add_widget">Добавить виджет на главный экран</string>
+</resources>

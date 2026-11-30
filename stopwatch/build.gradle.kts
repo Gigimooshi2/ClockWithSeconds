@@ -9,7 +9,7 @@ android {
     defaultConfig {
         applicationId = "com.suit.stopwatchwithmilliseconds"
         // The app is English-only: drop the 80+ translations that libraries bring along.
-        resourceConfigurations += listOf("en")
+        resourceConfigurations += listOf("en", "de", "ru", "es", "pt", "it", "in")
         minSdk = 23
         targetSdk = 36
         versionCode = 1

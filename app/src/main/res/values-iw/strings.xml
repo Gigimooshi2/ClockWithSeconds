@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">שעון עם שניות</string>
+    <string name="tap_hint">הקישו על השעון כדי לעבור בין 12 ל-24 שעות</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+    <string name="widget_description">שעון עם שניות במסך הבית</string>
+    <string name="add_widget">הוספת ווידג\'ט למסך הבית</string>
+</resources>
