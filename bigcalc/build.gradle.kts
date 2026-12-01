@@ -10,7 +10,7 @@ android {
         applicationId = "com.suit.bigbuttoncalculator"
         // The app is English-only: drop the 80+ translations that libraries bring along.
         resourceConfigurations += listOf("en", "es")
-        minSdk = 23
+        minSdk = 24
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
