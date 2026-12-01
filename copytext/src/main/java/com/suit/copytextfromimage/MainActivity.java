@@ -33,6 +33,8 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import com.google.android.gms.ads.AdView;
+import com.google.android.gms.common.moduleinstall.ModuleInstall;
+import com.google.android.gms.common.moduleinstall.ModuleInstallRequest;
 import com.google.mlkit.common.MlKitException;
 import com.google.mlkit.vision.common.InputImage;
 import com.google.mlkit.vision.text.Text;
@@ -107,6 +109,7 @@ public class MainActivity extends AppCompatActivity {
             @Override public void onItemSelected(AdapterView<?> p, View v, int pos, long id) {
                 if (pos == prefs.getInt("script", defaultScript())) return;
                 prefs.edit().putInt("script", pos).apply();
+                ensureReader(pos);
                 if (lastUri != null) read(lastUri); // read the same image again with the new text type
             }
             @Override public void onNothingSelected(AdapterView<?> p) { }
@@ -123,6 +126,7 @@ public class MainActivity extends AppCompatActivity {
             startActivity(Intent.createChooser(send, getString(R.string.share)));
         });
 
+        ensureReader(script.getSelectedItemPosition());
         handleShare(getIntent());
 
         adView = findViewById(R.id.adView);
@@ -159,6 +163,16 @@ public class MainActivity extends AppCompatActivity {
             takePhoto.launch(photoUri);
         } catch (ActivityNotFoundException e) {
             Toast.makeText(this, R.string.no_camera, Toast.LENGTH_SHORT).show();
+        }
+    }
+
+    /** Asks Google Play services to download the reader for this text type now, if it isn't there yet. */
+    private void ensureReader(int s) {
+        try {
+            ModuleInstall.getClient(this).installModules(
+                    ModuleInstallRequest.newBuilder().addApi(recognizerFor(s)).build());
+        } catch (Exception ignored) {
+            // Older Play services: the reader is still fetched on first use.
         }
     }
 
@@ -199,6 +213,7 @@ public class MainActivity extends AppCompatActivity {
                             boolean downloading = e instanceof MlKitException
                                     && ((MlKitException) e).getErrorCode() == MlKitException.UNAVAILABLE;
                             status.setText(downloading ? R.string.downloading : R.string.error);
+                            if (downloading && retries == 0) ensureReader(s);
                             // Play services fetches the reader for this text type on first use: try again shortly.
                             if (downloading && retries++ < 12) main.postDelayed(() -> { if (uri.equals(lastUri)) read(uri, true); }, 10_000);
                         });
