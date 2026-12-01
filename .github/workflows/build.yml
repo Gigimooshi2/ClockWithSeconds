@@ -43,4 +43,8 @@ jobs:
             echo "| $(dirname $(dirname $(dirname $(dirname $(dirname $f))))) | $s |" | tee -a $GITHUB_STEP_SUMMARY sizes.txt
           done
       - uses: actions/upload-artifact@v4
+        with:
+          name: clock-with-seconds-aab
+          path: app/build/outputs/bundle/release/*.aab
+      - uses: actions/upload-artifact@v4
         with: { name: size-report, path: sizes.txt }
