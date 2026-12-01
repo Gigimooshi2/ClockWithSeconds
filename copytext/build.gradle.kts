@@ -35,8 +35,9 @@ dependencies {
     implementation("androidx.core:core:1.16.0")
     implementation("com.google.android.gms:play-services-ads:24.4.0")
     implementation("com.google.android.ump:user-messaging-platform:3.1.0")
-    // Latin text reader ships inside the app (works offline); the other scripts download via Play services when first used.
-    implementation("com.google.mlkit:text-recognition:16.0.1")
+    // Text readers come from Google Play services (keeps the app small for old phones). The Latin reader is
+    // fetched when the app is installed (see the manifest), the other scripts the first time they are used.
+    implementation("com.google.android.gms:play-services-mlkit-text-recognition:19.0.1")
     implementation("com.google.android.gms:play-services-mlkit-text-recognition-chinese:16.0.1")
     implementation("com.google.android.gms:play-services-mlkit-text-recognition-japanese:16.0.1")
     implementation("com.google.android.gms:play-services-mlkit-text-recognition-korean:16.0.1")
