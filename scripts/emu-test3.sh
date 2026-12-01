@@ -103,15 +103,18 @@ dark yes; sleep 2; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 
 
 # ---------- Copy Text from Image ----------
 M=copytext; P=com.suit.copytextfromimage
-run_app $M $P; shot copy_0_empty
+# The text reader comes from Play services: let it download once (network on just for this app).
+adb shell svc wifi enable; adb shell svc data enable
+run_app $M $P; shot copy_0_empty; sleep 40
 adb push scripts/ocr-sample.png /data/local/tmp/ocr.png >/dev/null
 adb shell "cat /data/local/tmp/ocr.png | run-as $P sh -c 'mkdir -p cache/photos; cat > cache/photos/photo.jpg'"
 adb shell am start -a android.intent.action.SEND -t image/png --eu android.intent.extra.STREAM "content://$P.files/photos/photo.jpg" -n $P/.MainActivity >/dev/null
-sleep 8; shot copy_1_result
+sleep 25; shot copy_1_result
 tap_id copy; sleep 1; shot copy_2_copied
 dark yes; sleep 3; shot copy_3_dark; dark no
 # Chinese reader is unbundled (downloads via Play services): just make sure choosing it doesn't crash.
 tap_id script; sleep 1; tap_text "chinese"; sleep 6; shot copy_4_chinese; check $M $P
+adb shell svc wifi disable; adb shell svc data disable
 
 # ---------- Medical ID ----------
 M=medicalid; P=com.suit.medicalid

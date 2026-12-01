@@ -179,6 +179,7 @@ public class MainActivity extends AppCompatActivity {
     private void read(Uri uri) { read(uri, false); }
 
     private void read(Uri uri, boolean retry) {
+        if (isFinishing() || isDestroyed() || worker.isShutdown()) return;
         if (!retry) retries = 0;
         lastUri = uri;
         status.setText(R.string.reading);
@@ -188,7 +189,7 @@ public class MainActivity extends AppCompatActivity {
         worker.execute(() -> {
             Bitmap bmp = load(uri);
             main.post(() -> {
-                if (isFinishing()) return;
+                if (isFinishing() || isDestroyed()) return;
                 if (bmp == null) { status.setText(R.string.error); preview.setVisibility(View.GONE); return; }
                 preview.setImageBitmap(bmp);
                 preview.setVisibility(View.VISIBLE);
@@ -311,6 +312,7 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onDestroy() {
         if (adView != null) adView.destroy();
+        main.removeCallbacksAndMessages(null); // drop pending "try again" reads
         if (recognizer != null) recognizer.close();
         worker.shutdown();
         super.onDestroy();
