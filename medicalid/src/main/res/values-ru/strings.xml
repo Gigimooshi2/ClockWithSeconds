@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Медкарта</string>
+    <string name="name">Имя</string>
+    <string name="birth">Дата рождения</string>
+    <string name="blood">Группа крови</string>
+    <string name="blood_unknown">Неизвестно</string>
+    <string name="allergies">Аллергии и реакции</string>
+    <string name="conditions">Заболевания</string>
+    <string name="medications">Лекарства</string>
+    <string name="notes">Другие заметки (вес, рост, врач…)</string>
+    <string name="organ_donor">Донор органов</string>
+    <string name="contact">Экстренный контакт %1$d</string>
+    <string name="contact_name">Имя и кем приходится</string>
+    <string name="contact_phone">Номер телефона</string>
+    <string name="show_lock">Показывать на экране блокировки</string>
+    <string name="lock_hint">Ваша медкарта появляется в виде уведомления, которое спасатели могут прочитать, не разблокируя телефон.</string>
+    <string name="save">Сохранить</string>
+    <string name="edit">Изменить</string>
+    <string name="empty">Добавьте медицинские данные, которые должны знать спасатели.</string>
+    <string name="call">Позвонить: %1$s</string>
+    <string name="yes">Да</string>
+    <string name="notif_channel">Медкарта на экране блокировки</string>
+    <string name="notif_title">МЕДКАРТА: %1$s</string>
+    <string name="ice">SOS</string>
+    <string name="allow_notifications">Разрешите уведомления, чтобы медкарта показывалась на экране блокировки.</string>
+    <string name="stays_here">Ваша медкарта хранится только на этом телефоне.</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

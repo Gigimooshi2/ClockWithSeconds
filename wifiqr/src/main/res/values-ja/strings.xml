@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiFi QRコード作成</string>
+    <string name="network_name">Wi-Fiの名前（SSID）</string>
+    <string name="password">パスワード</string>
+    <string name="show_password">パスワードを表示</string>
+    <string name="security">セキュリティ</string>
+    <string name="sec_none">なし（オープンネットワーク）</string>
+    <string name="hidden">非公開ネットワーク</string>
+    <string name="make">QRコードを作成</string>
+    <string name="share">QRコードを共有</string>
+    <string name="need_name">先にWi-Fiの名前を入力してください</string>
+    <string name="scan_hint">ゲストはスマホのカメラ（またはGoogleレンズ）をこのコードに向けるだけで、パスワードを入力せずにWi-Fiに接続できます。</string>
+    <string name="stays_here">Wi-Fiの情報はこのスマホにだけ保存されます。</string>
+    <string name="share_text">Wi-Fi: %1$s\nパスワード: %2$s</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

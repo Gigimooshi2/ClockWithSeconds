@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiFi QR Kod Oluşturucu</string>
+    <string name="network_name">Wi-Fi ağ adı (SSID)</string>
+    <string name="password">Şifre</string>
+    <string name="show_password">Şifreyi göster</string>
+    <string name="security">Güvenlik</string>
+    <string name="sec_none">Yok (açık ağ)</string>
+    <string name="hidden">Gizli ağ</string>
+    <string name="make">QR kod oluştur</string>
+    <string name="share">QR kodu paylaş</string>
+    <string name="need_name">Önce Wi-Fi ağ adını girin</string>
+    <string name="scan_hint">Misafirleriniz telefon kamerasını (veya Google Lens\'i) bu koda tutarak şifre yazmadan Wi-Fi\'nize bağlanır.</string>
+    <string name="stays_here">Wi-Fi bilgileriniz yalnızca bu telefonda saklanır.</string>
+    <string name="share_text">Wi-Fi: %1$s\nŞifre: %2$s</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

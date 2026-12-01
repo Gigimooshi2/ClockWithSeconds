@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">メディカルID</string>
+    <string name="name">名前</string>
+    <string name="birth">生年月日</string>
+    <string name="blood">血液型</string>
+    <string name="blood_unknown">不明</string>
+    <string name="allergies">アレルギーと反応</string>
+    <string name="conditions">持病・既往症</string>
+    <string name="medications">服用中の薬</string>
+    <string name="notes">その他のメモ（体重、身長、主治医など）</string>
+    <string name="organ_donor">臓器提供の意思あり</string>
+    <string name="contact">緊急連絡先 %1$d</string>
+    <string name="contact_name">名前と続柄</string>
+    <string name="contact_phone">電話番号</string>
+    <string name="show_lock">ロック画面に表示</string>
+    <string name="lock_hint">メディカルIDが通知として表示され、救急隊がスマホのロックを解除せずに読めます。</string>
+    <string name="save">保存</string>
+    <string name="edit">編集</string>
+    <string name="empty">救急隊に知っておいてほしい医療情報を入力してください。</string>
+    <string name="call">%1$sに電話</string>
+    <string name="yes">はい</string>
+    <string name="notif_channel">ロック画面のメディカルID</string>
+    <string name="notif_title">メディカルID：%1$s</string>
+    <string name="ice">緊急</string>
+    <string name="allow_notifications">ロック画面にメディカルIDを表示するには、通知を許可してください。</string>
+    <string name="stays_here">メディカルIDはこのスマホにだけ保存されます。</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

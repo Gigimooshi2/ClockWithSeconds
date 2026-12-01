@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Medische ID</string>
+    <string name="name">Naam</string>
+    <string name="birth">Geboortedatum</string>
+    <string name="blood">Bloedgroep</string>
+    <string name="blood_unknown">Onbekend</string>
+    <string name="allergies">Allergieën en reacties</string>
+    <string name="conditions">Aandoeningen</string>
+    <string name="medications">Medicijnen</string>
+    <string name="notes">Overige notities (gewicht, lengte, arts…)</string>
+    <string name="organ_donor">Orgaandonor</string>
+    <string name="contact">Noodcontact %1$d</string>
+    <string name="contact_name">Naam en relatie</string>
+    <string name="contact_phone">Telefoonnummer</string>
+    <string name="show_lock">Tonen op vergrendelscherm</string>
+    <string name="lock_hint">Je medische ID verschijnt als melding die hulpverleners kunnen lezen zonder je telefoon te ontgrendelen.</string>
+    <string name="save">Opslaan</string>
+    <string name="edit">Bewerken</string>
+    <string name="empty">Vul de medische informatie in die hulpverleners over je moeten weten.</string>
+    <string name="call">%1$s bellen</string>
+    <string name="yes">Ja</string>
+    <string name="notif_channel">Medische ID op vergrendelscherm</string>
+    <string name="notif_title">MEDISCHE ID: %1$s</string>
+    <string name="ice">ICE</string>
+    <string name="allow_notifications">Sta meldingen toe zodat je medische ID op het vergrendelscherm verschijnt.</string>
+    <string name="stays_here">Je medische ID wordt alleen op deze telefoon bewaard.</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

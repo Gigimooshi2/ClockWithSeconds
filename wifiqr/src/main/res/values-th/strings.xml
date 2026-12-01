@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">สร้าง QR Code WiFi</string>
+    <string name="network_name">ชื่อ Wi-Fi (SSID)</string>
+    <string name="password">รหัสผ่าน</string>
+    <string name="show_password">แสดงรหัสผ่าน</string>
+    <string name="security">ความปลอดภัย</string>
+    <string name="sec_none">ไม่มี (เครือข่ายเปิด)</string>
+    <string name="hidden">เครือข่ายที่ซ่อนอยู่</string>
+    <string name="make">สร้าง QR Code</string>
+    <string name="share">แชร์ QR Code</string>
+    <string name="need_name">กรอกชื่อ Wi-Fi ก่อน</string>
+    <string name="scan_hint">แขกเพียงส่องกล้องมือถือ (หรือ Google Lens) ไปที่โค้ดนี้ก็เชื่อมต่อ Wi-Fi ได้โดยไม่ต้องพิมพ์รหัสผ่าน</string>
+    <string name="stays_here">ข้อมูล Wi-Fi ของคุณถูกบันทึกไว้ในโทรศัพท์เครื่องนี้เท่านั้น</string>
+    <string name="share_text">Wi-Fi: %1$s\nรหัสผ่าน: %2$s</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

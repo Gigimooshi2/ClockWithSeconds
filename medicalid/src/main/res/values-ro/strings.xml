@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ID medical</string>
+    <string name="name">Nume</string>
+    <string name="birth">Data nașterii</string>
+    <string name="blood">Grupa sanguină</string>
+    <string name="blood_unknown">Necunoscută</string>
+    <string name="allergies">Alergii și reacții</string>
+    <string name="conditions">Afecțiuni medicale</string>
+    <string name="medications">Medicamente</string>
+    <string name="notes">Alte note (greutate, înălțime, medic…)</string>
+    <string name="organ_donor">Donator de organe</string>
+    <string name="contact">Contact de urgență %1$d</string>
+    <string name="contact_name">Nume și relație</string>
+    <string name="contact_phone">Număr de telefon</string>
+    <string name="show_lock">Afișează pe ecranul de blocare</string>
+    <string name="lock_hint">ID-ul medical apare ca o notificare pe care echipajele de urgență o pot citi fără să deblocheze telefonul.</string>
+    <string name="save">Salvează</string>
+    <string name="edit">Editează</string>
+    <string name="empty">Adaugă informațiile medicale pe care ar trebui să le știe echipajele de urgență.</string>
+    <string name="call">Sună: %1$s</string>
+    <string name="yes">Da</string>
+    <string name="notif_channel">ID medical pe ecranul de blocare</string>
+    <string name="notif_title">ID MEDICAL: %1$s</string>
+    <string name="ice">Urgență</string>
+    <string name="allow_notifications">Permite notificările ca ID-ul medical să apară pe ecranul de blocare.</string>
+    <string name="stays_here">ID-ul medical este salvat doar pe acest telefon.</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

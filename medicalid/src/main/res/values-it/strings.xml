@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ID medico</string>
+    <string name="name">Nome</string>
+    <string name="birth">Data di nascita</string>
+    <string name="blood">Gruppo sanguigno</string>
+    <string name="blood_unknown">Non noto</string>
+    <string name="allergies">Allergie e reazioni</string>
+    <string name="conditions">Patologie</string>
+    <string name="medications">Farmaci</string>
+    <string name="notes">Altre note (peso, altezza, medico…)</string>
+    <string name="organ_donor">Donatore di organi</string>
+    <string name="contact">Contatto di emergenza %1$d</string>
+    <string name="contact_name">Nome e parentela</string>
+    <string name="contact_phone">Numero di telefono</string>
+    <string name="show_lock">Mostra nella schermata di blocco</string>
+    <string name="lock_hint">Il tuo ID medico appare come una notifica che i soccorritori possono leggere senza sbloccare il telefono.</string>
+    <string name="save">Salva</string>
+    <string name="edit">Modifica</string>
+    <string name="empty">Aggiungi le informazioni mediche che i soccorritori dovrebbero conoscere.</string>
+    <string name="call">Chiama %1$s</string>
+    <string name="yes">Sì</string>
+    <string name="notif_channel">ID medico nella schermata di blocco</string>
+    <string name="notif_title">ID MEDICO: %1$s</string>
+    <string name="ice">Emergenza</string>
+    <string name="allow_notifications">Consenti le notifiche per mostrare il tuo ID medico nella schermata di blocco.</string>
+    <string name="stays_here">Il tuo ID medico è salvato solo su questo telefono.</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

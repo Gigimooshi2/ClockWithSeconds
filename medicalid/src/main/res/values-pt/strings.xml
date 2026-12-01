@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ID Médica</string>
+    <string name="name">Nome</string>
+    <string name="birth">Data de nascimento</string>
+    <string name="blood">Tipo sanguíneo</string>
+    <string name="blood_unknown">Não sei</string>
+    <string name="allergies">Alergias e reações</string>
+    <string name="conditions">Condições médicas</string>
+    <string name="medications">Medicamentos</string>
+    <string name="notes">Outras observações (peso, altura, médico…)</string>
+    <string name="organ_donor">Doador de órgãos</string>
+    <string name="contact">Contato de emergência %1$d</string>
+    <string name="contact_name">Nome e parentesco</string>
+    <string name="contact_phone">Telefone</string>
+    <string name="show_lock">Mostrar na tela de bloqueio</string>
+    <string name="lock_hint">Sua ID Médica aparece como uma notificação que socorristas podem ler sem desbloquear o celular.</string>
+    <string name="save">Salvar</string>
+    <string name="edit">Editar</string>
+    <string name="empty">Adicione as informações médicas que os socorristas devem saber sobre você.</string>
+    <string name="call">Ligar para %1$s</string>
+    <string name="yes">Sim</string>
+    <string name="notif_channel">ID Médica na tela de bloqueio</string>
+    <string name="notif_title">ID MÉDICA: %1$s</string>
+    <string name="ice">Emergência</string>
+    <string name="allow_notifications">Permita as notificações para sua ID Médica aparecer na tela de bloqueio.</string>
+    <string name="stays_here">Sua ID Médica fica salva só neste celular.</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

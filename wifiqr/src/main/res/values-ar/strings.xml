@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">إنشاء رمز QR للواي فاي</string>
+    <string name="network_name">اسم شبكة الواي فاي (SSID)</string>
+    <string name="password">كلمة المرور</string>
+    <string name="show_password">إظهار كلمة المرور</string>
+    <string name="security">الأمان</string>
+    <string name="sec_none">بدون (شبكة مفتوحة)</string>
+    <string name="hidden">شبكة مخفية</string>
+    <string name="make">إنشاء رمز QR</string>
+    <string name="share">مشاركة رمز QR</string>
+    <string name="need_name">أدخل اسم شبكة الواي فاي أولاً</string>
+    <string name="scan_hint">يوجّه ضيوفك كاميرا الهاتف (أو عدسة Google) إلى هذا الرمز للاتصال بشبكتك دون كتابة كلمة المرور.</string>
+    <string name="stays_here">تُحفظ بيانات الواي فاي على هذا الهاتف فقط.</string>
+    <string name="share_text">الواي فاي: %1$s\nكلمة المرور: %2$s</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

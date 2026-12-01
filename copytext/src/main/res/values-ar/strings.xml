@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نسخ النص من الصورة</string>
+    <string name="share_target">نسخ النص</string>
+    <string name="pick">اختيار صورة</string>
+    <string name="camera">التقاط صورة</string>
+    <string name="script">نوع النص</string>
+    <string name="script_latin">الحروف اللاتينية (الإنجليزية، الفرنسية…)</string>
+    <string name="script_chinese">الصينية</string>
+    <string name="script_japanese">اليابانية</string>
+    <string name="script_korean">الكورية</string>
+    <string name="script_devanagari">الديفاناغارية (الهندية، الماراثية…)</string>
+    <string name="hint">اختر صورة أو التقط واحدة، وسيظهر النص الموجود فيها هنا جاهزًا للنسخ. يمكنك أيضًا مشاركة صورة من المعرض مع هذا التطبيق. (لا يدعم الحروف العربية حاليًا.)</string>
+    <string name="reading">جارٍ قراءة النص…</string>
+    <string name="no_text">لم يُعثر على نص. جرّب صورة أوضح أو نوع نص آخر.</string>
+    <string name="error">تعذّرت قراءة هذه الصورة.</string>
+    <string name="downloading">جارٍ تجهيز القارئ لهذا النوع من النص. تحقق من اتصالك بالإنترنت وحاول مجددًا بعد دقيقة.</string>
+    <string name="copy_all">نسخ الكل</string>
+    <string name="copied">تم النسخ</string>
+    <string name="share">مشاركة النص</string>
+    <string name="select_hint">نصيحة: اضغط مطولًا على النص لنسخ جزء منه فقط.</string>
+    <string name="no_camera">لم يُعثر على تطبيق كاميرا</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

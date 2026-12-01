@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Copy Text from Image</string>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~4500237263</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/2280221855</string>
+    <string name="share_target">Copy text</string>
+    <string name="pick">Choose image</string>
+    <string name="camera">Take photo</string>
+    <string name="script">Text type</string>
+    <string name="script_latin">Latin letters (English, Spanish, German…)</string>
+    <string name="script_chinese">Chinese</string>
+    <string name="script_japanese">Japanese</string>
+    <string name="script_korean">Korean</string>
+    <string name="script_devanagari">Devanagari (Hindi, Marathi…)</string>
+    <string name="hint">Choose an image or take a photo, and the text in it appears here, ready to copy. You can also share a photo to this app from your gallery.</string>
+    <string name="reading">Reading text…</string>
+    <string name="no_text">No text found. Try a sharper photo, or another text type.</string>
+    <string name="error">Couldn\'t read this image.</string>
+    <string name="downloading">Getting the reader for this text type ready. Check your internet connection and try again in a minute.</string>
+    <string name="copy_all">Copy all</string>
+    <string name="copied">Copied</string>
+    <string name="share">Share text</string>
+    <string name="select_hint">Tip: press and hold the text to copy just part of it.</string>
+    <string name="no_camera">No camera app found</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

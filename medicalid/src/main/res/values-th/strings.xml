@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">บัตรข้อมูลทางการแพทย์</string>
+    <string name="name">ชื่อ</string>
+    <string name="birth">วันเกิด</string>
+    <string name="blood">กรุ๊ปเลือด</string>
+    <string name="blood_unknown">ไม่ทราบ</string>
+    <string name="allergies">การแพ้และอาการแพ้</string>
+    <string name="conditions">โรคประจำตัว</string>
+    <string name="medications">ยาที่ใช้</string>
+    <string name="notes">หมายเหตุอื่นๆ (น้ำหนัก ส่วนสูง แพทย์…)</string>
+    <string name="organ_donor">ผู้บริจาคอวัยวะ</string>
+    <string name="contact">ผู้ติดต่อฉุกเฉิน %1$d</string>
+    <string name="contact_name">ชื่อและความสัมพันธ์</string>
+    <string name="contact_phone">หมายเลขโทรศัพท์</string>
+    <string name="show_lock">แสดงบนหน้าจอล็อก</string>
+    <string name="lock_hint">ข้อมูลทางการแพทย์ของคุณจะแสดงเป็นการแจ้งเตือนที่เจ้าหน้าที่กู้ภัยอ่านได้โดยไม่ต้องปลดล็อกโทรศัพท์</string>
+    <string name="save">บันทึก</string>
+    <string name="edit">แก้ไข</string>
+    <string name="empty">เพิ่มข้อมูลทางการแพทย์ที่เจ้าหน้าที่กู้ภัยควรรู้เกี่ยวกับคุณ</string>
+    <string name="call">โทรหา %1$s</string>
+    <string name="yes">ใช่</string>
+    <string name="notif_channel">ข้อมูลทางการแพทย์บนหน้าจอล็อก</string>
+    <string name="notif_title">ข้อมูลทางการแพทย์: %1$s</string>
+    <string name="ice">ฉุกเฉิน</string>
+    <string name="allow_notifications">อนุญาตการแจ้งเตือนเพื่อให้ข้อมูลทางการแพทย์แสดงบนหน้าจอล็อก</string>
+    <string name="stays_here">ข้อมูลทางการแพทย์ของคุณถูกบันทึกไว้ในโทรศัพท์เครื่องนี้เท่านั้น</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

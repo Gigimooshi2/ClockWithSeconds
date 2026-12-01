@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tıbbi Kimlik</string>
+    <string name="name">Ad</string>
+    <string name="birth">Doğum tarihi</string>
+    <string name="blood">Kan grubu</string>
+    <string name="blood_unknown">Bilinmiyor</string>
+    <string name="allergies">Alerjiler ve reaksiyonlar</string>
+    <string name="conditions">Tıbbi durumlar</string>
+    <string name="medications">İlaçlar</string>
+    <string name="notes">Diğer notlar (kilo, boy, doktor…)</string>
+    <string name="organ_donor">Organ bağışçısı</string>
+    <string name="contact">Acil durum kişisi %1$d</string>
+    <string name="contact_name">Ad ve yakınlık</string>
+    <string name="contact_phone">Telefon numarası</string>
+    <string name="show_lock">Kilit ekranında göster</string>
+    <string name="lock_hint">Tıbbi kimliğiniz, acil durum ekiplerinin telefonunuzun kilidini açmadan okuyabileceği bir bildirim olarak görünür.</string>
+    <string name="save">Kaydet</string>
+    <string name="edit">Düzenle</string>
+    <string name="empty">Acil durum ekiplerinin sizin hakkınızda bilmesi gereken tıbbi bilgileri ekleyin.</string>
+    <string name="call">%1$s kişisini ara</string>
+    <string name="yes">Evet</string>
+    <string name="notif_channel">Kilit ekranında tıbbi kimlik</string>
+    <string name="notif_title">TIBBİ KİMLİK: %1$s</string>
+    <string name="ice">Acil</string>
+    <string name="allow_notifications">Tıbbi kimliğinizin kilit ekranında görünmesi için bildirimlere izin verin.</string>
+    <string name="stays_here">Tıbbi kimliğiniz yalnızca bu telefonda saklanır.</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

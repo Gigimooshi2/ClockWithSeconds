@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Generatore QR Code WiFi</string>
+    <string name="network_name">Nome della rete Wi-Fi (SSID)</string>
+    <string name="password">Password</string>
+    <string name="show_password">Mostra password</string>
+    <string name="security">Sicurezza</string>
+    <string name="sec_none">Nessuna (rete aperta)</string>
+    <string name="hidden">Rete nascosta</string>
+    <string name="make">Crea codice QR</string>
+    <string name="share">Condividi codice QR</string>
+    <string name="need_name">Inserisci prima il nome della rete Wi-Fi</string>
+    <string name="scan_hint">Gli ospiti inquadrano questo codice con la fotocamera (o Google Lens) e si collegano al tuo Wi-Fi senza digitare la password.</string>
+    <string name="stays_here">I dati del tuo Wi-Fi restano salvati solo su questo telefono.</string>
+    <string name="share_text">Wi-Fi: %1$s\nPassword: %2$s</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

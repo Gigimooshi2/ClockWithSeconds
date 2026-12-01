@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Generator cod QR WiFi</string>
+    <string name="network_name">Numele rețelei Wi-Fi (SSID)</string>
+    <string name="password">Parolă</string>
+    <string name="show_password">Afișează parola</string>
+    <string name="security">Securitate</string>
+    <string name="sec_none">Fără (rețea deschisă)</string>
+    <string name="hidden">Rețea ascunsă</string>
+    <string name="make">Creează codul QR</string>
+    <string name="share">Distribuie codul QR</string>
+    <string name="need_name">Introdu mai întâi numele rețelei Wi-Fi</string>
+    <string name="scan_hint">Invitații îndreaptă camera telefonului (sau Google Lens) spre acest cod și se conectează la Wi-Fi fără să scrie parola.</string>
+    <string name="stays_here">Datele rețelei Wi-Fi sunt salvate doar pe acest telefon.</string>
+    <string name="share_text">Wi-Fi: %1$s\nParolă: %2$s</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tekst uit afbeelding kopiëren</string>
+    <string name="share_target">Tekst kopiëren</string>
+    <string name="pick">Afbeelding kiezen</string>
+    <string name="camera">Foto maken</string>
+    <string name="script">Soort tekst</string>
+    <string name="script_latin">Latijns schrift (Nederlands, Engels…)</string>
+    <string name="script_chinese">Chinees</string>
+    <string name="script_japanese">Japans</string>
+    <string name="script_korean">Koreaans</string>
+    <string name="script_devanagari">Devanagari (Hindi, Marathi…)</string>
+    <string name="hint">Kies een afbeelding of maak een foto, en de tekst erin verschijnt hier, klaar om te kopiëren. Je kunt ook een foto vanuit je galerij met deze app delen.</string>
+    <string name="reading">Tekst lezen…</string>
+    <string name="no_text">Geen tekst gevonden. Probeer een scherpere foto of een ander soort tekst.</string>
+    <string name="error">Deze afbeelding kon niet worden gelezen.</string>
+    <string name="downloading">De lezer voor dit soort tekst wordt klaargezet. Controleer je internetverbinding en probeer het over een minuut opnieuw.</string>
+    <string name="copy_all">Alles kopiëren</string>
+    <string name="copied">Gekopieerd</string>
+    <string name="share">Tekst delen</string>
+    <string name="select_hint">Tip: houd de tekst ingedrukt om maar een deel te kopiëren.</string>
+    <string name="no_camera">Geen camera-app gevonden</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

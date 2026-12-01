@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Генератор QR-коду Wi-Fi</string>
+    <string name="network_name">Назва мережі Wi-Fi (SSID)</string>
+    <string name="password">Пароль</string>
+    <string name="show_password">Показати пароль</string>
+    <string name="security">Захист</string>
+    <string name="sec_none">Немає (відкрита мережа)</string>
+    <string name="hidden">Прихована мережа</string>
+    <string name="make">Створити QR-код</string>
+    <string name="share">Поділитися QR-кодом</string>
+    <string name="need_name">Спершу введіть назву мережі Wi-Fi</string>
+    <string name="scan_hint">Гості наводять камеру телефона (або Google Lens) на цей код і підключаються до вашого Wi-Fi без введення пароля.</string>
+    <string name="stays_here">Дані вашого Wi-Fi зберігаються лише на цьому телефоні.</string>
+    <string name="share_text">Wi-Fi: %1$s\nПароль: %2$s</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kopiuj tekst z obrazu</string>
+    <string name="share_target">Kopiuj tekst</string>
+    <string name="pick">Wybierz obraz</string>
+    <string name="camera">Zrób zdjęcie</string>
+    <string name="script">Rodzaj tekstu</string>
+    <string name="script_latin">Alfabet łaciński (polski, angielski…)</string>
+    <string name="script_chinese">Chiński</string>
+    <string name="script_japanese">Japoński</string>
+    <string name="script_korean">Koreański</string>
+    <string name="script_devanagari">Dewanagari (hindi, marathi…)</string>
+    <string name="hint">Wybierz obraz lub zrób zdjęcie, a tekst z niego pojawi się tutaj, gotowy do skopiowania. Możesz też udostępnić zdjęcie z galerii tej aplikacji.</string>
+    <string name="reading">Odczytywanie tekstu…</string>
+    <string name="no_text">Nie znaleziono tekstu. Spróbuj ostrzejszego zdjęcia lub innego rodzaju tekstu.</string>
+    <string name="error">Nie udało się odczytać tego obrazu.</string>
+    <string name="downloading">Przygotowuję czytnik dla tego rodzaju tekstu. Sprawdź połączenie z internetem i spróbuj ponownie za minutę.</string>
+    <string name="copy_all">Kopiuj wszystko</string>
+    <string name="copied">Skopiowano</string>
+    <string name="share">Udostępnij tekst</string>
+    <string name="select_hint">Wskazówka: przytrzymaj tekst, aby skopiować tylko jego część.</string>
+    <string name="no_camera">Nie znaleziono aplikacji aparatu</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ID y tế</string>
+    <string name="name">Họ tên</string>
+    <string name="birth">Ngày sinh</string>
+    <string name="blood">Nhóm máu</string>
+    <string name="blood_unknown">Không rõ</string>
+    <string name="allergies">Dị ứng và phản ứng</string>
+    <string name="conditions">Bệnh lý</string>
+    <string name="medications">Thuốc đang dùng</string>
+    <string name="notes">Ghi chú khác (cân nặng, chiều cao, bác sĩ…)</string>
+    <string name="organ_donor">Người hiến tạng</string>
+    <string name="contact">Liên hệ khẩn cấp %1$d</string>
+    <string name="contact_name">Tên và mối quan hệ</string>
+    <string name="contact_phone">Số điện thoại</string>
+    <string name="show_lock">Hiện trên màn hình khóa</string>
+    <string name="lock_hint">ID y tế của bạn hiện dưới dạng thông báo để nhân viên cấp cứu đọc được mà không cần mở khóa điện thoại.</string>
+    <string name="save">Lưu</string>
+    <string name="edit">Sửa</string>
+    <string name="empty">Thêm thông tin y tế mà nhân viên cấp cứu cần biết về bạn.</string>
+    <string name="call">Gọi %1$s</string>
+    <string name="yes">Có</string>
+    <string name="notif_channel">ID y tế trên màn hình khóa</string>
+    <string name="notif_title">ID Y TẾ: %1$s</string>
+    <string name="ice">Khẩn cấp</string>
+    <string name="allow_notifications">Hãy cho phép thông báo để ID y tế hiện trên màn hình khóa.</string>
+    <string name="stays_here">ID y tế của bạn chỉ được lưu trên điện thoại này.</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

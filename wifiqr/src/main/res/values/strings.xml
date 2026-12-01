@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">WiFi QR Code Generator</string>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~1982332249</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/3594796817</string>
+    <string name="network_name">Wi-Fi name (SSID)</string>
+    <string name="password">Password</string>
+    <string name="show_password">Show password</string>
+    <string name="security">Security</string>
+    <string name="sec_wpa" translatable="false">WPA / WPA2 / WPA3</string>
+    <string name="sec_wep" translatable="false">WEP</string>
+    <string name="sec_none">None (open network)</string>
+    <string name="hidden">Hidden network</string>
+    <string name="make">Make QR code</string>
+    <string name="share">Share QR code</string>
+    <string name="need_name">Enter the Wi-Fi name first</string>
+    <string name="scan_hint">Guests point their phone camera (or Google Lens) at this code to join your Wi-Fi without typing the password.</string>
+    <string name="stays_here">Your Wi-Fi details are saved only on this phone.</string>
+    <string name="share_text">Wi-Fi: %1$s\nPassword: %2$s</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

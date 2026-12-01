@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">העתקת טקסט מתמונה</string>
+    <string name="share_target">העתקת טקסט</string>
+    <string name="pick">בחירת תמונה</string>
+    <string name="camera">צילום תמונה</string>
+    <string name="script">סוג הטקסט</string>
+    <string name="script_latin">אותיות לטיניות (אנגלית, ספרדית…)</string>
+    <string name="script_chinese">סינית</string>
+    <string name="script_japanese">יפנית</string>
+    <string name="script_korean">קוריאנית</string>
+    <string name="script_devanagari">דוונאגרי (הינדי, מראטהי…)</string>
+    <string name="hint">בוחרים תמונה או מצלמים, והטקסט שבה מופיע כאן מוכן להעתקה. אפשר גם לשתף תמונה מהגלריה לאפליקציה. (עברית עדיין לא נתמכת.)</string>
+    <string name="reading">קורא את הטקסט…</string>
+    <string name="no_text">לא נמצא טקסט. כדאי לנסות תמונה חדה יותר או סוג טקסט אחר.</string>
+    <string name="error">לא הצלחנו לקרוא את התמונה.</string>
+    <string name="downloading">מכינים את הקורא לסוג הטקסט הזה. כדאי לבדוק את החיבור לאינטרנט ולנסות שוב בעוד דקה.</string>
+    <string name="copy_all">העתקת הכול</string>
+    <string name="copied">הועתק</string>
+    <string name="share">שיתוף הטקסט</string>
+    <string name="select_hint">טיפ: לחיצה ארוכה על הטקסט מאפשרת להעתיק רק חלק ממנו.</string>
+    <string name="no_camera">לא נמצאה אפליקציית מצלמה</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

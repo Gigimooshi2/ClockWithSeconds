@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">의료 ID</string>
+    <string name="name">이름</string>
+    <string name="birth">생년월일</string>
+    <string name="blood">혈액형</string>
+    <string name="blood_unknown">모름</string>
+    <string name="allergies">알레르기 및 반응</string>
+    <string name="conditions">질환</string>
+    <string name="medications">복용 중인 약</string>
+    <string name="notes">기타 메모(체중, 키, 주치의 등)</string>
+    <string name="organ_donor">장기 기증자</string>
+    <string name="contact">긴급 연락처 %1$d</string>
+    <string name="contact_name">이름 및 관계</string>
+    <string name="contact_phone">전화번호</string>
+    <string name="show_lock">잠금 화면에 표시</string>
+    <string name="lock_hint">의료 ID가 알림으로 표시되어 구급대원이 휴대폰 잠금을 풀지 않고도 읽을 수 있습니다.</string>
+    <string name="save">저장</string>
+    <string name="edit">수정</string>
+    <string name="empty">구급대원이 알아야 할 의료 정보를 입력하세요.</string>
+    <string name="call">%1$s에게 전화</string>
+    <string name="yes">예</string>
+    <string name="notif_channel">잠금 화면의 의료 ID</string>
+    <string name="notif_title">의료 ID: %1$s</string>
+    <string name="ice">긴급</string>
+    <string name="allow_notifications">잠금 화면에 의료 ID를 표시하려면 알림을 허용하세요.</string>
+    <string name="stays_here">의료 ID는 이 휴대폰에만 저장됩니다.</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

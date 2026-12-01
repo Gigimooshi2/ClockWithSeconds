@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ID Medis</string>
+    <string name="name">Nama</string>
+    <string name="birth">Tanggal lahir</string>
+    <string name="blood">Golongan darah</string>
+    <string name="blood_unknown">Tidak tahu</string>
+    <string name="allergies">Alergi dan reaksi</string>
+    <string name="conditions">Kondisi medis</string>
+    <string name="medications">Obat-obatan</string>
+    <string name="notes">Catatan lain (berat, tinggi, dokter…)</string>
+    <string name="organ_donor">Donor organ</string>
+    <string name="contact">Kontak darurat %1$d</string>
+    <string name="contact_name">Nama dan hubungan</string>
+    <string name="contact_phone">Nomor telepon</string>
+    <string name="show_lock">Tampilkan di layar kunci</string>
+    <string name="lock_hint">ID Medis Anda muncul sebagai notifikasi yang bisa dibaca petugas darurat tanpa membuka kunci ponsel.</string>
+    <string name="save">Simpan</string>
+    <string name="edit">Edit</string>
+    <string name="empty">Tambahkan informasi medis yang perlu diketahui petugas darurat tentang Anda.</string>
+    <string name="call">Telepon %1$s</string>
+    <string name="yes">Ya</string>
+    <string name="notif_channel">ID Medis di layar kunci</string>
+    <string name="notif_title">ID MEDIS: %1$s</string>
+    <string name="ice">Darurat</string>
+    <string name="allow_notifications">Izinkan notifikasi agar ID Medis tampil di layar kunci.</string>
+    <string name="stays_here">ID Medis Anda hanya disimpan di ponsel ini.</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

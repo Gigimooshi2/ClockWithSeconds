@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">와이파이 QR코드 생성기</string>
+    <string name="network_name">와이파이 이름(SSID)</string>
+    <string name="password">비밀번호</string>
+    <string name="show_password">비밀번호 표시</string>
+    <string name="security">보안</string>
+    <string name="sec_none">없음(개방형 네트워크)</string>
+    <string name="hidden">숨겨진 네트워크</string>
+    <string name="make">QR코드 만들기</string>
+    <string name="share">QR코드 공유</string>
+    <string name="need_name">먼저 와이파이 이름을 입력하세요</string>
+    <string name="scan_hint">손님이 휴대폰 카메라(또는 Google 렌즈)로 이 코드를 비추면 비밀번호를 입력하지 않고 와이파이에 연결됩니다.</string>
+    <string name="stays_here">와이파이 정보는 이 휴대폰에만 저장됩니다.</string>
+    <string name="share_text">와이파이: %1$s\n비밀번호: %2$s</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tạo mã QR WiFi</string>
+    <string name="network_name">Tên Wi-Fi (SSID)</string>
+    <string name="password">Mật khẩu</string>
+    <string name="show_password">Hiện mật khẩu</string>
+    <string name="security">Bảo mật</string>
+    <string name="sec_none">Không có (mạng mở)</string>
+    <string name="hidden">Mạng ẩn</string>
+    <string name="make">Tạo mã QR</string>
+    <string name="share">Chia sẻ mã QR</string>
+    <string name="need_name">Hãy nhập tên Wi-Fi trước</string>
+    <string name="scan_hint">Khách chỉ cần hướng camera điện thoại (hoặc Google Ống kính) vào mã này để kết nối Wi-Fi mà không cần gõ mật khẩu.</string>
+    <string name="stays_here">Thông tin Wi-Fi của bạn chỉ được lưu trên điện thoại này.</string>
+    <string name="share_text">Wi-Fi: %1$s\nMật khẩu: %2$s</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

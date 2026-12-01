@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notfallpass</string>
+    <string name="name">Name</string>
+    <string name="birth">Geburtsdatum</string>
+    <string name="blood">Blutgruppe</string>
+    <string name="blood_unknown">Unbekannt</string>
+    <string name="allergies">Allergien und Reaktionen</string>
+    <string name="conditions">Erkrankungen</string>
+    <string name="medications">Medikamente</string>
+    <string name="notes">Weitere Hinweise (Gewicht, Größe, Arzt…)</string>
+    <string name="organ_donor">Organspender</string>
+    <string name="contact">Notfallkontakt %1$d</string>
+    <string name="contact_name">Name und Beziehung</string>
+    <string name="contact_phone">Telefonnummer</string>
+    <string name="show_lock">Auf dem Sperrbildschirm zeigen</string>
+    <string name="lock_hint">Dein Notfallpass erscheint als Benachrichtigung, die Rettungskräfte lesen können, ohne dein Handy zu entsperren.</string>
+    <string name="save">Speichern</string>
+    <string name="edit">Bearbeiten</string>
+    <string name="empty">Trage die medizinischen Infos ein, die Rettungskräfte über dich wissen sollten.</string>
+    <string name="call">%1$s anrufen</string>
+    <string name="yes">Ja</string>
+    <string name="notif_channel">Notfallpass auf dem Sperrbildschirm</string>
+    <string name="notif_title">NOTFALLPASS: %1$s</string>
+    <string name="ice">Notfall</string>
+    <string name="allow_notifications">Erlaube Benachrichtigungen, damit dein Notfallpass auf dem Sperrbildschirm erscheint.</string>
+    <string name="stays_here">Dein Notfallpass wird nur auf diesem Handy gespeichert.</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Медична картка</string>
+    <string name="name">Ім\'я</string>
+    <string name="birth">Дата народження</string>
+    <string name="blood">Група крові</string>
+    <string name="blood_unknown">Невідомо</string>
+    <string name="allergies">Алергії та реакції</string>
+    <string name="conditions">Захворювання</string>
+    <string name="medications">Ліки</string>
+    <string name="notes">Інші нотатки (вага, зріст, лікар…)</string>
+    <string name="organ_donor">Донор органів</string>
+    <string name="contact">Екстрений контакт %1$d</string>
+    <string name="contact_name">Ім\'я та ким доводиться</string>
+    <string name="contact_phone">Номер телефону</string>
+    <string name="show_lock">Показувати на екрані блокування</string>
+    <string name="lock_hint">Ваша медична картка з\'являється як сповіщення, яке рятувальники можуть прочитати, не розблоковуючи телефон.</string>
+    <string name="save">Зберегти</string>
+    <string name="edit">Змінити</string>
+    <string name="empty">Додайте медичні дані, які мають знати рятувальники.</string>
+    <string name="call">Подзвонити: %1$s</string>
+    <string name="yes">Так</string>
+    <string name="notif_channel">Медична картка на екрані блокування</string>
+    <string name="notif_title">МЕДИЧНА КАРТКА: %1$s</string>
+    <string name="ice">SOS</string>
+    <string name="allow_notifications">Дозвольте сповіщення, щоб медична картка показувалася на екрані блокування.</string>
+    <string name="stays_here">Ваша медична картка зберігається лише на цьому телефоні.</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

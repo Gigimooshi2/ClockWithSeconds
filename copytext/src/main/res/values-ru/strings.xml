@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Скопировать текст с фото</string>
+    <string name="share_target">Скопировать текст</string>
+    <string name="pick">Выбрать изображение</string>
+    <string name="camera">Сделать фото</string>
+    <string name="script">Тип текста</string>
+    <string name="script_latin">Латиница (английский, немецкий…)</string>
+    <string name="script_chinese">Китайский</string>
+    <string name="script_japanese">Японский</string>
+    <string name="script_korean">Корейский</string>
+    <string name="script_devanagari">Деванагари (хинди, маратхи…)</string>
+    <string name="hint">Выберите изображение или сделайте фото — текст с него появится здесь, готовый к копированию. Можно также поделиться фото из галереи с этим приложением. (Кириллица пока не распознаётся.)</string>
+    <string name="reading">Распознаём текст…</string>
+    <string name="no_text">Текст не найден. Попробуйте более чёткое фото или другой тип текста.</string>
+    <string name="error">Не удалось прочитать это изображение.</string>
+    <string name="downloading">Готовим распознавание для этого типа текста. Проверьте интернет и повторите через минуту.</string>
+    <string name="copy_all">Копировать всё</string>
+    <string name="copied">Скопировано</string>
+    <string name="share">Поделиться текстом</string>
+    <string name="select_hint">Совет: нажмите и удерживайте текст, чтобы скопировать только часть.</string>
+    <string name="no_camera">Приложение камеры не найдено</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

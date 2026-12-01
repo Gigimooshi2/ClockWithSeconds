@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Copiază text din imagine</string>
+    <string name="share_target">Copiază textul</string>
+    <string name="pick">Alege imaginea</string>
+    <string name="camera">Fă o poză</string>
+    <string name="script">Tip de text</string>
+    <string name="script_latin">Alfabet latin (română, engleză…)</string>
+    <string name="script_chinese">Chineză</string>
+    <string name="script_japanese">Japoneză</string>
+    <string name="script_korean">Coreeană</string>
+    <string name="script_devanagari">Devanagari (hindi, marathi…)</string>
+    <string name="hint">Alege o imagine sau fă o poză, iar textul din ea apare aici, gata de copiat. Poți și să trimiți o poză din galerie către această aplicație.</string>
+    <string name="reading">Se citește textul…</string>
+    <string name="no_text">Nu s-a găsit text. Încearcă o poză mai clară sau alt tip de text.</string>
+    <string name="error">Imaginea nu a putut fi citită.</string>
+    <string name="downloading">Se pregătește cititorul pentru acest tip de text. Verifică internetul și încearcă din nou peste un minut.</string>
+    <string name="copy_all">Copiază tot</string>
+    <string name="copied">Copiat</string>
+    <string name="share">Distribuie textul</string>
+    <string name="select_hint">Sfat: ține apăsat pe text pentru a copia doar o parte.</string>
+    <string name="no_camera">Nu s-a găsit nicio aplicație de cameră</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

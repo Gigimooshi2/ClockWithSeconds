@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karta medyczna</string>
+    <string name="name">Imię i nazwisko</string>
+    <string name="birth">Data urodzenia</string>
+    <string name="blood">Grupa krwi</string>
+    <string name="blood_unknown">Nieznana</string>
+    <string name="allergies">Alergie i reakcje</string>
+    <string name="conditions">Choroby</string>
+    <string name="medications">Leki</string>
+    <string name="notes">Inne uwagi (waga, wzrost, lekarz…)</string>
+    <string name="organ_donor">Dawca narządów</string>
+    <string name="contact">Kontakt alarmowy %1$d</string>
+    <string name="contact_name">Imię i pokrewieństwo</string>
+    <string name="contact_phone">Numer telefonu</string>
+    <string name="show_lock">Pokaż na ekranie blokady</string>
+    <string name="lock_hint">Twoja karta medyczna pojawia się jako powiadomienie, które ratownicy mogą przeczytać bez odblokowania telefonu.</string>
+    <string name="save">Zapisz</string>
+    <string name="edit">Edytuj</string>
+    <string name="empty">Dodaj informacje medyczne, które ratownicy powinni o Tobie wiedzieć.</string>
+    <string name="call">Zadzwoń: %1$s</string>
+    <string name="yes">Tak</string>
+    <string name="notif_channel">Karta medyczna na ekranie blokady</string>
+    <string name="notif_title">KARTA MEDYCZNA: %1$s</string>
+    <string name="ice">ICE</string>
+    <string name="allow_notifications">Zezwól na powiadomienia, aby karta medyczna była widoczna na ekranie blokady.</string>
+    <string name="stays_here">Twoja karta medyczna jest zapisana tylko na tym telefonie.</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pembuat Kode QR WiFi</string>
+    <string name="network_name">Nama Wi-Fi (SSID)</string>
+    <string name="password">Kata sandi</string>
+    <string name="show_password">Tampilkan kata sandi</string>
+    <string name="security">Keamanan</string>
+    <string name="sec_none">Tanpa (jaringan terbuka)</string>
+    <string name="hidden">Jaringan tersembunyi</string>
+    <string name="make">Buat kode QR</string>
+    <string name="share">Bagikan kode QR</string>
+    <string name="need_name">Masukkan nama Wi-Fi terlebih dahulu</string>
+    <string name="scan_hint">Tamu cukup mengarahkan kamera ponsel (atau Google Lens) ke kode ini untuk terhubung ke Wi-Fi Anda tanpa mengetik kata sandi.</string>
+    <string name="stays_here">Data Wi-Fi Anda hanya disimpan di ponsel ini.</string>
+    <string name="share_text">Wi-Fi: %1$s\nKata sandi: %2$s</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

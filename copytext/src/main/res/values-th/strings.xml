@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">คัดลอกข้อความจากรูปภาพ</string>
+    <string name="share_target">คัดลอกข้อความ</string>
+    <string name="pick">เลือกรูปภาพ</string>
+    <string name="camera">ถ่ายรูป</string>
+    <string name="script">ประเภทข้อความ</string>
+    <string name="script_latin">อักษรละติน (อังกฤษ สเปน ฯลฯ)</string>
+    <string name="script_chinese">จีน</string>
+    <string name="script_japanese">ญี่ปุ่น</string>
+    <string name="script_korean">เกาหลี</string>
+    <string name="script_devanagari">เทวนาครี (ฮินดี มราฐี ฯลฯ)</string>
+    <string name="hint">เลือกรูปภาพหรือถ่ายรูป แล้วข้อความในรูปจะปรากฏที่นี่ พร้อมให้คัดลอก คุณยังแชร์รูปจากแกลเลอรีมาที่แอปนี้ได้ด้วย (ยังไม่รองรับอักษรไทย)</string>
+    <string name="reading">กำลังอ่านข้อความ…</string>
+    <string name="no_text">ไม่พบข้อความ ลองใช้รูปที่ชัดขึ้นหรือเลือกประเภทข้อความอื่น</string>
+    <string name="error">อ่านรูปภาพนี้ไม่ได้</string>
+    <string name="downloading">กำลังเตรียมตัวอ่านสำหรับข้อความประเภทนี้ ตรวจสอบอินเทอร์เน็ตแล้วลองใหม่ในอีกหนึ่งนาที</string>
+    <string name="copy_all">คัดลอกทั้งหมด</string>
+    <string name="copied">คัดลอกแล้ว</string>
+    <string name="share">แชร์ข้อความ</string>
+    <string name="select_hint">เคล็ดลับ: กดข้อความค้างไว้เพื่อคัดลอกเพียงบางส่วน</string>
+    <string name="no_camera">ไม่พบแอปกล้อง</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

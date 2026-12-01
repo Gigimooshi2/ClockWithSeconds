@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ID médica</string>
+    <string name="name">Nombre</string>
+    <string name="birth">Fecha de nacimiento</string>
+    <string name="blood">Grupo sanguíneo</string>
+    <string name="blood_unknown">Desconocido</string>
+    <string name="allergies">Alergias y reacciones</string>
+    <string name="conditions">Afecciones médicas</string>
+    <string name="medications">Medicamentos</string>
+    <string name="notes">Otras notas (peso, altura, médico…)</string>
+    <string name="organ_donor">Donante de órganos</string>
+    <string name="contact">Contacto de emergencia %1$d</string>
+    <string name="contact_name">Nombre y parentesco</string>
+    <string name="contact_phone">Número de teléfono</string>
+    <string name="show_lock">Mostrar en la pantalla de bloqueo</string>
+    <string name="lock_hint">Tu ID médica aparece como una notificación que el personal de emergencias puede leer sin desbloquear tu teléfono.</string>
+    <string name="save">Guardar</string>
+    <string name="edit">Editar</string>
+    <string name="empty">Añade la información médica que el personal de emergencias debería saber sobre ti.</string>
+    <string name="call">Llamar a %1$s</string>
+    <string name="yes">Sí</string>
+    <string name="notif_channel">ID médica en la pantalla de bloqueo</string>
+    <string name="notif_title">ID MÉDICA: %1$s</string>
+    <string name="ice">Emergencia</string>
+    <string name="allow_notifications">Permite las notificaciones para que tu ID médica aparezca en la pantalla de bloqueo.</string>
+    <string name="stays_here">Tu ID médica se guarda solo en este teléfono.</string>
+    <string name="privacy_settings">Configuración de privacidad</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Copiar texto da imagem</string>
+    <string name="share_target">Copiar texto</string>
+    <string name="pick">Escolher imagem</string>
+    <string name="camera">Tirar foto</string>
+    <string name="script">Tipo de texto</string>
+    <string name="script_latin">Alfabeto latino (português, inglês, espanhol…)</string>
+    <string name="script_chinese">Chinês</string>
+    <string name="script_japanese">Japonês</string>
+    <string name="script_korean">Coreano</string>
+    <string name="script_devanagari">Devanágari (hindi, marati…)</string>
+    <string name="hint">Escolha uma imagem ou tire uma foto e o texto dela aparece aqui, pronto para copiar. Você também pode compartilhar uma foto da galeria com este app.</string>
+    <string name="reading">Lendo o texto…</string>
+    <string name="no_text">Nenhum texto encontrado. Tente uma foto mais nítida ou outro tipo de texto.</string>
+    <string name="error">Não foi possível ler esta imagem.</string>
+    <string name="downloading">Preparando o leitor para este tipo de texto. Verifique sua internet e tente de novo em um minuto.</string>
+    <string name="copy_all">Copiar tudo</string>
+    <string name="copied">Copiado</string>
+    <string name="share">Compartilhar texto</string>
+    <string name="select_hint">Dica: toque e segure o texto para copiar só uma parte.</string>
+    <string name="no_camera">Nenhum app de câmera encontrado</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

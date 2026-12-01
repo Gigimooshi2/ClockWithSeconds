@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WLAN QR-Code Generator</string>
+    <string name="network_name">WLAN-Name (SSID)</string>
+    <string name="password">Passwort</string>
+    <string name="show_password">Passwort anzeigen</string>
+    <string name="security">Sicherheit</string>
+    <string name="sec_none">Keine (offenes Netzwerk)</string>
+    <string name="hidden">Verstecktes Netzwerk</string>
+    <string name="make">QR-Code erstellen</string>
+    <string name="share">QR-Code teilen</string>
+    <string name="need_name">Gib zuerst den WLAN-Namen ein</string>
+    <string name="scan_hint">Gäste richten die Handykamera (oder Google Lens) auf diesen Code und verbinden sich ohne Passworteingabe mit deinem WLAN.</string>
+    <string name="stays_here">Deine WLAN-Daten werden nur auf diesem Handy gespeichert.</string>
+    <string name="share_text">WLAN: %1$s\nPasswort: %2$s</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الهوية الطبية</string>
+    <string name="name">الاسم</string>
+    <string name="birth">تاريخ الميلاد</string>
+    <string name="blood">فصيلة الدم</string>
+    <string name="blood_unknown">غير معروفة</string>
+    <string name="allergies">الحساسية وردود الفعل</string>
+    <string name="conditions">الحالات المرضية</string>
+    <string name="medications">الأدوية</string>
+    <string name="notes">ملاحظات أخرى (الوزن، الطول، الطبيب…)</string>
+    <string name="organ_donor">متبرع بالأعضاء</string>
+    <string name="contact">جهة اتصال للطوارئ %1$d</string>
+    <string name="contact_name">الاسم وصلة القرابة</string>
+    <string name="contact_phone">رقم الهاتف</string>
+    <string name="show_lock">العرض على شاشة القفل</string>
+    <string name="lock_hint">تظهر هويتك الطبية كإشعار يمكن لفرق الإسعاف قراءته دون فتح قفل هاتفك.</string>
+    <string name="save">حفظ</string>
+    <string name="edit">تعديل</string>
+    <string name="empty">أضف المعلومات الطبية التي يجب أن تعرفها فرق الإسعاف عنك.</string>
+    <string name="call">الاتصال بـ %1$s</string>
+    <string name="yes">نعم</string>
+    <string name="notif_channel">الهوية الطبية على شاشة القفل</string>
+    <string name="notif_title">الهوية الطبية: %1$s</string>
+    <string name="ice">طوارئ</string>
+    <string name="allow_notifications">اسمح بالإشعارات لتظهر هويتك الطبية على شاشة القفل.</string>
+    <string name="stays_here">تُحفظ هويتك الطبية على هذا الهاتف فقط.</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

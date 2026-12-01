@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sao chép chữ từ ảnh</string>
+    <string name="share_target">Sao chép chữ</string>
+    <string name="pick">Chọn ảnh</string>
+    <string name="camera">Chụp ảnh</string>
+    <string name="script">Loại chữ</string>
+    <string name="script_latin">Chữ Latinh (tiếng Việt, tiếng Anh…)</string>
+    <string name="script_chinese">Tiếng Trung</string>
+    <string name="script_japanese">Tiếng Nhật</string>
+    <string name="script_korean">Tiếng Hàn</string>
+    <string name="script_devanagari">Devanagari (tiếng Hindi, Marathi…)</string>
+    <string name="hint">Chọn ảnh hoặc chụp ảnh, chữ trong ảnh sẽ hiện ở đây, sẵn sàng để sao chép. Bạn cũng có thể chia sẻ ảnh từ thư viện sang ứng dụng này.</string>
+    <string name="reading">Đang đọc chữ…</string>
+    <string name="no_text">Không tìm thấy chữ. Hãy thử ảnh rõ hơn hoặc loại chữ khác.</string>
+    <string name="error">Không đọc được ảnh này.</string>
+    <string name="downloading">Đang chuẩn bị bộ đọc cho loại chữ này. Hãy kiểm tra kết nối internet và thử lại sau một phút.</string>
+    <string name="copy_all">Sao chép tất cả</string>
+    <string name="copied">Đã sao chép</string>
+    <string name="share">Chia sẻ chữ</string>
+    <string name="select_hint">Mẹo: nhấn giữ chữ để chỉ sao chép một phần.</string>
+    <string name="no_camera">Không tìm thấy ứng dụng máy ảnh</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

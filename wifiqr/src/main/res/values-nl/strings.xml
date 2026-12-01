@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiFi QR-code Generator</string>
+    <string name="network_name">Wifi-naam (SSID)</string>
+    <string name="password">Wachtwoord</string>
+    <string name="show_password">Wachtwoord tonen</string>
+    <string name="security">Beveiliging</string>
+    <string name="sec_none">Geen (open netwerk)</string>
+    <string name="hidden">Verborgen netwerk</string>
+    <string name="make">QR-code maken</string>
+    <string name="share">QR-code delen</string>
+    <string name="need_name">Vul eerst de wifi-naam in</string>
+    <string name="scan_hint">Gasten richten hun telefooncamera (of Google Lens) op deze code en maken verbinding met je wifi zonder het wachtwoord te typen.</string>
+    <string name="stays_here">Je wifi-gegevens worden alleen op deze telefoon bewaard.</string>
+    <string name="share_text">Wifi: %1$s\nWachtwoord: %2$s</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

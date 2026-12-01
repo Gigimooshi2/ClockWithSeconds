@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">תעודה רפואית</string>
+    <string name="name">שם</string>
+    <string name="birth">תאריך לידה</string>
+    <string name="blood">סוג דם</string>
+    <string name="blood_unknown">לא ידוע</string>
+    <string name="allergies">אלרגיות ותגובות</string>
+    <string name="conditions">מצבים רפואיים</string>
+    <string name="medications">תרופות</string>
+    <string name="notes">הערות נוספות (משקל, גובה, רופא…)</string>
+    <string name="organ_donor">תורם איברים</string>
+    <string name="contact">איש קשר לחירום %1$d</string>
+    <string name="contact_name">שם וקרבה</string>
+    <string name="contact_phone">מספר טלפון</string>
+    <string name="show_lock">הצגה במסך הנעילה</string>
+    <string name="lock_hint">התעודה הרפואית מופיעה כהתראה שצוותי חירום יכולים לקרוא בלי לפתוח את הטלפון.</string>
+    <string name="save">שמירה</string>
+    <string name="edit">עריכה</string>
+    <string name="empty">כדאי להוסיף את המידע הרפואי שצוותי חירום צריכים לדעת עליך.</string>
+    <string name="call">התקשרות אל %1$s</string>
+    <string name="yes">כן</string>
+    <string name="notif_channel">תעודה רפואית במסך הנעילה</string>
+    <string name="notif_title">תעודה רפואית: %1$s</string>
+    <string name="ice">חירום</string>
+    <string name="allow_notifications">צריך לאשר התראות כדי שהתעודה הרפואית תופיע במסך הנעילה.</string>
+    <string name="stays_here">התעודה הרפואית נשמרת רק בטלפון הזה.</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

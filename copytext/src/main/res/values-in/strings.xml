@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Salin Teks dari Gambar</string>
+    <string name="share_target">Salin teks</string>
+    <string name="pick">Pilih gambar</string>
+    <string name="camera">Ambil foto</string>
+    <string name="script">Jenis teks</string>
+    <string name="script_latin">Huruf Latin (Indonesia, Inggris…)</string>
+    <string name="script_chinese">Mandarin</string>
+    <string name="script_japanese">Jepang</string>
+    <string name="script_korean">Korea</string>
+    <string name="script_devanagari">Dewanagari (Hindi, Marathi…)</string>
+    <string name="hint">Pilih gambar atau ambil foto, lalu teks di dalamnya muncul di sini dan siap disalin. Anda juga bisa membagikan foto dari galeri ke aplikasi ini.</string>
+    <string name="reading">Membaca teks…</string>
+    <string name="no_text">Tidak ada teks. Coba foto yang lebih jelas atau jenis teks lain.</string>
+    <string name="error">Gambar ini tidak bisa dibaca.</string>
+    <string name="downloading">Menyiapkan pembaca untuk jenis teks ini. Periksa koneksi internet lalu coba lagi dalam satu menit.</string>
+    <string name="copy_all">Salin semua</string>
+    <string name="copied">Disalin</string>
+    <string name="share">Bagikan teks</string>
+    <string name="select_hint">Tips: tekan lama teks untuk menyalin sebagian saja.</string>
+    <string name="no_camera">Aplikasi kamera tidak ditemukan</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

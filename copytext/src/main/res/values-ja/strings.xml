@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">画像から文字をコピー</string>
+    <string name="share_target">文字をコピー</string>
+    <string name="pick">画像を選ぶ</string>
+    <string name="camera">写真を撮る</string>
+    <string name="script">文字の種類</string>
+    <string name="script_latin">ラテン文字（英語、スペイン語など）</string>
+    <string name="script_chinese">中国語</string>
+    <string name="script_japanese">日本語</string>
+    <string name="script_korean">韓国語</string>
+    <string name="script_devanagari">デーヴァナーガリー（ヒンディー語など）</string>
+    <string name="hint">画像を選ぶか写真を撮ると、写っている文字がここに表示され、すぐにコピーできます。ギャラリーから写真をこのアプリに共有することもできます。</string>
+    <string name="reading">文字を読み取り中…</string>
+    <string name="no_text">文字が見つかりませんでした。もっと鮮明な写真か、別の文字の種類をお試しください。</string>
+    <string name="error">この画像を読み取れませんでした。</string>
+    <string name="downloading">この文字の種類の読み取り機能を準備しています。インターネット接続を確認して、1分後にもう一度お試しください。</string>
+    <string name="copy_all">すべてコピー</string>
+    <string name="copied">コピーしました</string>
+    <string name="share">テキストを共有</string>
+    <string name="select_hint">ヒント：文字を長押しすると一部だけコピーできます。</string>
+    <string name="no_camera">カメラアプリが見つかりません</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

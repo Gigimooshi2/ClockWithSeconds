@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QR-код для Wi-Fi</string>
+    <string name="network_name">Имя сети Wi-Fi (SSID)</string>
+    <string name="password">Пароль</string>
+    <string name="show_password">Показать пароль</string>
+    <string name="security">Защита</string>
+    <string name="sec_none">Нет (открытая сеть)</string>
+    <string name="hidden">Скрытая сеть</string>
+    <string name="make">Создать QR-код</string>
+    <string name="share">Поделиться QR-кодом</string>
+    <string name="need_name">Сначала введите имя сети Wi-Fi</string>
+    <string name="scan_hint">Гости наводят камеру телефона (или Google Объектив) на этот код и подключаются к вашему Wi-Fi без ввода пароля.</string>
+    <string name="stays_here">Данные вашего Wi-Fi хранятся только на этом телефоне.</string>
+    <string name="share_text">Wi-Fi: %1$s\nПароль: %2$s</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

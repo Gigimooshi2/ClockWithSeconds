@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Medical ID</string>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~3786368506</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/9693301306</string>
+    <string name="name">Name</string>
+    <string name="birth">Date of birth</string>
+    <string name="blood">Blood type</string>
+    <string name="blood_unknown">Unknown</string>
+    <string name="allergies">Allergies and reactions</string>
+    <string name="conditions">Medical conditions</string>
+    <string name="medications">Medications</string>
+    <string name="notes">Other notes (weight, height, doctor…)</string>
+    <string name="organ_donor">Organ donor</string>
+    <string name="contact">Emergency contact %1$d</string>
+    <string name="contact_name">Name and relationship</string>
+    <string name="contact_phone">Phone number</string>
+    <string name="show_lock">Show on lock screen</string>
+    <string name="lock_hint">Your Medical ID appears as a notification that first responders can read without unlocking your phone.</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="empty">Add the medical information first responders should know about you.</string>
+    <string name="call">Call %1$s</string>
+    <string name="yes">Yes</string>
+    <string name="notif_channel">Medical ID on lock screen</string>
+    <string name="notif_title">MEDICAL ID: %1$s</string>
+    <string name="ice">ICE</string>
+    <string name="allow_notifications">Allow notifications so your Medical ID can show on the lock screen.</string>
+    <string name="stays_here">Your Medical ID is stored only on this phone.</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

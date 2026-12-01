@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">יצירת קוד QR לוויפי</string>
+    <string name="network_name">שם רשת ה-Wi-Fi ‏(SSID)</string>
+    <string name="password">סיסמה</string>
+    <string name="show_password">הצגת הסיסמה</string>
+    <string name="security">אבטחה</string>
+    <string name="sec_none">ללא (רשת פתוחה)</string>
+    <string name="hidden">רשת מוסתרת</string>
+    <string name="make">יצירת קוד QR</string>
+    <string name="share">שיתוף קוד ה-QR</string>
+    <string name="need_name">קודם צריך להזין את שם רשת ה-Wi-Fi</string>
+    <string name="scan_hint">האורחים מכוונים את מצלמת הטלפון (או את Google Lens) לקוד ומתחברים ל-Wi-Fi בלי להקליד סיסמה.</string>
+    <string name="stays_here">פרטי ה-Wi-Fi נשמרים רק בטלפון הזה.</string>
+    <string name="share_text">Wi-Fi: %1$s\nסיסמה: %2$s</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

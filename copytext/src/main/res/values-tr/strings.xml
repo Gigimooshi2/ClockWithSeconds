@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Resimden Metin Kopyala</string>
+    <string name="share_target">Metni kopyala</string>
+    <string name="pick">Resim seç</string>
+    <string name="camera">Fotoğraf çek</string>
+    <string name="script">Metin türü</string>
+    <string name="script_latin">Latin harfleri (Türkçe, İngilizce…)</string>
+    <string name="script_chinese">Çince</string>
+    <string name="script_japanese">Japonca</string>
+    <string name="script_korean">Korece</string>
+    <string name="script_devanagari">Devanagari (Hintçe, Marathi…)</string>
+    <string name="hint">Bir resim seçin veya fotoğraf çekin; içindeki metin burada kopyalanmaya hazır görünür. Galerinizden bu uygulamaya fotoğraf da paylaşabilirsiniz.</string>
+    <string name="reading">Metin okunuyor…</string>
+    <string name="no_text">Metin bulunamadı. Daha net bir fotoğraf veya başka bir metin türü deneyin.</string>
+    <string name="error">Bu resim okunamadı.</string>
+    <string name="downloading">Bu metin türü için okuyucu hazırlanıyor. İnternet bağlantınızı kontrol edip bir dakika sonra tekrar deneyin.</string>
+    <string name="copy_all">Tümünü kopyala</string>
+    <string name="copied">Kopyalandı</string>
+    <string name="share">Metni paylaş</string>
+    <string name="select_hint">İpucu: Yalnızca bir kısmını kopyalamak için metne uzun basın.</string>
+    <string name="no_camera">Kamera uygulaması bulunamadı</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>
