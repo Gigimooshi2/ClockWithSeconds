@@ -99,7 +99,7 @@ tap_id ssid; adb shell input text "Corner%sCafe%sGuest"; tap_id password; adb sh
 tap_id showPassword; hide_kb; tap_id make; sleep 2; hide_kb; shot wifi_1_qr
 adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 4; shot wifi_2_reopened
 tap_id share; sleep 3; shot wifi_3_share; adb shell input keyevent 4; sleep 1
-dark yes; sleep 2; shot wifi_4_dark; dark no; check $M $P
+dark yes; sleep 2; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 3; shot wifi_4_dark; dark no; check $M $P
 
 # ---------- Copy Text from Image ----------
 M=copytext; P=com.suit.copytextfromimage
@@ -137,10 +137,10 @@ XML
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5; shot medical_1_card
 adb shell input swipe 540 1400 540 500 300; sleep 1; tap_id lockscreen; sleep 2; shot medical_2_switch
 adb shell cmd statusbar expand-notifications; sleep 2; shot medical_3_shade; adb shell cmd statusbar collapse; sleep 1
-adb shell input keyevent 26; sleep 2; adb shell input keyevent 224; sleep 3; shot medical_4_lockscreen
+adb shell locksettings set-disabled false >/dev/null 2>&1; adb shell input keyevent 26; sleep 2; adb shell input keyevent 26; sleep 3; shot medical_4_lockscreen
 adb shell input keyevent 82; adb shell wm dismiss-keyguard >/dev/null 2>&1; sleep 2
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 3
-adb shell input swipe 540 600 540 1500 300; sleep 1; tap_id edit; sleep 2; shot medical_5_edit
+adb shell input swipe 540 1400 540 300 300; sleep 1; tap_id edit; sleep 2; shot medical_5_edit
 adb shell input swipe 540 1400 540 400 300; sleep 1; shot medical_6_edit_more
 dark yes; sleep 2; adb shell input keyevent 4; sleep 1
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 3; shot medical_7_dark; dark no

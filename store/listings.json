@@ -1,80 +1,98 @@
 {
-  "stopwatch": {
-    "title": "Stopwatch with Milliseconds",
-    "short": "A precise stopwatch that shows milliseconds, with lap times. Simple and fast.",
-    "full": "Stopwatch with Milliseconds is a simple, precise stopwatch that shows every millisecond.\n\nFEATURES\n• Big, easy-to-read time: minutes, seconds and milliseconds (00:00.000)\n• Lap button: each lap shows its own time and the running total\n• Start, stop and resume as many times as you like\n• The screen stays on while the stopwatch is running\n• Works offline\n\nGreat for sports, science experiments, cooking, reaction tests, or any time you need more than just seconds.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
-    "tagline": "Every millisecond counts"
-  },
-  "timer": {
-    "title": "Timer with Seconds",
-    "short": "A simple countdown timer: set hours, minutes and seconds, get a loud alarm.",
-    "full": "Timer with Seconds is a simple countdown timer that lets you set the exact time down to the second.\n\nFEATURES\n• Set hours, minutes and seconds with easy scroll wheels\n• Big countdown display\n• Pause, resume and reset\n• Rings with your alarm sound and vibrates when time is up\n• Remembers the last time you set, so repeating a timer is one tap\n• The screen stays on while the timer runs\n\nPerfect for cooking, workouts, studying, games, naps, or anything you need to time.\n\nTip: keep the app open while the timer runs.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
-    "tagline": "Count down to the exact second"
-  },
-  "analogclock": {
-    "title": "Analog Clock with Seconds",
-    "short": "A clean classic analog clock with a ticking red second hand.",
-    "full": "Analog Clock with Seconds is a clean, classic clock face with hour, minute and a ticking red second hand.\n\nFEATURES\n• Clear analog clock that fills the screen\n• Red second hand that ticks every second\n• Optional digital time underneath: tap the clock to show or hide it\n• Looks great in light and dark mode\n• Works offline\n\nUse it as a desk clock, a bedside clock, or to teach kids how to read an analog clock.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
-    "tagline": "The classic clock, second by second"
-  },
-  "worldclock": {
-    "title": "World Clock with Seconds",
-    "short": "See the exact time in cities around the world, with live seconds.",
-    "full": "World Clock with Seconds shows the time in your favorite cities around the world, updating every second.\n\nFEATURES\n• Your local time and date at the top\n• Add cities from a list of 57 major cities and time zones (including UTC)\n• See whether it's today, tomorrow or yesterday there, and the hour difference from you\n• Daylight saving time handled automatically\n• Tap the top clock to switch between 12-hour and 24-hour time\n• Long-press a city to remove it\n• Works offline\n\nPerfect for calling family abroad, remote work, travel and trading hours.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
-    "tagline": "Every city, every second"
-  },
-  "flipclock": {
-    "title": "Flip Clock with Seconds",
-    "short": "A big retro flip clock with seconds. Perfect desk clock or screensaver.",
-    "full": "Flip Clock with Seconds turns your phone or tablet into a big retro flip clock, with hours, minutes and seconds.\n\nFEATURES\n• Large flip-card digits with a flip animation every second\n• Hours, minutes and seconds\n• Tap anywhere to switch between 12-hour and 24-hour time\n• Dark background, easy on the eyes at night\n• Works in portrait and landscape\n• The screen stays on while the app is open\n• Works offline\n\nGreat as a desk clock, nightstand clock, or a clock for your workspace.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
-    "tagline": "The retro flip clock, now with seconds"
-  },
-  "hebrewdate": {
-    "title": "Hebrew Date Today",
-    "short": "Today's Hebrew date in Hebrew letters and English, plus a date converter.",
-    "full": "Hebrew Date Today shows today's Jewish (Hebrew) calendar date the moment you open it.\n\nFEATURES\n• Today's Hebrew date in Hebrew letters (for example ט׳ בכסלו תשפ״ז)\n• The same date in English (for example Kislev 9, 5787)\n• Today's regular (Gregorian) date\n• \"After sunset\" switch: the Hebrew day begins at sunset, so in the evening you can see the date that has already started\n• Convert any date to its Hebrew date\n• Works offline\n\nUseful for birthdays, yahrzeits, holidays and filling in forms.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
-    "tagline": "Today's Hebrew date, instantly"
-  },
-  "moonphase": {
-    "title": "Moon Phase Today",
-    "short": "Tonight's moon phase, % illuminated, and the next full and new moon.",
-    "full": "Moon Phase Today shows tonight's moon the moment you open the app.\n\nFEATURES\n• A picture of the moon as it looks tonight\n• Phase name: new moon, waxing crescent, first quarter, waxing gibbous, full moon and more\n• How much of the moon is lit (%) and the moon's age in days\n• Dates of the next full moon and next new moon\n• Pick any date to see its moon phase\n• Works offline\n\nGreat for photographers, gardeners, fishing, stargazing and anyone curious about the moon.\n\nThe moon picture shows the view from the northern hemisphere.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
-    "tagline": "Tonight's moon, at a glance"
-  },
-  "speakertest": {
-    "title": "Speaker Test Left Right",
-    "short": "Test your left and right speakers or headphones with a clear tone.",
-    "full": "Speaker Test Left Right checks that your left and right audio channels work and aren't swapped.\n\nFEATURES\n• Play a tone on the LEFT side, the RIGHT side, or BOTH\n• Sweep the sound smoothly from left to right and back\n• Choose the tone frequency from 50 Hz to 15,000 Hz\n• Works with headphones, earbuds, Bluetooth speakers and phone speakers\n• Nothing is recorded; works offline\n\nUse it to check new headphones, find a broken earbud, set up a stereo, or check that left and right are the right way round.\n\nStart at a low volume.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
-    "tagline": "Left, right, or both?"
-  },
-  "unixtime": {
-    "title": "Unix Timestamp Converter",
-    "short": "Convert Unix timestamps to dates and back. Seconds, ms and µs, UTC and local.",
-    "full": "Unix Timestamp Converter turns epoch timestamps into readable dates, and dates back into timestamps.\n\nFEATURES\n• The current Unix time, ticking live, in seconds and milliseconds\n• Paste any timestamp: seconds, milliseconds or microseconds are detected automatically\n• See it in UTC, your local time, ISO 8601 and \"how long ago\"\n• Pick a date and time (local or UTC) to get its timestamp\n• Copy any value with one tap\n• Home-screen widget: tap it to copy the current timestamp\n• Works offline\n\nHandy for developers, testers, log reading, databases and APIs.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
-    "tagline": "Epoch time, made readable"
-  },
-  "militarytime": {
-    "title": "Military Time Converter",
-    "short": "Convert between military (24-hour) time and AM/PM. Live clock and full chart.",
-    "full": "Military Time Converter makes 24-hour time easy.\n\nFEATURES\n• Big live military time with seconds (\"1435 hours\")\n• Standard to military: pick the hour, minute and AM/PM\n• Military to standard: type 4 digits like 1945\n• Shows how to say it out loud (\"nineteen forty-five hours\")\n• A full conversion chart for all 24 hours\n• Home-screen widget with military time and seconds\n• Works offline\n\nGreat for nurses, soldiers, pilots, police, shift workers and anyone learning 24-hour time.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
-    "tagline": "1435 hours, made simple"
-  },
-  "bigcalc": {
-    "title": "Big Button Calculator",
-    "short": "A simple calculator with extra-large buttons and an easy-to-read display.",
-    "full": "Big Button Calculator is a simple calculator with huge buttons and big, clear numbers.\n\nFEATURES\n• Extra-large keys that are easy to hit\n• Big, high-contrast display with thousands separators\n• Shows what you're working out (\"12 + 7 =\")\n• Add, subtract, multiply, divide, percent and plus/minus\n• Light and dark mode\n• Long-press the result to copy it\n• Home-screen widget that shows your last result\n\nPerfect for seniors, people with low vision, and anyone who wants a calculator without the clutter.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
-    "tagline": "Big buttons. Clear numbers."
-  },
-  "teethtimer": {
-    "title": "Teeth Brushing Timer",
-    "short": "A 2-minute toothbrush timer that tells you when to move to the next area.",
-    "full": "Teeth Brushing Timer helps you brush for the full two minutes dentists recommend.\n\nFEATURES\n• 2-minute or 3-minute timer\n• Your mouth is split into four areas: a beep and a buzz tell you when to move on\n• A picture shows which area to brush and fills up as you go\n• Morning and evening checkmarks, plus your brushing streak\n• The screen stays on while you brush\n• Home-screen widget: start brushing with one tap\n\nGreat for building a healthy daily habit, for you and the whole household.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
-    "tagline": "Two minutes, every time"
-  },
-  "daysbetween": {
-    "title": "Days Between Dates",
-    "short": "Count the days between two dates, add or subtract days, and count down.",
-    "full": "Days Between Dates tells you exactly how many days are between two dates.\n\nFEATURES\n• Days between any two dates, with an option to include the end date\n• Also shown as weeks and days, and years, months and days\n• Weekdays only (Monday to Friday)\n• Hours and minutes too\n• Add or subtract days from any date\n• Home-screen countdown widget: \"23 days until Vacation\"\n• Works offline\n\nUse it for deadlines, pregnancies, birthdays, holidays, contracts, rentals and more.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
-    "tagline": "Count every day"
-  }
+ "stopwatch": {
+  "title": "Stopwatch with Milliseconds",
+  "short": "A precise stopwatch that shows milliseconds, with lap times. Simple and fast.",
+  "full": "Stopwatch with Milliseconds is a simple, precise stopwatch that shows every millisecond.\n\nFEATURES\n• Big, easy-to-read time: minutes, seconds and milliseconds (00:00.000)\n• Lap button: each lap shows its own time and the running total\n• Start, stop and resume as many times as you like\n• The screen stays on while the stopwatch is running\n• Works offline\n\nGreat for sports, science experiments, cooking, reaction tests, or any time you need more than just seconds.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+  "tagline": "Every millisecond counts"
+ },
+ "timer": {
+  "title": "Timer with Seconds",
+  "short": "A simple countdown timer: set hours, minutes and seconds, get a loud alarm.",
+  "full": "Timer with Seconds is a simple countdown timer that lets you set the exact time down to the second.\n\nFEATURES\n• Set hours, minutes and seconds with easy scroll wheels\n• Big countdown display\n• Pause, resume and reset\n• Rings with your alarm sound and vibrates when time is up\n• Remembers the last time you set, so repeating a timer is one tap\n• The screen stays on while the timer runs\n\nPerfect for cooking, workouts, studying, games, naps, or anything you need to time.\n\nTip: keep the app open while the timer runs.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+  "tagline": "Count down to the exact second"
+ },
+ "analogclock": {
+  "title": "Analog Clock with Seconds",
+  "short": "A clean classic analog clock with a ticking red second hand.",
+  "full": "Analog Clock with Seconds is a clean, classic clock face with hour, minute and a ticking red second hand.\n\nFEATURES\n• Clear analog clock that fills the screen\n• Red second hand that ticks every second\n• Optional digital time underneath: tap the clock to show or hide it\n• Looks great in light and dark mode\n• Works offline\n\nUse it as a desk clock, a bedside clock, or to teach kids how to read an analog clock.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+  "tagline": "The classic clock, second by second"
+ },
+ "worldclock": {
+  "title": "World Clock with Seconds",
+  "short": "See the exact time in cities around the world, with live seconds.",
+  "full": "World Clock with Seconds shows the time in your favorite cities around the world, updating every second.\n\nFEATURES\n• Your local time and date at the top\n• Add cities from a list of 57 major cities and time zones (including UTC)\n• See whether it's today, tomorrow or yesterday there, and the hour difference from you\n• Daylight saving time handled automatically\n• Tap the top clock to switch between 12-hour and 24-hour time\n• Long-press a city to remove it\n• Works offline\n\nPerfect for calling family abroad, remote work, travel and trading hours.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+  "tagline": "Every city, every second"
+ },
+ "flipclock": {
+  "title": "Flip Clock with Seconds",
+  "short": "A big retro flip clock with seconds. Perfect desk clock or screensaver.",
+  "full": "Flip Clock with Seconds turns your phone or tablet into a big retro flip clock, with hours, minutes and seconds.\n\nFEATURES\n• Large flip-card digits with a flip animation every second\n• Hours, minutes and seconds\n• Tap anywhere to switch between 12-hour and 24-hour time\n• Dark background, easy on the eyes at night\n• Works in portrait and landscape\n• The screen stays on while the app is open\n• Works offline\n\nGreat as a desk clock, nightstand clock, or a clock for your workspace.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+  "tagline": "The retro flip clock, now with seconds"
+ },
+ "hebrewdate": {
+  "title": "Hebrew Date Today",
+  "short": "Today's Hebrew date in Hebrew letters and English, plus a date converter.",
+  "full": "Hebrew Date Today shows today's Jewish (Hebrew) calendar date the moment you open it.\n\nFEATURES\n• Today's Hebrew date in Hebrew letters (for example ט׳ בכסלו תשפ״ז)\n• The same date in English (for example Kislev 9, 5787)\n• Today's regular (Gregorian) date\n• \"After sunset\" switch: the Hebrew day begins at sunset, so in the evening you can see the date that has already started\n• Convert any date to its Hebrew date\n• Works offline\n\nUseful for birthdays, yahrzeits, holidays and filling in forms.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+  "tagline": "Today's Hebrew date, instantly"
+ },
+ "moonphase": {
+  "title": "Moon Phase Today",
+  "short": "Tonight's moon phase, % illuminated, and the next full and new moon.",
+  "full": "Moon Phase Today shows tonight's moon the moment you open the app.\n\nFEATURES\n• A picture of the moon as it looks tonight\n• Phase name: new moon, waxing crescent, first quarter, waxing gibbous, full moon and more\n• How much of the moon is lit (%) and the moon's age in days\n• Dates of the next full moon and next new moon\n• Pick any date to see its moon phase\n• Works offline\n\nGreat for photographers, gardeners, fishing, stargazing and anyone curious about the moon.\n\nThe moon picture shows the view from the northern hemisphere.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+  "tagline": "Tonight's moon, at a glance"
+ },
+ "speakertest": {
+  "title": "Speaker Test Left Right",
+  "short": "Test your left and right speakers or headphones with a clear tone.",
+  "full": "Speaker Test Left Right checks that your left and right audio channels work and aren't swapped.\n\nFEATURES\n• Play a tone on the LEFT side, the RIGHT side, or BOTH\n• Sweep the sound smoothly from left to right and back\n• Choose the tone frequency from 50 Hz to 15,000 Hz\n• Works with headphones, earbuds, Bluetooth speakers and phone speakers\n• Nothing is recorded; works offline\n\nUse it to check new headphones, find a broken earbud, set up a stereo, or check that left and right are the right way round.\n\nStart at a low volume.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+  "tagline": "Left, right, or both?"
+ },
+ "unixtime": {
+  "title": "Unix Timestamp Converter",
+  "short": "Convert Unix timestamps to dates and back. Seconds, ms and µs, UTC and local.",
+  "full": "Unix Timestamp Converter turns epoch timestamps into readable dates, and dates back into timestamps.\n\nFEATURES\n• The current Unix time, ticking live, in seconds and milliseconds\n• Paste any timestamp: seconds, milliseconds or microseconds are detected automatically\n• See it in UTC, your local time, ISO 8601 and \"how long ago\"\n• Pick a date and time (local or UTC) to get its timestamp\n• Copy any value with one tap\n• Home-screen widget: tap it to copy the current timestamp\n• Works offline\n\nHandy for developers, testers, log reading, databases and APIs.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+  "tagline": "Epoch time, made readable"
+ },
+ "militarytime": {
+  "title": "Military Time Converter",
+  "short": "Convert between military (24-hour) time and AM/PM. Live clock and full chart.",
+  "full": "Military Time Converter makes 24-hour time easy.\n\nFEATURES\n• Big live military time with seconds (\"1435 hours\")\n• Standard to military: pick the hour, minute and AM/PM\n• Military to standard: type 4 digits like 1945\n• Shows how to say it out loud (\"nineteen forty-five hours\")\n• A full conversion chart for all 24 hours\n• Home-screen widget with military time and seconds\n• Works offline\n\nGreat for nurses, soldiers, pilots, police, shift workers and anyone learning 24-hour time.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+  "tagline": "1435 hours, made simple"
+ },
+ "bigcalc": {
+  "title": "Big Button Calculator",
+  "short": "A simple calculator with extra-large buttons and an easy-to-read display.",
+  "full": "Big Button Calculator is a simple calculator with huge buttons and big, clear numbers.\n\nFEATURES\n• Extra-large keys that are easy to hit\n• Big, high-contrast display with thousands separators\n• Shows what you're working out (\"12 + 7 =\")\n• Add, subtract, multiply, divide, percent and plus/minus\n• Light and dark mode\n• Long-press the result to copy it\n• Home-screen widget that shows your last result\n\nPerfect for seniors, people with low vision, and anyone who wants a calculator without the clutter.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+  "tagline": "Big buttons. Clear numbers."
+ },
+ "teethtimer": {
+  "title": "Teeth Brushing Timer",
+  "short": "A 2-minute toothbrush timer that tells you when to move to the next area.",
+  "full": "Teeth Brushing Timer helps you brush for the full two minutes dentists recommend.\n\nFEATURES\n• 2-minute or 3-minute timer\n• Your mouth is split into four areas: a beep and a buzz tell you when to move on\n• A picture shows which area to brush and fills up as you go\n• Morning and evening checkmarks, plus your brushing streak\n• The screen stays on while you brush\n• Home-screen widget: start brushing with one tap\n\nGreat for building a healthy daily habit, for you and the whole household.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+  "tagline": "Two minutes, every time"
+ },
+ "daysbetween": {
+  "title": "Days Between Dates",
+  "short": "Count the days between two dates, add or subtract days, and count down.",
+  "full": "Days Between Dates tells you exactly how many days are between two dates.\n\nFEATURES\n• Days between any two dates, with an option to include the end date\n• Also shown as weeks and days, and years, months and days\n• Weekdays only (Monday to Friday)\n• Hours and minutes too\n• Add or subtract days from any date\n• Home-screen countdown widget: \"23 days until Vacation\"\n• Works offline\n\nUse it for deadlines, pregnancies, birthdays, holidays, contracts, rentals and more.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well.",
+  "tagline": "Count every day"
+ },
+ "wifiqr": {
+  "title": "WiFi QR Code Generator",
+  "tagline": "Share Wi-Fi in one scan",
+  "short": "Turn your Wi-Fi name and password into a QR code guests scan to join.",
+  "full": "WiFi QR Code Generator makes a QR code for your Wi-Fi. Guests point their phone camera at it and join, without typing the password.\n\nNewer Android phones (Android 10 and up) can share Wi-Fi with a QR code. This app brings that to every phone from Android 7.0, old ones included.\n\nFEATURES\n• Enter your Wi-Fi name and password once, get a QR code\n• WPA/WPA2/WPA3, WEP and open networks, including hidden networks\n• Shows your code straight away every time you open the app\n• Share the QR code as an image, to print it or send it to family\n• Your Wi-Fi details stay on your phone\n• Works offline\n• In 18 languages\n\nHOW GUESTS JOIN\niPhone and most Android phones: open the camera and point it at the code. Older Android phones: use Google Lens or any QR scanner.\n\nGreat for homes, cafés, offices, Airbnbs and guest rooms.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
+ },
+ "copytext": {
+  "title": "Copy Text from Image",
+  "tagline": "Photo in, text out",
+  "short": "Copy the text from any photo or screenshot, on your phone, even old ones.",
+  "full": "Copy Text from Image reads the words in a photo or screenshot so you can copy, edit or share them.\n\niPhone has Live Text and newer phones have Google Lens built in. This app brings the same thing to every phone from Android 7.0.\n\nFEATURES\n• Choose an image or take a photo\n• Share a photo from your gallery straight to the app\n• Copy all the text with one tap, or select just part of it\n• Edit the text before you copy or share it\n• Reads Latin-letter languages (English, Spanish, Portuguese, German, French, Italian, Turkish, Indonesian, Vietnamese and more) without internet\n• Also reads Chinese, Japanese, Korean and Devanagari (Hindi, Marathi) after a one-time download\n• Text is read on your phone: your images are not uploaded\n• Simple screen in 18 languages\n\nUse it for signs, menus, receipts, documents, Wi-Fi passwords, phone numbers, addresses and screenshots.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
+ },
+ "medicalid": {
+  "title": "Medical ID",
+  "tagline": "On your lock screen",
+  "short": "Blood type, allergies and emergency contacts, readable on your lock screen.",
+  "full": "Medical ID keeps your important medical information where first responders can find it: on your lock screen.\n\niPhone has Medical ID built in. This app brings it to every Android phone from Android 7.0, old ones included.\n\nADD\n• Name and date of birth\n• Blood type\n• Allergies and reactions\n• Medical conditions\n• Medications\n• Two emergency contacts with phone numbers\n• Organ donor\n• Other notes (weight, height, doctor)\n\nSHOW ON LOCK SCREEN\nTurn it on and your Medical ID appears as a notification that can be read without unlocking the phone. It comes back after the phone restarts.\n\n• Big, easy-to-read card, with one-tap calls to your emergency contacts\n• Your information is stored only on your phone, never uploaded\n• Works offline\n• In 18 languages\n\nGood for older adults, people with allergies, diabetes, heart or other conditions, and anyone who wants to be ready.\n\nMedical ID does not replace professional medical advice or emergency services. In an emergency, call your local emergency number.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
+ }
 }

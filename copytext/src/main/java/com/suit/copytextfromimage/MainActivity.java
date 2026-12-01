@@ -8,6 +8,7 @@ import android.content.SharedPreferences;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
 import android.graphics.Matrix;
+import android.graphics.Rect;
 import android.media.ExifInterface;
 import android.net.Uri;
 import android.os.Bundle;
@@ -34,6 +35,7 @@ import androidx.core.view.WindowInsetsCompat;
 import com.google.android.gms.ads.AdView;
 import com.google.mlkit.common.MlKitException;
 import com.google.mlkit.vision.common.InputImage;
+import com.google.mlkit.vision.text.Text;
 import com.google.mlkit.vision.text.TextRecognition;
 import com.google.mlkit.vision.text.TextRecognizer;
 import com.google.mlkit.vision.text.chinese.ChineseTextRecognizerOptions;
@@ -44,6 +46,9 @@ import com.google.mlkit.vision.text.latin.TextRecognizerOptions;
 
 import java.io.File;
 import java.io.InputStream;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 import java.util.Locale;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -188,7 +193,7 @@ public class MainActivity extends AppCompatActivity {
                 preview.setImageBitmap(bmp);
                 preview.setVisibility(View.VISIBLE);
                 recognizerFor(s).process(InputImage.fromBitmap(bmp, 0))
-                        .addOnSuccessListener(text -> show(text.getText()))
+                        .addOnSuccessListener(text -> show(byRows(text)))
                         .addOnFailureListener(e -> {
                             boolean downloading = e instanceof MlKitException
                                     && ((MlKitException) e).getErrorCode() == MlKitException.UNAVAILABLE;
@@ -198,6 +203,44 @@ public class MainActivity extends AppCompatActivity {
                         });
             });
         });
+    }
+
+    /**
+     * Puts text that sits on the same line of the picture on one line, so a receipt or a timetable
+     * reads "Saturday  9:00 – 14:00" instead of listing all the labels and then all the values.
+     */
+    private static String byRows(Text text) {
+        List<Text.Line> lines = new ArrayList<>();
+        for (Text.TextBlock b : text.getTextBlocks())
+            for (Text.Line l : b.getLines()) {
+                if (l.getBoundingBox() == null) return text.getText();
+                lines.add(l);
+            }
+        if (lines.isEmpty()) return text.getText();
+        Collections.sort(lines, (a, b) -> Integer.compare(a.getBoundingBox().centerY(), b.getBoundingBox().centerY()));
+        StringBuilder out = new StringBuilder();
+        List<Text.Line> row = new ArrayList<>();
+        float rowY = 0, rowH = 0;
+        for (Text.Line l : lines) {
+            Rect r = l.getBoundingBox();
+            if (!row.isEmpty() && Math.abs(r.centerY() - rowY) > Math.min(rowH, r.height()) * 0.6f) {
+                appendRow(out, row);
+                row.clear();
+            }
+            if (row.isEmpty()) { rowY = r.centerY(); rowH = r.height(); }
+            row.add(l);
+        }
+        appendRow(out, row);
+        return out.toString();
+    }
+
+    private static void appendRow(StringBuilder out, List<Text.Line> row) {
+        Collections.sort(row, (a, b) -> Integer.compare(a.getBoundingBox().left, b.getBoundingBox().left));
+        if (out.length() > 0) out.append('\n');
+        for (int i = 0; i < row.size(); i++) {
+            if (i > 0) out.append("   ");
+            out.append(row.get(i).getText());
+        }
     }
 
     private void show(String text) {

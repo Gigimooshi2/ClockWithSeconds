@@ -14,7 +14,10 @@
     "worldclock": "4975557089154260143",
     "flipclock": "4976396477953827265",
     "hebrewdate": "4972071611778233899",
-    "moonphase": "4975226469780731931"
+    "moonphase": "4975226469780731931",
+    "wifiqr": "4976458011052251081",
+    "copytext": "4974651883855811001"
   },
-  "status_2026-12-01": "13 new apps drafted: forms, listing, graphics, store settings, 178 countries, production release with AAB (minSdk 24). Only the IARC content rating is left for each, plus Send for review."
+  "status_2026-12-01": "13 new apps drafted: forms, listing, graphics, store settings, 178 countries, production release with AAB (minSdk 24). Only the IARC content rating is left for each, plus Send for review.",
+  "medicalid_note": "2026-12-02: Play weekly limit for creating new apps reached; create Medical ID (com.suit.medicalid, package was available) next week."
 }
