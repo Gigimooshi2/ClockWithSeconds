@@ -20,6 +20,10 @@ final class Names {
         M.put("com.suit.flipclockwithseconds", "Flip Clock");
         M.put("com.suit.hebrewdatetoday", "Hebrew Date");
         M.put("com.suit.moonphasetoday", "Moon Phase");
+        M.put("com.suit.wifiqrcodegenerator", "WiFi QR");
+        M.put("com.suit.copytextfromimage", "Copy Text");
+        M.put("com.suit.medicalid", "Medical ID");
+        M.put("com.ClockwithSeconds.gigim.basicclockwithseconds", "Clock w/ Secs");
     }
 
     static String forPackage(String pkg) {

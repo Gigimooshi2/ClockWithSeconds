@@ -107,8 +107,7 @@ final class StatsFetcher {
     }
 
     static boolean isExcluded(String pkg) {
-        // Everything except Clock with Seconds.
-        return pkg.toLowerCase(Locale.ROOT).contains("clockwithseconds.gigim");
+        return false; // show every app in the account, Clock with Seconds included
     }
 
     private Row readLastDay(String objectName, String token) throws Exception {
