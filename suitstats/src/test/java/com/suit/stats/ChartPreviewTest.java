@@ -100,16 +100,16 @@ public class ChartPreviewTest {
         LocalDate end = LocalDate.parse("2026-12-03");
         Random rnd = new Random(3);
         StatsFetcher.Row clock = row("Clock w/ Secs");
-        long[] fresh = new long[45], users = new long[45];
-        long u = 0;
+        long[] clockNew = new long[45], clockUsers = new long[45];
+        long sum = 0;
         for (int i = 0; i < 45; i++) {
-            fresh[i] = 3 + rnd.nextInt(7);
-            u += fresh[i] - (2 + rnd.nextInt(5));
-            users[i] = u;
+            clockNew[i] = 3 + rnd.nextInt(7);
+            sum += clockNew[i] - (2 + rnd.nextInt(5));
+            clockUsers[i] = sum;
         }
-        fresh[44] = 7;
+        clockNew[44] = 7;
         for (int i = 0; i < 45; i++) {
-            put(clock, end.minusDays(44 - i), 3695 - users[44] + users[i], fresh[i]);
+            put(clock, end.minusDays(44 - i), 3695 - clockUsers[44] + clockUsers[i], clockNew[i]);
         }
         rows.add(clock);
         String[] names = {"World Clock", "Military Time", "Speaker Test", "Days Between", "Unix Time",
