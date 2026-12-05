@@ -38,6 +38,8 @@ final class StatsFetcher {
         long active = -1;   // Active Device Installs (phones that have it now)
         long newInstalls = -1; // Daily Device Installs on that day
         long totalUsers = -1;  // Total User Installs (ever)
+        /** Day by day, oldest first: yyyy-MM-dd -> {Active Device Installs, Daily Device Installs}. */
+        final TreeMap<String, long[]> days = new TreeMap<>();
     }
 
     private final String keyJson;
@@ -87,19 +89,16 @@ final class StatsFetcher {
             if (pageToken != null && pageToken.isEmpty()) pageToken = null;
         } while (pageToken != null);
 
-        // 2. Read the newest day of each app's newest report.
+        // 2. Read every day of each app's newest report, plus the month before so the
+        //    graph always has about a month behind it.
         List<Row> rows = new ArrayList<>();
         for (Map.Entry<String, String> e : latestFile.entrySet()) {
-            Row r = readLastDay(e.getValue(), token);
-            if (r == null && previousFile.containsKey(e.getKey())) {
-                // Early in a month the new file can exist with no days in it yet.
-                r = readLastDay(previousFile.get(e.getKey()), token);
-            }
-            if (r == null) {
-                r = new Row();
-            }
+            Row r = new Row();
             r.pkg = e.getKey();
             r.name = Names.forPackage(e.getKey());
+            String prev = previousFile.get(e.getKey());
+            if (prev != null) readDays(prev, token, r);
+            readDays(e.getValue(), token, r);
             rows.add(r);
         }
         rows.sort((a, b) -> Long.compare(b.active, a.active));
@@ -110,35 +109,33 @@ final class StatsFetcher {
         return false; // show every app in the account, Clock with Seconds included
     }
 
-    private Row readLastDay(String objectName, String token) throws Exception {
+    /** Adds every day in one monthly report to the row; the newest day becomes its headline numbers. */
+    private void readDays(String objectName, String token, Row r) throws Exception {
         String url = "https://storage.googleapis.com/download/storage/v1/b/" + enc(bucket)
                 + "/o/" + enc(objectName) + "?alt=media";
         String csv = decode(get(url, token));
         String[] lines = csv.split("\r?\n");
-        if (lines.length < 2) return null;
+        if (lines.length < 2) return;
         String[] head = splitCsv(lines[0]);
         int iDate = col(head, "Date");
         int iActive = col(head, "Active Device Installs");
         int iDaily = col(head, "Daily Device Installs");
         int iTotal = col(head, "Total User Installs");
-        String[] best = null;
-        String bestDate = "";
+        if (iDate < 0) return;
         for (int i = 1; i < lines.length; i++) {
             if (lines[i].trim().isEmpty()) continue;
             String[] f = splitCsv(lines[i]);
-            String d = iDate >= 0 && iDate < f.length ? f[iDate] : "";
-            if (best == null || d.compareTo(bestDate) >= 0) {
-                best = f;
-                bestDate = d;
+            if (iDate >= f.length) continue;
+            String d = f[iDate];
+            if (!d.matches("\\d{4}-\\d{2}-\\d{2}")) continue;
+            r.days.put(d, new long[] {num(f, iActive), num(f, iDaily)});
+            if (r.date == null || d.compareTo(r.date) >= 0) {
+                r.date = d;
+                r.active = num(f, iActive);
+                r.newInstalls = num(f, iDaily);
+                r.totalUsers = num(f, iTotal);
             }
         }
-        if (best == null) return null;
-        Row r = new Row();
-        r.date = bestDate;
-        r.active = num(best, iActive);
-        r.newInstalls = num(best, iDaily);
-        r.totalUsers = num(best, iTotal);
-        return r;
     }
 
     // ---- Google OAuth for a service account (JWT bearer grant) ----

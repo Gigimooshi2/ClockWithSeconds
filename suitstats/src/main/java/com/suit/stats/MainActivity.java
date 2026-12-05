@@ -22,6 +22,7 @@ public class MainActivity extends Activity {
     private static final int PICK_KEY = 7;
 
     private TextView status, table, keyInfo;
+    private android.widget.ImageView chart;
 
     @Override
     protected void onCreate(Bundle b) {
@@ -30,6 +31,7 @@ public class MainActivity extends Activity {
         status = findViewById(R.id.status);
         table = findViewById(R.id.table);
         keyInfo = findViewById(R.id.key_info);
+        chart = findViewById(R.id.chart);
         ((TextView) findViewById(R.id.head)).setText(Format.header());
 
         Button refresh = findViewById(R.id.btn_refresh);
@@ -122,7 +124,17 @@ public class MainActivity extends Activity {
                 : "Key: " + email + "\nBucket: " + Store.bucket(this));
         table.setText(key == null ? "" : Format.table(Store.rows(this)));
         status.setText(key == null ? "" : Format.status(this));
+        chart.post(this::drawChart);
         StatsWidget.render(this);
+    }
+
+    /** The same picture the widget shows, at the size of the box on this screen. */
+    private void drawChart() {
+        if (chart.getWidth() <= 0 || chart.getHeight() <= 0) return;
+        java.util.List<StatsFetcher.Row> rows = Store.rows(this);
+        chart.setImageBitmap(ChartRenderer.draw(rows.isEmpty() ? null : Model.from(rows),
+                StatsWidget.message(this, rows), null, chart.getWidth(), chart.getHeight(),
+                getResources().getDisplayMetrics().density));
     }
 
     private void toast(String s) {

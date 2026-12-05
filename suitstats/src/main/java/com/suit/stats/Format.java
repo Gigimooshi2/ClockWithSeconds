@@ -39,6 +39,15 @@ final class Format {
         return err == null ? s : s + "\n⚠ " + err;
     }
 
+    /** One line for the bottom of the widget. */
+    static String widgetStatus(Context c) {
+        String err = Store.error(c);
+        long t = Store.updatedAt(c);
+        String when = t == 0 ? "Not checked yet"
+                : "Checked " + new SimpleDateFormat("d MMM HH:mm", Locale.US).format(new Date(t));
+        return err == null ? when : when + " · last try failed: " + err;
+    }
+
     private static String latestDay(List<StatsFetcher.Row> rows) {
         String best = "";
         for (StatsFetcher.Row r : rows) if (r.date != null && r.date.compareTo(best) > 0) best = r.date;

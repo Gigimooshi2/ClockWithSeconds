@@ -25,6 +25,15 @@
             android:alpha="0.7"
             android:textSize="13sp" />
 
+        <ImageView
+            android:id="@+id/chart"
+            android:layout_width="match_parent"
+            android:layout_height="340dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/widget_bg"
+            android:contentDescription="Graph of users over the last 30 days"
+            android:scaleType="fitXY" />
+
         <TextView
             android:id="@+id/head"
             android:layout_width="match_parent"

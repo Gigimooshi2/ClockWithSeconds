@@ -14,6 +14,17 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: "8.14.3" }
       - run: gradle :suitstats:assembleRelease
+      - name: Draw sample graphs (layout check)
+        run: gradle :suitstats:testDebugUnitTest
+      - name: Print the sample graphs and the unsigned APK into the log (base64)
+        if: always()
+        run: |
+          for f in suitstats/build/chart-preview/*.png suitstats/build/outputs/apk/release/*.apk; do
+            [ -f "$f" ] || continue
+            echo "=====BEGIN $(basename "$f") $(sha256sum "$f" | cut -d' ' -f1)"
+            base64 "$f"
+            echo "=====END $(basename "$f")"
+          done
       - name: Collect APK and Android's apksigner (signing happens offline, keys never touch GitHub)
         run: |
           mkdir out
@@ -21,5 +32,6 @@ jobs:
           BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
           cp "$BT/lib/apksigner.jar" out/
           echo "$BT" > out/build-tools.txt
+          mkdir -p out/preview && cp suitstats/build/chart-preview/*.png out/preview/ || true
       - uses: actions/upload-artifact@v4
         with: { name: suit-stats-unsigned, path: out/ }
