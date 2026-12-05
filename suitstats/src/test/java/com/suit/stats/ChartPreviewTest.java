@@ -80,7 +80,7 @@ public class ChartPreviewTest {
             float x = rnd.nextFloat() * out.getWidth(), y = rnd.nextFloat() * out.getHeight();
             c.drawCircle(x, y, (8 + rnd.nextFloat() * 40) * DENSITY / 2, p);
         }
-        p.setColor(0xF2202124);
+        p.setColor(ChartRenderer.SURFACE);
         float r = 20 * DENSITY;
         c.drawRoundRect(new RectF(margin, margin, margin + w, margin + h), r, r, p);
         c.drawBitmap(chart, margin, margin, null);
@@ -100,12 +100,16 @@ public class ChartPreviewTest {
         LocalDate end = LocalDate.parse("2026-12-03");
         Random rnd = new Random(3);
         StatsFetcher.Row clock = row("Clock w/ Secs");
-        long users = 3642;
-        for (int i = 44; i >= 0; i--) {
-            long fresh = 3 + rnd.nextInt(7);
-            users += fresh - (2 + rnd.nextInt(5));
-            if (i == 0) { users = 3695; fresh = 7; }
-            put(clock, end.minusDays(i), users, fresh);
+        long[] fresh = new long[45], users = new long[45];
+        long u = 0;
+        for (int i = 0; i < 45; i++) {
+            fresh[i] = 3 + rnd.nextInt(7);
+            u += fresh[i] - (2 + rnd.nextInt(5));
+            users[i] = u;
+        }
+        fresh[44] = 7;
+        for (int i = 0; i < 45; i++) {
+            put(clock, end.minusDays(44 - i), 3695 - users[44] + users[i], fresh[i]);
         }
         rows.add(clock);
         String[] names = {"World Clock", "Military Time", "Speaker Test", "Days Between", "Unix Time",

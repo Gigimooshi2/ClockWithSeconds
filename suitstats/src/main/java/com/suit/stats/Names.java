@@ -30,6 +30,10 @@ final class Names {
         String n = M.get(pkg);
         if (n != null) return n;
         String last = pkg.substring(pkg.lastIndexOf('.') + 1);
+        // The two older apps, whatever their exact package names are.
+        String low = last.toLowerCase(java.util.Locale.US);
+        if (low.startsWith("starcatcher")) return "Star Catcher";
+        if (low.startsWith("simpleflashli")) return "Flashlight";
         return last.isEmpty() ? pkg : Character.toUpperCase(last.charAt(0)) + last.substring(1);
     }
 
