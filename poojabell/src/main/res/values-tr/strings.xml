@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Puja Zili</string>
+    <string name="hint_tap">Çalmak için zile dokunun</string>
+    <string name="bell_hand">El zili (ghanti)</string>
+    <string name="bell_temple">Tapınak çanı (ghanta)</string>
+    <string name="shake">Çalmak için telefonu sallayın</string>
+    <string name="aarti">Aarti: kendi kendine çalsın</string>
+    <string name="minutes">%1$d dk</string>
+    <string name="start">Başlat</string>
+    <string name="stop">Durdur</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

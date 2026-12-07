@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ระฆังบูชา</string>
+    <string name="hint_tap">แตะระฆังเพื่อสั่น</string>
+    <string name="bell_hand">กระดิ่งมือ (กันตี)</string>
+    <string name="bell_temple">ระฆังวัด (กันตา)</string>
+    <string name="shake">เขย่าโทรศัพท์เพื่อสั่นระฆัง</string>
+    <string name="aarti">อารตี: สั่นเองอัตโนมัติ</string>
+    <string name="minutes">%1$d นาที</string>
+    <string name="start">เริ่ม</string>
+    <string name="stop">หยุด</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

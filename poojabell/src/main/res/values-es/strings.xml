@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Campana de Puja</string>
+    <string name="hint_tap">Toca la campana para hacerla sonar</string>
+    <string name="bell_hand">Campanilla de mano (ghanti)</string>
+    <string name="bell_temple">Campana de templo (ghanta)</string>
+    <string name="shake">Agita el teléfono para tocar</string>
+    <string name="aarti">Aarti: que suene sola</string>
+    <string name="minutes">%1$d min</string>
+    <string name="start">Iniciar</string>
+    <string name="stop">Parar</string>
+    <string name="privacy_settings">Configuración de privacidad</string>
+</resources>

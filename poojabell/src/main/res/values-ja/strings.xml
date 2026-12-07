@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">プージャの鐘</string>
+    <string name="hint_tap">鐘をタップして鳴らします</string>
+    <string name="bell_hand">手持ちの鈴（ガンティ）</string>
+    <string name="bell_temple">寺院の鐘（ガンタ）</string>
+    <string name="shake">スマホを振って鳴らす</string>
+    <string name="aarti">アールティ：自動で鳴らす</string>
+    <string name="minutes">%1$d分</string>
+    <string name="start">開始</string>
+    <string name="stop">停止</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

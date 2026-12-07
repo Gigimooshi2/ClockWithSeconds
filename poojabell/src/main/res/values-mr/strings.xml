@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">पूजा घंटा</string>
+    <string name="hint_tap">घंटा वाजवण्यासाठी त्यावर टॅप करा</string>
+    <string name="bell_hand">हातातील घंटी</string>
+    <string name="bell_temple">देवळातील घंटा</string>
+    <string name="shake">फोन हलवून वाजवा</string>
+    <string name="aarti">आरती: आपोआप वाजू द्या</string>
+    <string name="minutes">%1$d मिनिटे</string>
+    <string name="start">सुरू</string>
+    <string name="stop">थांबवा</string>
+    <string name="privacy_settings">गोपनीयता सेटिंग्ज</string>
+</resources>

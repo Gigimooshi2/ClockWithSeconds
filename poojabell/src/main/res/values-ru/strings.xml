@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Колокольчик для пуджи</string>
+    <string name="hint_tap">Коснитесь колокольчика, чтобы позвонить</string>
+    <string name="bell_hand">Ручной колокольчик (гханти)</string>
+    <string name="bell_temple">Храмовый колокол (гханта)</string>
+    <string name="shake">Звонить встряхиванием телефона</string>
+    <string name="aarti">Арати: звонить самому</string>
+    <string name="minutes">%1$d мин</string>
+    <string name="start">Старт</string>
+    <string name="stop">Стоп</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

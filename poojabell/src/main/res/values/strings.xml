@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs: Google's public test IDs until the real AdMob app exists. Replace before release. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="app_name">Pooja Bell</string>
+    <string name="hint_tap">Tap the bell to ring it</string>
+    <string name="bell_hand">Hand bell (ghanti)</string>
+    <string name="bell_temple">Temple bell (ghanta)</string>
+    <string name="shake">Shake the phone to ring</string>
+    <string name="aarti">Aarti: ring by itself</string>
+    <string name="minutes">%1$d min</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

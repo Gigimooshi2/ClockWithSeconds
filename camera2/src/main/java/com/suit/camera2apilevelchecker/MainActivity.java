@@ -254,7 +254,9 @@ public class MainActivity extends AppCompatActivity {
             StringBuilder names = new StringBuilder();
             for (int c : cam.caps) {
                 if (names.length() > 0) names.append('\n');
-                names.append(c >= 0 && c < CAPABILITIES.length ? CAPABILITIES[c] : String.valueOf(c));
+                // Spaces instead of underscores so long names wrap between words.
+                names.append(c >= 0 && c < CAPABILITIES.length
+                        ? CAPABILITIES[c].replace('_', ' ') : String.valueOf(c));
             }
             row(rows, R.string.row_caps, names.toString());
             list.addView(card);

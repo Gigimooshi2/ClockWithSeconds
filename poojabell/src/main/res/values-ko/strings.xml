@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">푸자 종</string>
+    <string name="hint_tap">종을 눌러 울리세요</string>
+    <string name="bell_hand">손 종(간티)</string>
+    <string name="bell_temple">사원 종(간타)</string>
+    <string name="shake">휴대폰을 흔들어 울리기</string>
+    <string name="aarti">아르티: 자동으로 울리기</string>
+    <string name="minutes">%1$d분</string>
+    <string name="start">시작</string>
+    <string name="stop">정지</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

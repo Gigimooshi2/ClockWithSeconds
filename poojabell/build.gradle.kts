@@ -9,7 +9,7 @@ android {
     defaultConfig {
         applicationId = "com.suit.poojabell"
         // Keep only the languages this app is translated into.
-        resourceConfigurations += listOf("en", "es", "pt", "de", "ru", "iw", "it", "tr", "in", "ar", "ja", "ko", "pl", "nl", "ro", "th", "uk", "vi")
+        resourceConfigurations += listOf("en", "es", "pt", "de", "ru", "iw", "it", "tr", "in", "ar", "ja", "ko", "pl", "nl", "ro", "th", "uk", "vi", "hi", "mr", "gu")
         minSdk = 24
         targetSdk = 36
         versionCode = 1

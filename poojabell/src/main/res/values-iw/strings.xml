@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">פעמון פוג\'ה</string>
+    <string name="hint_tap">נוגעים בפעמון כדי לצלצל</string>
+    <string name="bell_hand">פעמון יד (גהנטי)</string>
+    <string name="bell_temple">פעמון מקדש (גהנטה)</string>
+    <string name="shake">מנערים את הטלפון כדי לצלצל</string>
+    <string name="aarti">אראטי: מצלצל לבד</string>
+    <string name="minutes">%1$d דק\'</string>
+    <string name="start">התחלה</string>
+    <string name="stop">עצירה</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

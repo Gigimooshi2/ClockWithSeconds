@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sino de Puja</string>
+    <string name="hint_tap">Toque no sino para tocá-lo</string>
+    <string name="bell_hand">Sineta de mão (ghanti)</string>
+    <string name="bell_temple">Sino de templo (ghanta)</string>
+    <string name="shake">Agite o celular para tocar</string>
+    <string name="aarti">Aarti: tocar sozinho</string>
+    <string name="minutes">%1$d min</string>
+    <string name="start">Iniciar</string>
+    <string name="stop">Parar</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

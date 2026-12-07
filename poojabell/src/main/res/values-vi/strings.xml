@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chuông Puja</string>
+    <string name="hint_tap">Chạm vào chuông để rung</string>
+    <string name="bell_hand">Chuông tay (ghanti)</string>
+    <string name="bell_temple">Chuông đền (ghanta)</string>
+    <string name="shake">Lắc điện thoại để rung chuông</string>
+    <string name="aarti">Aarti: tự rung</string>
+    <string name="minutes">%1$d phút</string>
+    <string name="start">Bắt đầu</string>
+    <string name="stop">Dừng</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

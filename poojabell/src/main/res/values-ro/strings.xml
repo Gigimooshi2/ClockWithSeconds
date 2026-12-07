@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clopoțel Puja</string>
+    <string name="hint_tap">Atinge clopoțelul ca să sune</string>
+    <string name="bell_hand">Clopoțel de mână (ghanti)</string>
+    <string name="bell_temple">Clopot de templu (ghanta)</string>
+    <string name="shake">Scutură telefonul ca să sune</string>
+    <string name="aarti">Aarti: sună singur</string>
+    <string name="minutes">%1$d min</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

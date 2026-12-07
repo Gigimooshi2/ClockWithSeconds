@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Puja-Glocke</string>
+    <string name="hint_tap">Tippe auf die Glocke, um sie zu läuten</string>
+    <string name="bell_hand">Handglocke (Ghanti)</string>
+    <string name="bell_temple">Tempelglocke (Ghanta)</string>
+    <string name="shake">Handy schütteln zum Läuten</string>
+    <string name="aarti">Aarti: von selbst läuten</string>
+    <string name="minutes">%1$d Min.</string>
+    <string name="start">Start</string>
+    <string name="stop">Stopp</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

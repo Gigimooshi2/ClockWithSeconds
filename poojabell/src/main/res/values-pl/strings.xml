@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dzwonek do pudży</string>
+    <string name="hint_tap">Dotknij dzwonka, aby zadzwonić</string>
+    <string name="bell_hand">Dzwonek ręczny (ghanti)</string>
+    <string name="bell_temple">Dzwon świątynny (ghanta)</string>
+    <string name="shake">Potrząśnij telefonem, aby zadzwonić</string>
+    <string name="aarti">Aarti: dzwoni sam</string>
+    <string name="minutes">%1$d min</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

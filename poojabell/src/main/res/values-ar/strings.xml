@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">جرس البوجا</string>
+    <string name="hint_tap">المس الجرس ليرنّ</string>
+    <string name="bell_hand">جرس يدوي (غانتي)</string>
+    <string name="bell_temple">جرس المعبد (غانتا)</string>
+    <string name="shake">هزّ الهاتف ليرنّ</string>
+    <string name="aarti">آرتي: يرنّ تلقائيًا</string>
+    <string name="minutes">%1$d د</string>
+    <string name="start">بدء</string>
+    <string name="stop">إيقاف</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

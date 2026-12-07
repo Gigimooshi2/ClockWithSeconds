@@ -132,12 +132,25 @@ tap_id share; sleep 3; shot cam_4_share; adb shell input keyevent 4; sleep 1
 dark yes; start_demo $P --ez demo true; shot cam_5_dark; dark no; check $M $P
 fi
 
+# ---------- Pooja Bell ----------
+if want poojabell; then
+M=poojabell; P=com.suit.poojabell
+run_app $M $P; shot bell_0_start
+adb shell input tap 540 700; sleep 0.3; shot bell_1_ringing; sleep 2
+tap_id kindTemple; sleep 1; shot bell_2_temple
+tap_id shake; tap_id minutes; tap_id aarti; sleep 4; shot bell_3_aarti
+tap_id aarti; sleep 1; tap_id kindHand; sleep 2; shot bell_4_stopped
+check $M $P
+fi
+
 # ---------- Hindi screen for Tola Gram (restarts Android, so it runs last) ----------
 if want tolagram; then
 P=com.suit.tolagramconverter
 adb shell "setprop persist.sys.locale hi-IN; stop; sleep 5; start" >/dev/null 2>&1; sleep 60
 adb shell svc wifi disable; adb shell svc data disable
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 10; shot tola_8_hindi
+adb shell am force-stop $P
+adb shell monkey -p com.suit.poojabell -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 8; shot bell_5_hindi
 fi
 
 cat $REPORT

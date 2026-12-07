@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Дзвіночок для пуджі</string>
+    <string name="hint_tap">Торкніться дзвіночка, щоб подзвонити</string>
+    <string name="bell_hand">Ручний дзвіночок (гханті)</string>
+    <string name="bell_temple">Храмовий дзвін (гханта)</string>
+    <string name="shake">Дзвонити струшуванням телефона</string>
+    <string name="aarti">Араті: дзвонить сам</string>
+    <string name="minutes">%1$d хв</string>
+    <string name="start">Старт</string>
+    <string name="stop">Стоп</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

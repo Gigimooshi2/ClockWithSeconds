@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">પૂજા ઘંટડી</string>
+    <string name="hint_tap">ઘંટડી વગાડવા તેના પર ટૅપ કરો</string>
+    <string name="bell_hand">હાથની ઘંટડી</string>
+    <string name="bell_temple">મંદિરનો ઘંટ</string>
+    <string name="shake">ફોન હલાવીને વગાડો</string>
+    <string name="aarti">આરતી: આપમેળે વાગે</string>
+    <string name="minutes">%1$d મિનિટ</string>
+    <string name="start">શરૂ</string>
+    <string name="stop">બંધ</string>
+    <string name="privacy_settings">ગોપનીયતા સેટિંગ્સ</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lonceng Puja</string>
+    <string name="hint_tap">Ketuk lonceng untuk membunyikannya</string>
+    <string name="bell_hand">Lonceng tangan (ghanti)</string>
+    <string name="bell_temple">Lonceng kuil (ghanta)</string>
+    <string name="shake">Goyangkan ponsel untuk membunyikan</string>
+    <string name="aarti">Aarti: berbunyi sendiri</string>
+    <string name="minutes">%1$d mnt</string>
+    <string name="start">Mulai</string>
+    <string name="stop">Berhenti</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>
