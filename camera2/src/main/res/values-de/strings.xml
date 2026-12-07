@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">Hauptkamera</string>
+    <string name="explain_level3">Level 3 ist die höchste Stufe. Sie bietet alles aus Full, dazu RAW-Aufnahme und Reprocessing. Manuelle Kamera-Apps und Kamera-Mods haben vollen Zugriff.</string>
+    <string name="explain_full">Full bedeutet vollständige manuelle Kontrolle: Verschlusszeit, ISO und Fokus, Bild für Bild. Das brauchen manuelle Kamera-Apps und die meisten Kamera-Mods.</string>
+    <string name="explain_limited">Limited bedeutet: Camera2 funktioniert, aber der Hersteller hat einige manuelle Funktionen weggelassen. Die Liste unten zeigt, welche diese Kamera hat.</string>
+    <string name="explain_legacy">Legacy bedeutet: das alte Kamerasystem hinter einer Camera2-Hülle. Keine manuellen Funktionen und kein RAW; die meisten Kamera-Mods funktionieren nicht.</string>
+    <string name="explain_external">Das ist eine externe Kamera, zum Beispiel eine USB-Webcam. Sie verhält sich wie Limited, mit ein paar Unterschieden.</string>
+    <string name="explain_none">Auf diesem Gerät wurde keine Kamera gefunden.</string>
+    <string name="camera_title">Kamera %1$s</string>
+    <string name="facing_back">Rückseite</string>
+    <string name="facing_front">Front</string>
+    <string name="facing_external">Extern</string>
+    <string name="row_level">Hardware-Level</string>
+    <string name="row_raw">RAW-Fotos</string>
+    <string name="row_manual">Verschlusszeit und ISO manuell</string>
+    <string name="row_post">Manuelle Nachbearbeitung</string>
+    <string name="row_burst">Serienaufnahme</string>
+    <string name="row_af">Autofokus</string>
+    <string name="row_ois">Optische Bildstabilisierung</string>
+    <string name="row_flash">Blitz</string>
+    <string name="row_resolution">Sensorauflösung</string>
+    <string name="row_focal">Brennweite</string>
+    <string name="row_aperture">Blende</string>
+    <string name="row_iso">ISO-Bereich</string>
+    <string name="row_shutter">Verschlusszeit</string>
+    <string name="row_zoom">Digitalzoom (max.)</string>
+    <string name="row_caps">Gemeldete Fähigkeiten</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nein</string>
+    <string name="note">Es ist keine Kameraberechtigung nötig. Die App öffnet nie eine Kamera; sie liest nur, was jede Kamera über sich selbst meldet.</string>
+    <string name="copy">Bericht kopieren</string>
+    <string name="share">Bericht teilen</string>
+    <string name="copied">Bericht kopiert</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

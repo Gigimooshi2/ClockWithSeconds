@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">Fotocamera principale</string>
+    <string name="explain_level3">Level 3 è il livello più alto. Ha tutto ciò che offre Full, più scatto RAW e rielaborazione. Le app di fotocamera manuale e le mod della fotocamera hanno accesso completo.</string>
+    <string name="explain_full">Full significa controllo manuale completo: tempo di scatto, ISO e messa a fuoco, fotogramma per fotogramma. È ciò che serve alle app di fotocamera manuale e alla maggior parte delle mod.</string>
+    <string name="explain_limited">Limited significa che Camera2 funziona, ma il produttore ha escluso alcuni controlli manuali. L\'elenco qui sotto mostra quali ha questa fotocamera.</string>
+    <string name="explain_legacy">Legacy significa il vecchio sistema della fotocamera dietro un involucro Camera2. Niente controlli manuali e niente RAW; la maggior parte delle mod non funzionerà.</string>
+    <string name="explain_external">Questa è una fotocamera esterna, ad esempio una webcam USB. Si comporta come Limited, con qualche differenza.</string>
+    <string name="explain_none">Nessuna fotocamera trovata su questo dispositivo.</string>
+    <string name="camera_title">Fotocamera %1$s</string>
+    <string name="facing_back">Posteriore</string>
+    <string name="facing_front">Anteriore</string>
+    <string name="facing_external">Esterna</string>
+    <string name="row_level">Livello hardware</string>
+    <string name="row_raw">Foto RAW</string>
+    <string name="row_manual">Tempo di scatto e ISO manuali</string>
+    <string name="row_post">Post-elaborazione manuale</string>
+    <string name="row_burst">Scatto a raffica</string>
+    <string name="row_af">Autofocus</string>
+    <string name="row_ois">Stabilizzazione ottica</string>
+    <string name="row_flash">Flash</string>
+    <string name="row_resolution">Risoluzione del sensore</string>
+    <string name="row_focal">Lunghezza focale</string>
+    <string name="row_aperture">Apertura</string>
+    <string name="row_iso">Gamma ISO</string>
+    <string name="row_shutter">Tempo di scatto</string>
+    <string name="row_zoom">Zoom digitale (max)</string>
+    <string name="row_caps">Capacità dichiarate</string>
+    <string name="yes">Sì</string>
+    <string name="no">No</string>
+    <string name="note">Non serve l\'autorizzazione per la fotocamera. L\'app non apre mai una fotocamera; legge solo ciò che ogni fotocamera dichiara di sé.</string>
+    <string name="copy">Copia report</string>
+    <string name="share">Condividi report</string>
+    <string name="copied">Report copiato</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

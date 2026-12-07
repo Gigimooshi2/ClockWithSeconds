@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تولہ گرام کنورٹر</string>
+    <string name="unit_tola">تولہ</string>
+    <string name="unit_masha">ماشہ</string>
+    <string name="unit_ratti">رتی</string>
+    <string name="unit_gram">گرام</string>
+    <string name="breakdown">%1$s تولہ  %2$s ماشہ  %3$s رتی</string>
+    <string name="rate_per_tola">ریٹ فی تولہ</string>
+    <string name="rate_per_10g">ریٹ فی 10 گرام</string>
+    <string name="price">قیمت: %1$s</string>
+    <string name="rate_hint">قیمت دیکھنے کے لیے آج کا ریٹ لکھیں۔ فی تولہ اور فی 10 گرام کے درمیان بدلنے کے لیے ریٹ والی لائن کو دوبارہ دبائیں۔</string>
+    <string name="tola_standard">1 تولہ = 11.664 گرام</string>
+    <string name="tola_ten">1 تولہ = 10 گرام</string>
+    <string name="note">1 تولہ = 12 ماشہ = 96 رتی۔ بھارت میں کئی جیولر 1 تولہ کو 10 گرام مانتے ہیں؛ جو پیمانہ آپ کا جیولر استعمال کرتا ہے وہی چنیں۔</string>
+    <string name="privacy_settings">رازداری کی ترتیبات</string>
+</resources>

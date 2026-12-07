@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">Kamera utama</string>
+    <string name="explain_level3">Level 3 adalah tingkat tertinggi. Isinya semua yang ada di Full, ditambah pengambilan RAW dan pemrosesan ulang. Aplikasi kamera manual dan mod kamera mendapat akses penuh.</string>
+    <string name="explain_full">Full berarti kontrol manual penuh: kecepatan rana, ISO, dan fokus, per frame. Inilah yang dibutuhkan aplikasi kamera manual dan sebagian besar mod kamera.</string>
+    <string name="explain_limited">Limited berarti Camera2 berfungsi, tetapi pembuat ponsel tidak menyertakan sebagian kontrol manual. Daftar di bawah menunjukkan mana yang dimiliki kamera ini.</string>
+    <string name="explain_legacy">Legacy berarti sistem kamera lama di balik pembungkus Camera2. Tanpa kontrol manual dan tanpa RAW; sebagian besar mod kamera tidak akan berfungsi.</string>
+    <string name="explain_external">Ini kamera eksternal, misalnya webcam USB. Perilakunya seperti Limited, dengan beberapa perbedaan.</string>
+    <string name="explain_none">Tidak ada kamera yang ditemukan di perangkat ini.</string>
+    <string name="camera_title">Kamera %1$s</string>
+    <string name="facing_back">Belakang</string>
+    <string name="facing_front">Depan</string>
+    <string name="facing_external">Eksternal</string>
+    <string name="row_level">Tingkat hardware</string>
+    <string name="row_raw">Foto RAW</string>
+    <string name="row_manual">Rana dan ISO manual</string>
+    <string name="row_post">Pascaproses manual</string>
+    <string name="row_burst">Pengambilan beruntun</string>
+    <string name="row_af">Fokus otomatis</string>
+    <string name="row_ois">Stabilisasi optik</string>
+    <string name="row_flash">Flash</string>
+    <string name="row_resolution">Resolusi sensor</string>
+    <string name="row_focal">Panjang fokus</string>
+    <string name="row_aperture">Bukaan</string>
+    <string name="row_iso">Rentang ISO</string>
+    <string name="row_shutter">Kecepatan rana</string>
+    <string name="row_zoom">Zoom digital (maks.)</string>
+    <string name="row_caps">Kemampuan yang dilaporkan</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="note">Izin kamera tidak diperlukan. Aplikasi tidak pernah membuka kamera; hanya membaca apa yang dilaporkan setiap kamera tentang dirinya.</string>
+    <string name="copy">Salin laporan</string>
+    <string name="share">Bagikan laporan</string>
+    <string name="copied">Laporan disalin</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

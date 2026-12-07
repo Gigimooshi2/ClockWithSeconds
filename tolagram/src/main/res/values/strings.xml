@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs: Google's public test IDs until the real AdMob app exists. Replace before release. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="app_name">Tola Gram Converter</string>
+    <string name="unit_tola">Tola</string>
+    <string name="unit_masha">Masha</string>
+    <string name="unit_ratti">Ratti</string>
+    <string name="unit_gram">Gram</string>
+    <string name="breakdown">%1$s tola  %2$s masha  %3$s ratti</string>
+    <string name="rate_per_tola">Rate per tola</string>
+    <string name="rate_per_10g">Rate per 10 g</string>
+    <string name="price">Price: %1$s</string>
+    <string name="rate_hint">Type today\'s rate to see the price. Tap the rate line again to switch between per tola and per 10 g.</string>
+    <string name="tola_standard">1 tola = 11.664 g</string>
+    <string name="tola_ten">1 tola = 10 g</string>
+    <string name="note">1 tola = 12 masha = 96 ratti. Jewellers in India often count a tola as 10 grams; pick the size your jeweller uses.</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

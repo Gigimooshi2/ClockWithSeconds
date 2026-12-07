@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs: Google's public test IDs until the real AdMob app exists. Replace before release. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="row_system_id" translatable="false">System ID</string>
+    <string name="row_oemcrypto" translatable="false">OEMCrypto API</string>
+    <string name="row_srm" translatable="false">SRM</string>
+    <string name="app_name">Widevine Checker</string>
+    <string name="level_caption">Security level</string>
+    <string name="verdict_l1">HD and 4K streaming supported</string>
+    <string name="verdict_l2">Usually standard definition only</string>
+    <string name="verdict_l3">Standard definition only (about 480p)</string>
+    <string name="verdict_none">Widevine is not supported</string>
+    <string name="verdict_unknown">Level not recognised</string>
+    <string name="explain_l1">This device has Widevine L1, the highest level. Video is decrypted and decoded inside the secure part of the chip, which streaming apps require for HD, Full HD and 4K.</string>
+    <string name="explain_l2">This device has Widevine L2. Only decryption happens inside the secure part of the chip. Most streaming apps treat it like L3 and play in standard definition.</string>
+    <string name="explain_l3">This device has Widevine L3, the software-only level. Most streaming apps limit it to standard definition (about 480p), even on an HD screen.</string>
+    <string name="explain_none">No Widevine DRM was found on this device. Most streaming apps cannot play protected video here.</string>
+    <string name="explain_unknown">The DRM module answered with a level this app does not know. The details below show exactly what it reported.</string>
+    <string name="why_l3">Common reasons for L3: an unlocked bootloader or root, a custom ROM, or a device its maker never certified for L1.</string>
+    <string name="note">Streaming apps also keep their own list of certified devices, so L1 does not guarantee HD in every app.</string>
+    <string name="section_widevine">Widevine details</string>
+    <string name="section_other">Other DRM systems</string>
+    <string name="row_device">Device</string>
+    <string name="row_android">Android version</string>
+    <string name="row_vendor">Vendor</string>
+    <string name="row_version">Version</string>
+    <string name="row_description">Description</string>
+    <string name="row_hdcp">HDCP level (now)</string>
+    <string name="row_hdcp_max">HDCP level (maximum)</string>
+    <string name="row_sessions">Maximum sessions</string>
+    <string name="row_usage">Usage reporting</string>
+    <string name="row_algorithms">Algorithms</string>
+    <string name="supported">Supported</string>
+    <string name="not_supported">Not supported</string>
+    <string name="copy">Copy report</string>
+    <string name="share">Share report</string>
+    <string name="copied">Report copied</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

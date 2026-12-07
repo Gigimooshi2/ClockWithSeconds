@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs: Google's public test IDs until the real AdMob app exists. Replace before release. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">Main camera</string>
+    <string name="explain_level3">Level 3 is the highest. It has everything in Full plus RAW capture and reprocessing. Manual camera apps and camera mods get full access.</string>
+    <string name="explain_full">Full means complete manual control: shutter speed, ISO and focus, frame by frame. This is what manual camera apps and most camera mods need.</string>
+    <string name="explain_limited">Limited means Camera2 works, but the phone maker left some manual controls out. The list below shows which ones this camera has.</string>
+    <string name="explain_legacy">Legacy means the old camera system behind a Camera2 wrapper. No manual controls and no RAW; most camera mods will not work.</string>
+    <string name="explain_external">This is an external camera, such as a USB webcam. It behaves like Limited, with a few differences.</string>
+    <string name="explain_none">No camera was found on this device.</string>
+    <string name="camera_title">Camera %1$s</string>
+    <string name="facing_back">Back</string>
+    <string name="facing_front">Front</string>
+    <string name="facing_external">External</string>
+    <string name="row_level">Hardware level</string>
+    <string name="row_raw">RAW photos</string>
+    <string name="row_manual">Manual shutter and ISO</string>
+    <string name="row_post">Manual post-processing</string>
+    <string name="row_burst">Burst capture</string>
+    <string name="row_af">Autofocus</string>
+    <string name="row_ois">Optical stabilisation</string>
+    <string name="row_flash">Flash</string>
+    <string name="row_resolution">Sensor resolution</string>
+    <string name="row_focal">Focal length</string>
+    <string name="row_aperture">Aperture</string>
+    <string name="row_iso">ISO range</string>
+    <string name="row_shutter">Shutter speed</string>
+    <string name="row_zoom">Digital zoom (max)</string>
+    <string name="row_caps">Reported capabilities</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="note">No camera permission is needed. The app never opens a camera; it only reads what each camera reports about itself.</string>
+    <string name="copy">Copy report</string>
+    <string name="share">Share report</string>
+    <string name="copied">Report copied</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

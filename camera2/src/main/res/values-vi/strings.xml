@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">Camera chính</string>
+    <string name="explain_level3">Level 3 là mức cao nhất. Mức này có mọi thứ của Full, cộng thêm chụp RAW và xử lý lại. Ứng dụng chụp thủ công và bản mod camera được dùng đầy đủ tính năng.</string>
+    <string name="explain_full">Full nghĩa là điều khiển thủ công hoàn toàn: tốc độ màn trập, ISO và lấy nét cho từng khung hình. Đây là mức mà ứng dụng chụp thủ công và hầu hết bản mod camera cần.</string>
+    <string name="explain_limited">Limited nghĩa là Camera2 hoạt động, nhưng hãng đã lược bớt một số điều khiển thủ công. Danh sách bên dưới cho biết camera này có những gì.</string>
+    <string name="explain_legacy">Legacy nghĩa là hệ thống camera cũ nằm sau lớp vỏ Camera2. Không có điều khiển thủ công và không có RAW; hầu hết bản mod camera sẽ không chạy.</string>
+    <string name="explain_external">Đây là camera ngoài, chẳng hạn webcam USB. Camera này hoạt động như Limited, với vài điểm khác.</string>
+    <string name="explain_none">Không tìm thấy camera nào trên thiết bị này.</string>
+    <string name="camera_title">Camera %1$s</string>
+    <string name="facing_back">Sau</string>
+    <string name="facing_front">Trước</string>
+    <string name="facing_external">Ngoài</string>
+    <string name="row_level">Mức phần cứng</string>
+    <string name="row_raw">Ảnh RAW</string>
+    <string name="row_manual">Màn trập và ISO thủ công</string>
+    <string name="row_post">Hậu kỳ thủ công</string>
+    <string name="row_burst">Chụp liên tiếp</string>
+    <string name="row_af">Lấy nét tự động</string>
+    <string name="row_ois">Chống rung quang học</string>
+    <string name="row_flash">Đèn flash</string>
+    <string name="row_resolution">Độ phân giải cảm biến</string>
+    <string name="row_focal">Tiêu cự</string>
+    <string name="row_aperture">Khẩu độ</string>
+    <string name="row_iso">Dải ISO</string>
+    <string name="row_shutter">Tốc độ màn trập</string>
+    <string name="row_zoom">Zoom số (tối đa)</string>
+    <string name="row_caps">Tính năng được báo cáo</string>
+    <string name="yes">Có</string>
+    <string name="no">Không</string>
+    <string name="note">Không cần quyền camera. Ứng dụng không bao giờ mở camera; ứng dụng chỉ đọc những gì mỗi camera tự báo cáo.</string>
+    <string name="copy">Sao chép báo cáo</string>
+    <string name="share">Chia sẻ báo cáo</string>
+    <string name="copied">Đã sao chép báo cáo</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

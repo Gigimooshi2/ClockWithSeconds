@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widevine Checker</string>
+    <string name="level_caption">ระดับความปลอดภัย</string>
+    <string name="verdict_l1">รองรับการสตรีมแบบ HD และ 4K</string>
+    <string name="verdict_l2">ส่วนใหญ่ได้แค่ความคมชัดมาตรฐาน</string>
+    <string name="verdict_l3">ได้แค่ความคมชัดมาตรฐาน (ประมาณ 480p)</string>
+    <string name="verdict_none">ไม่รองรับ Widevine</string>
+    <string name="verdict_unknown">ไม่รู้จักระดับนี้</string>
+    <string name="explain_l1">อุปกรณ์นี้มี Widevine L1 ซึ่งเป็นระดับสูงสุด วิดีโอถูกถอดรหัสภายในส่วนที่ปลอดภัยของชิป ซึ่งแอปสตรีมมิงกำหนดไว้สำหรับ HD, Full HD และ 4K</string>
+    <string name="explain_l2">อุปกรณ์นี้มี Widevine L2 มีเพียงการถอดรหัสลับเท่านั้นที่ทำในส่วนที่ปลอดภัยของชิป แอปสตรีมมิงส่วนใหญ่ถือว่าเหมือน L3 และเล่นด้วยความคมชัดมาตรฐาน</string>
+    <string name="explain_l3">อุปกรณ์นี้มี Widevine L3 ซึ่งทำงานด้วยซอฟต์แวร์เท่านั้น แอปสตรีมมิงส่วนใหญ่จำกัดไว้ที่ความคมชัดมาตรฐาน (ประมาณ 480p) แม้หน้าจอจะเป็น HD</string>
+    <string name="explain_none">ไม่พบ Widevine DRM ในอุปกรณ์นี้ แอปสตรีมมิงส่วนใหญ่จะเล่นวิดีโอที่มีการป้องกันไม่ได้</string>
+    <string name="explain_unknown">โมดูล DRM ตอบกลับด้วยระดับที่แอปนี้ไม่รู้จัก รายละเอียดด้านล่างแสดงสิ่งที่โมดูลรายงานมาทั้งหมด</string>
+    <string name="why_l3">สาเหตุที่พบบ่อยของ L3: ปลดล็อก bootloader หรือ root, ใช้ custom ROM หรือผู้ผลิตไม่ได้ขอรับรอง L1 ให้อุปกรณ์รุ่นนี้</string>
+    <string name="note">แอปสตรีมมิงยังมีรายชื่ออุปกรณ์ที่ผ่านการรับรองของตัวเองด้วย ดังนั้น L1 จึงไม่ได้รับประกันว่าจะได้ HD ในทุกแอป</string>
+    <string name="section_widevine">รายละเอียด Widevine</string>
+    <string name="section_other">ระบบ DRM อื่น</string>
+    <string name="row_device">อุปกรณ์</string>
+    <string name="row_android">เวอร์ชัน Android</string>
+    <string name="row_vendor">ผู้จำหน่าย</string>
+    <string name="row_version">เวอร์ชัน</string>
+    <string name="row_description">คำอธิบาย</string>
+    <string name="row_hdcp">ระดับ HDCP (ตอนนี้)</string>
+    <string name="row_hdcp_max">ระดับ HDCP (สูงสุด)</string>
+    <string name="row_sessions">จำนวนเซสชันสูงสุด</string>
+    <string name="row_usage">การรายงานการใช้งาน</string>
+    <string name="row_algorithms">อัลกอริทึม</string>
+    <string name="supported">รองรับ</string>
+    <string name="not_supported">ไม่รองรับ</string>
+    <string name="copy">คัดลอกรายงาน</string>
+    <string name="share">แชร์รายงาน</string>
+    <string name="copied">คัดลอกรายงานแล้ว</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

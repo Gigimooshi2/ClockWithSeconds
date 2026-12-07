@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">Hoofdcamera</string>
+    <string name="explain_level3">Level 3 is het hoogste niveau. Het heeft alles van Full, plus RAW-opnamen en herverwerking. Handmatige camera-apps en cameramods krijgen volledige toegang.</string>
+    <string name="explain_full">Full betekent volledige handmatige bediening: sluitertijd, ISO en scherpstelling, per beeld. Dit hebben handmatige camera-apps en de meeste cameramods nodig.</string>
+    <string name="explain_limited">Limited betekent dat Camera2 werkt, maar dat de fabrikant een deel van de handmatige bediening heeft weggelaten. De lijst hieronder laat zien wat deze camera heeft.</string>
+    <string name="explain_legacy">Legacy betekent het oude camerasysteem achter een Camera2-schil. Geen handmatige bediening en geen RAW; de meeste cameramods werken niet.</string>
+    <string name="explain_external">Dit is een externe camera, zoals een USB-webcam. Die gedraagt zich als Limited, met een paar verschillen.</string>
+    <string name="explain_none">Er is geen camera gevonden op dit apparaat.</string>
+    <string name="camera_title">Camera %1$s</string>
+    <string name="facing_back">Achter</string>
+    <string name="facing_front">Voor</string>
+    <string name="facing_external">Extern</string>
+    <string name="row_level">Hardwareniveau</string>
+    <string name="row_raw">RAW-foto\'s</string>
+    <string name="row_manual">Handmatige sluitertijd en ISO</string>
+    <string name="row_post">Handmatige nabewerking</string>
+    <string name="row_burst">Burst-opnamen</string>
+    <string name="row_af">Autofocus</string>
+    <string name="row_ois">Optische stabilisatie</string>
+    <string name="row_flash">Flits</string>
+    <string name="row_resolution">Sensorresolutie</string>
+    <string name="row_focal">Brandpuntsafstand</string>
+    <string name="row_aperture">Diafragma</string>
+    <string name="row_iso">ISO-bereik</string>
+    <string name="row_shutter">Sluitertijd</string>
+    <string name="row_zoom">Digitale zoom (max.)</string>
+    <string name="row_caps">Gemelde mogelijkheden</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nee</string>
+    <string name="note">Er is geen cameratoestemming nodig. De app opent nooit een camera; hij leest alleen wat elke camera over zichzelf meldt.</string>
+    <string name="copy">Rapport kopiëren</string>
+    <string name="share">Rapport delen</string>
+    <string name="copied">Rapport gekopieerd</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">기본 카메라</string>
+    <string name="explain_level3">Level 3는 가장 높은 등급입니다. Full의 모든 기능에 RAW 촬영과 재처리가 더해집니다. 수동 카메라 앱과 카메라 모드가 모든 기능을 쓸 수 있습니다.</string>
+    <string name="explain_full">Full은 완전한 수동 제어를 뜻합니다. 셔터 속도, ISO, 초점을 프레임마다 조절할 수 있습니다. 수동 카메라 앱과 대부분의 카메라 모드에 필요한 등급입니다.</string>
+    <string name="explain_limited">Limited는 Camera2가 동작하지만 제조사가 일부 수동 기능을 뺀 상태입니다. 이 카메라에 있는 기능은 아래 목록에서 확인하세요.</string>
+    <string name="explain_legacy">Legacy는 Camera2 껍데기 뒤에 있는 구형 카메라 시스템입니다. 수동 제어와 RAW가 없으며 대부분의 카메라 모드가 동작하지 않습니다.</string>
+    <string name="explain_external">USB 웹캠 같은 외부 카메라입니다. 몇 가지 차이는 있지만 Limited처럼 동작합니다.</string>
+    <string name="explain_none">이 기기에서 카메라를 찾지 못했습니다.</string>
+    <string name="camera_title">카메라 %1$s</string>
+    <string name="facing_back">후면</string>
+    <string name="facing_front">전면</string>
+    <string name="facing_external">외부</string>
+    <string name="row_level">하드웨어 등급</string>
+    <string name="row_raw">RAW 사진</string>
+    <string name="row_manual">수동 셔터 및 ISO</string>
+    <string name="row_post">수동 후처리</string>
+    <string name="row_burst">연속 촬영</string>
+    <string name="row_af">자동 초점</string>
+    <string name="row_ois">광학식 손떨림 보정</string>
+    <string name="row_flash">플래시</string>
+    <string name="row_resolution">센서 해상도</string>
+    <string name="row_focal">초점 거리</string>
+    <string name="row_aperture">조리개</string>
+    <string name="row_iso">ISO 범위</string>
+    <string name="row_shutter">셔터 속도</string>
+    <string name="row_zoom">디지털 줌(최대)</string>
+    <string name="row_caps">보고된 기능</string>
+    <string name="yes">예</string>
+    <string name="no">아니요</string>
+    <string name="note">카메라 권한이 필요 없습니다. 앱은 카메라를 열지 않으며, 각 카메라가 스스로 알려 주는 정보만 읽습니다.</string>
+    <string name="copy">보고서 복사</string>
+    <string name="share">보고서 공유</string>
+    <string name="copied">보고서를 복사했습니다</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">톨라 그램 변환기</string>
+    <string name="unit_tola">톨라</string>
+    <string name="unit_masha">마샤</string>
+    <string name="unit_ratti">라티</string>
+    <string name="unit_gram">그램</string>
+    <string name="breakdown">%1$s 톨라  %2$s 마샤  %3$s 라티</string>
+    <string name="rate_per_tola">톨라당 시세</string>
+    <string name="rate_per_10g">10g당 시세</string>
+    <string name="price">금액: %1$s</string>
+    <string name="rate_hint">오늘 시세를 입력하면 금액이 표시됩니다. 시세 줄을 한 번 더 누르면 톨라당과 10g당을 바꿀 수 있습니다.</string>
+    <string name="tola_standard">1톨라 = 11.664g</string>
+    <string name="tola_ten">1톨라 = 10g</string>
+    <string name="note">1톨라 = 12마샤 = 96라티. 인도 보석상은 1톨라를 10그램으로 계산하는 경우가 많습니다. 이용하는 보석상이 쓰는 기준을 선택하세요.</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

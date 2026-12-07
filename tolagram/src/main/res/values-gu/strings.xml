@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">તોલા ગ્રામ કન્વર્ટર</string>
+    <string name="unit_tola">તોલા</string>
+    <string name="unit_masha">માશા</string>
+    <string name="unit_ratti">રતી</string>
+    <string name="unit_gram">ગ્રામ</string>
+    <string name="breakdown">%1$s તોલા  %2$s માશા  %3$s રતી</string>
+    <string name="rate_per_tola">ભાવ પ્રતિ તોલા</string>
+    <string name="rate_per_10g">ભાવ પ્રતિ 10 ગ્રામ</string>
+    <string name="price">કિંમત: %1$s</string>
+    <string name="rate_hint">કિંમત જોવા માટે આજનો ભાવ લખો. પ્રતિ તોલા અને પ્રતિ 10 ગ્રામ વચ્ચે બદલવા ભાવની લાઇન પર ફરી ટૅપ કરો.</string>
+    <string name="tola_standard">1 તોલા = 11.664 ગ્રામ</string>
+    <string name="tola_ten">1 તોલા = 10 ગ્રામ</string>
+    <string name="note">1 તોલા = 12 માશા = 96 રતી. ભારતમાં ઘણા ઝવેરી 1 તોલાને 10 ગ્રામ ગણે છે; તમારા ઝવેરી જે માપ ગણે છે તે પસંદ કરો.</string>
+    <string name="privacy_settings">ગોપનીયતા સેટિંગ્સ</string>
+</resources>

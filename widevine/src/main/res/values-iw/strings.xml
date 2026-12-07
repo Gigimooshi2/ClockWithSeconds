@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widevine Checker</string>
+    <string name="level_caption">רמת אבטחה</string>
+    <string name="verdict_l1">יש תמיכה בסטרימינג ב-HD וב-4K</string>
+    <string name="verdict_l2">בדרך כלל רק איכות רגילה</string>
+    <string name="verdict_l3">רק איכות רגילה (בערך 480p)</string>
+    <string name="verdict_none">אין תמיכה ב-Widevine</string>
+    <string name="verdict_unknown">הרמה לא זוהתה</string>
+    <string name="explain_l1">במכשיר הזה יש Widevine L1, הרמה הגבוהה ביותר. הווידאו מפוענח בתוך החלק המאובטח של השבב, וזה מה שאפליקציות סטרימינג דורשות בשביל HD, ‏Full HD ו-4K.</string>
+    <string name="explain_l2">במכשיר הזה יש Widevine L2. רק פענוח ההצפנה נעשה בחלק המאובטח של השבב. רוב אפליקציות הסטרימינג מתייחסות אליו כמו אל L3 ומנגנות באיכות רגילה.</string>
+    <string name="explain_l3">במכשיר הזה יש Widevine L3, רמה שפועלת בתוכנה בלבד. רוב אפליקציות הסטרימינג מגבילות אותה לאיכות רגילה (בערך 480p), גם במסך HD.</string>
+    <string name="explain_none">לא נמצא Widevine DRM במכשיר הזה. רוב אפליקציות הסטרימינג לא יוכלו לנגן כאן וידאו מוגן.</string>
+    <string name="explain_unknown">מודול ה-DRM החזיר רמה שהאפליקציה לא מכירה. בפרטים שלמטה מופיע בדיוק מה שהוא דיווח.</string>
+    <string name="why_l3">סיבות נפוצות ל-L3: ‏bootloader פתוח או root, ‏ROM מותאם אישית, או מכשיר שהיצרן לא אישר ל-L1.</string>
+    <string name="note">לאפליקציות סטרימינג יש גם רשימה משלהן של מכשירים מאושרים, ולכן L1 לא מבטיח HD בכל אפליקציה.</string>
+    <string name="section_widevine">פרטי Widevine</string>
+    <string name="section_other">מערכות DRM אחרות</string>
+    <string name="row_device">מכשיר</string>
+    <string name="row_android">גרסת Android</string>
+    <string name="row_vendor">ספק</string>
+    <string name="row_version">גרסה</string>
+    <string name="row_description">תיאור</string>
+    <string name="row_hdcp">רמת HDCP (כרגע)</string>
+    <string name="row_hdcp_max">רמת HDCP (מקסימלית)</string>
+    <string name="row_sessions">מספר סשנים מקסימלי</string>
+    <string name="row_usage">דיווח שימוש</string>
+    <string name="row_algorithms">אלגוריתמים</string>
+    <string name="supported">נתמך</string>
+    <string name="not_supported">לא נתמך</string>
+    <string name="copy">העתקת הדוח</string>
+    <string name="share">שיתוף הדוח</string>
+    <string name="copied">הדוח הועתק</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

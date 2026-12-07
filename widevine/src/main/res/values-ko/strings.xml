@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widevine Checker</string>
+    <string name="level_caption">보안 등급</string>
+    <string name="verdict_l1">HD 및 4K 스트리밍 지원</string>
+    <string name="verdict_l2">대부분 표준 화질만 가능</string>
+    <string name="verdict_l3">표준 화질만 가능(약 480p)</string>
+    <string name="verdict_none">Widevine을 지원하지 않습니다</string>
+    <string name="verdict_unknown">등급을 인식할 수 없음</string>
+    <string name="explain_l1">이 기기는 가장 높은 등급인 Widevine L1입니다. 동영상의 복호화와 디코딩이 칩의 보안 영역 안에서 이루어지며, 스트리밍 앱은 HD, Full HD, 4K 재생에 이를 요구합니다.</string>
+    <string name="explain_l2">이 기기는 Widevine L2입니다. 복호화만 칩의 보안 영역에서 이루어집니다. 대부분의 스트리밍 앱은 L3와 같게 취급하여 표준 화질로 재생합니다.</string>
+    <string name="explain_l3">이 기기는 소프트웨어로만 동작하는 Widevine L3입니다. 화면이 HD여도 대부분의 스트리밍 앱은 표준 화질(약 480p)로 제한합니다.</string>
+    <string name="explain_none">이 기기에서 Widevine DRM을 찾지 못했습니다. 대부분의 스트리밍 앱에서 보호된 동영상을 재생할 수 없습니다.</string>
+    <string name="explain_unknown">DRM 모듈이 이 앱이 모르는 등급을 반환했습니다. 아래 세부정보에 보고된 내용이 그대로 표시됩니다.</string>
+    <string name="why_l3">L3가 되는 흔한 이유: 부트로더 잠금 해제 또는 루팅, 커스텀 롬, 또는 제조사가 L1 인증을 받지 않은 기기.</string>
+    <string name="note">스트리밍 앱은 자체 인증 기기 목록도 관리하므로 L1이라고 해서 모든 앱에서 HD가 보장되지는 않습니다.</string>
+    <string name="section_widevine">Widevine 세부정보</string>
+    <string name="section_other">기타 DRM 시스템</string>
+    <string name="row_device">기기</string>
+    <string name="row_android">Android 버전</string>
+    <string name="row_vendor">공급업체</string>
+    <string name="row_version">버전</string>
+    <string name="row_description">설명</string>
+    <string name="row_hdcp">HDCP 등급(현재)</string>
+    <string name="row_hdcp_max">HDCP 등급(최대)</string>
+    <string name="row_sessions">최대 세션 수</string>
+    <string name="row_usage">사용 보고</string>
+    <string name="row_algorithms">알고리즘</string>
+    <string name="supported">지원됨</string>
+    <string name="not_supported">지원되지 않음</string>
+    <string name="copy">보고서 복사</string>
+    <string name="share">보고서 공유</string>
+    <string name="copied">보고서를 복사했습니다</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

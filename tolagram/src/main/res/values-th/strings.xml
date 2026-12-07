@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">แปลงโทลาเป็นกรัม</string>
+    <string name="unit_tola">โทลา</string>
+    <string name="unit_masha">มาชา</string>
+    <string name="unit_ratti">รัตติ</string>
+    <string name="unit_gram">กรัม</string>
+    <string name="breakdown">%1$s โทลา  %2$s มาชา  %3$s รัตติ</string>
+    <string name="rate_per_tola">ราคาต่อโทลา</string>
+    <string name="rate_per_10g">ราคาต่อ 10 กรัม</string>
+    <string name="price">มูลค่า: %1$s</string>
+    <string name="rate_hint">พิมพ์ราคาวันนี้เพื่อดูมูลค่า แตะบรรทัดราคาอีกครั้งเพื่อสลับระหว่างราคาต่อโทลาและต่อ 10 กรัม</string>
+    <string name="tola_standard">1 โทลา = 11.664 กรัม</string>
+    <string name="tola_ten">1 โทลา = 10 กรัม</string>
+    <string name="note">1 โทลา = 12 มาชา = 96 รัตติ ร้านทองในอินเดียมักนับ 1 โทลาเป็น 10 กรัม เลือกขนาดที่ร้านของคุณใช้</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

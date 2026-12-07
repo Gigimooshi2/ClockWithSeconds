@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widevine Checker</string>
+    <string name="level_caption">Tingkat keamanan</string>
+    <string name="verdict_l1">Streaming HD dan 4K didukung</string>
+    <string name="verdict_l2">Biasanya hanya definisi standar</string>
+    <string name="verdict_l3">Hanya definisi standar (sekitar 480p)</string>
+    <string name="verdict_none">Widevine tidak didukung</string>
+    <string name="verdict_unknown">Tingkat tidak dikenali</string>
+    <string name="explain_l1">Perangkat ini memiliki Widevine L1, tingkat tertinggi. Video didekripsi dan didekode di bagian aman pada chip, yang diwajibkan aplikasi streaming untuk HD, Full HD, dan 4K.</string>
+    <string name="explain_l2">Perangkat ini memiliki Widevine L2. Hanya dekripsi yang berjalan di bagian aman pada chip. Sebagian besar aplikasi streaming menganggapnya seperti L3 dan memutar dalam definisi standar.</string>
+    <string name="explain_l3">Perangkat ini memiliki Widevine L3, tingkat yang hanya memakai perangkat lunak. Sebagian besar aplikasi streaming membatasinya pada definisi standar (sekitar 480p), meskipun layarnya HD.</string>
+    <string name="explain_none">Widevine DRM tidak ditemukan di perangkat ini. Sebagian besar aplikasi streaming tidak dapat memutar video terproteksi di sini.</string>
+    <string name="explain_unknown">Modul DRM menjawab dengan tingkat yang tidak dikenal aplikasi ini. Detail di bawah menunjukkan persis apa yang dilaporkannya.</string>
+    <string name="why_l3">Penyebab umum L3: bootloader terbuka atau root, ROM kustom, atau perangkat yang tidak pernah disertifikasi L1 oleh pembuatnya.</string>
+    <string name="note">Aplikasi streaming juga punya daftar perangkat bersertifikat sendiri, jadi L1 tidak menjamin HD di setiap aplikasi.</string>
+    <string name="section_widevine">Detail Widevine</string>
+    <string name="section_other">Sistem DRM lain</string>
+    <string name="row_device">Perangkat</string>
+    <string name="row_android">Versi Android</string>
+    <string name="row_vendor">Vendor</string>
+    <string name="row_version">Versi</string>
+    <string name="row_description">Deskripsi</string>
+    <string name="row_hdcp">Tingkat HDCP (saat ini)</string>
+    <string name="row_hdcp_max">Tingkat HDCP (maksimum)</string>
+    <string name="row_sessions">Sesi maksimum</string>
+    <string name="row_usage">Pelaporan penggunaan</string>
+    <string name="row_algorithms">Algoritma</string>
+    <string name="supported">Didukung</string>
+    <string name="not_supported">Tidak didukung</string>
+    <string name="copy">Salin laporan</string>
+    <string name="share">Bagikan laporan</string>
+    <string name="copied">Laporan disalin</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widevine Checker</string>
+    <string name="level_caption">مستوى الأمان</string>
+    <string name="verdict_l1">البث بدقة HD و4K مدعوم</string>
+    <string name="verdict_l2">غالبًا الدقة العادية فقط</string>
+    <string name="verdict_l3">الدقة العادية فقط (نحو 480p)</string>
+    <string name="verdict_none">Widevine غير مدعوم</string>
+    <string name="verdict_unknown">مستوى غير معروف</string>
+    <string name="explain_l1">يحتوي هذا الجهاز على Widevine L1، وهو أعلى مستوى. يُفك تشفير الفيديو ويُعالج داخل الجزء الآمن من الشريحة، وهذا ما تشترطه تطبيقات البث لتشغيل HD وFull HD و4K.</string>
+    <string name="explain_l2">يحتوي هذا الجهاز على Widevine L2. فك التشفير فقط يتم داخل الجزء الآمن من الشريحة. معظم تطبيقات البث تعامله مثل L3 وتشغّل الفيديو بالدقة العادية.</string>
+    <string name="explain_l3">يحتوي هذا الجهاز على Widevine L3، وهو مستوى يعتمد على البرمجيات فقط. معظم تطبيقات البث تقصره على الدقة العادية (نحو 480p) حتى لو كانت الشاشة HD.</string>
+    <string name="explain_none">لم يُعثر على Widevine DRM في هذا الجهاز. معظم تطبيقات البث لا تستطيع تشغيل الفيديو المحمي هنا.</string>
+    <string name="explain_unknown">أعاد مكوّن DRM مستوى لا يعرفه هذا التطبيق. التفاصيل أدناه تعرض ما أبلغ عنه بالضبط.</string>
+    <string name="why_l3">أسباب شائعة لمستوى L3: فتح قفل البوتلودر أو الروت، أو روم معدّل، أو جهاز لم يعتمده المصنّع لمستوى L1.</string>
+    <string name="note">لدى تطبيقات البث أيضًا قوائمها الخاصة بالأجهزة المعتمدة، لذلك لا يضمن L1 دقة HD في كل تطبيق.</string>
+    <string name="section_widevine">تفاصيل Widevine</string>
+    <string name="section_other">أنظمة DRM أخرى</string>
+    <string name="row_device">الجهاز</string>
+    <string name="row_android">إصدار Android</string>
+    <string name="row_vendor">المورّد</string>
+    <string name="row_version">الإصدار</string>
+    <string name="row_description">الوصف</string>
+    <string name="row_hdcp">مستوى HDCP (الآن)</string>
+    <string name="row_hdcp_max">مستوى HDCP (الأقصى)</string>
+    <string name="row_sessions">أقصى عدد للجلسات</string>
+    <string name="row_usage">تقارير الاستخدام</string>
+    <string name="row_algorithms">الخوارزميات</string>
+    <string name="supported">مدعوم</string>
+    <string name="not_supported">غير مدعوم</string>
+    <string name="copy">نسخ التقرير</string>
+    <string name="share">مشاركة التقرير</string>
+    <string name="copied">تم نسخ التقرير</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

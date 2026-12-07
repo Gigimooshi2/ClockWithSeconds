@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">الكاميرا الرئيسية</string>
+    <string name="explain_level3">Level 3 هو أعلى مستوى. يتضمن كل ما في Full إضافة إلى التقاط RAW وإعادة المعالجة. تحصل تطبيقات التصوير اليدوي وتعديلات الكاميرا على وصول كامل.</string>
+    <string name="explain_full">Full يعني تحكمًا يدويًا كاملًا: سرعة الغالق وISO والتركيز، لقطة بلقطة. هذا ما تحتاجه تطبيقات التصوير اليدوي ومعظم تعديلات الكاميرا.</string>
+    <string name="explain_limited">Limited يعني أن Camera2 يعمل، لكن الشركة المصنّعة استبعدت بعض عناصر التحكم اليدوي. القائمة أدناه تعرض ما يتوفر في هذه الكاميرا.</string>
+    <string name="explain_legacy">Legacy يعني نظام الكاميرا القديم خلف واجهة Camera2. لا تحكم يدوي ولا RAW، ومعظم تعديلات الكاميرا لن تعمل.</string>
+    <string name="explain_external">هذه كاميرا خارجية، مثل كاميرا ويب USB. تتصرف مثل Limited مع بعض الاختلافات.</string>
+    <string name="explain_none">لم يُعثر على أي كاميرا في هذا الجهاز.</string>
+    <string name="camera_title">الكاميرا %1$s</string>
+    <string name="facing_back">خلفية</string>
+    <string name="facing_front">أمامية</string>
+    <string name="facing_external">خارجية</string>
+    <string name="row_level">مستوى العتاد</string>
+    <string name="row_raw">صور RAW</string>
+    <string name="row_manual">غالق وISO يدويان</string>
+    <string name="row_post">معالجة لاحقة يدوية</string>
+    <string name="row_burst">التصوير المتتابع</string>
+    <string name="row_af">تركيز تلقائي</string>
+    <string name="row_ois">تثبيت بصري</string>
+    <string name="row_flash">فلاش</string>
+    <string name="row_resolution">دقة المستشعر</string>
+    <string name="row_focal">البعد البؤري</string>
+    <string name="row_aperture">فتحة العدسة</string>
+    <string name="row_iso">نطاق ISO</string>
+    <string name="row_shutter">سرعة الغالق</string>
+    <string name="row_zoom">التكبير الرقمي (الأقصى)</string>
+    <string name="row_caps">الإمكانات المعلنة</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="note">لا حاجة إلى إذن الكاميرا. التطبيق لا يفتح أي كاميرا أبدًا؛ إنه يقرأ فقط ما تعلنه كل كاميرا عن نفسها.</string>
+    <string name="copy">نسخ التقرير</string>
+    <string name="share">مشاركة التقرير</string>
+    <string name="copied">تم نسخ التقرير</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

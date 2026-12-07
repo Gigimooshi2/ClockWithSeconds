@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">メインカメラ</string>
+    <string name="explain_level3">Level 3は最上位です。Fullのすべてに加えて、RAW撮影とリプロセスに対応します。マニュアルカメラアプリやカメラMODが全機能を使えます。</string>
+    <string name="explain_full">Fullは完全なマニュアル制御に対応します。シャッター速度、ISO、フォーカスを1コマごとに設定できます。マニュアルカメラアプリや多くのカメラMODに必要なレベルです。</string>
+    <string name="explain_limited">LimitedはCamera2が動作するものの、メーカーが一部のマニュアル機能を省いている状態です。このカメラが対応する機能は下の一覧で確認できます。</string>
+    <string name="explain_legacy">LegacyはCamera2の皮をかぶった旧カメラシステムです。マニュアル機能もRAWもなく、ほとんどのカメラMODは動作しません。</string>
+    <string name="explain_external">USBウェブカメラなどの外部カメラです。いくつか違いはありますが、Limitedと同じように動作します。</string>
+    <string name="explain_none">この端末にカメラが見つかりませんでした。</string>
+    <string name="camera_title">カメラ %1$s</string>
+    <string name="facing_back">背面</string>
+    <string name="facing_front">前面</string>
+    <string name="facing_external">外部</string>
+    <string name="row_level">ハードウェアレベル</string>
+    <string name="row_raw">RAW撮影</string>
+    <string name="row_manual">シャッターとISOの手動設定</string>
+    <string name="row_post">手動の後処理</string>
+    <string name="row_burst">連写</string>
+    <string name="row_af">オートフォーカス</string>
+    <string name="row_ois">光学式手ぶれ補正</string>
+    <string name="row_flash">フラッシュ</string>
+    <string name="row_resolution">センサー解像度</string>
+    <string name="row_focal">焦点距離</string>
+    <string name="row_aperture">絞り</string>
+    <string name="row_iso">ISO範囲</string>
+    <string name="row_shutter">シャッター速度</string>
+    <string name="row_zoom">デジタルズーム（最大）</string>
+    <string name="row_caps">報告された機能</string>
+    <string name="yes">はい</string>
+    <string name="no">いいえ</string>
+    <string name="note">カメラの権限は不要です。アプリがカメラを起動することはなく、各カメラが自己申告する情報を読み取るだけです。</string>
+    <string name="copy">レポートをコピー</string>
+    <string name="share">レポートを共有</string>
+    <string name="copied">レポートをコピーしました</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

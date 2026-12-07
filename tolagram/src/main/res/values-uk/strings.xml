@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Конвертер тола в грами</string>
+    <string name="unit_tola">Тола</string>
+    <string name="unit_masha">Маша</string>
+    <string name="unit_ratti">Ратті</string>
+    <string name="unit_gram">Грам</string>
+    <string name="breakdown">%1$s Тола  %2$s Маша  %3$s Ратті</string>
+    <string name="rate_per_tola">Ціна за толу</string>
+    <string name="rate_per_10g">Ціна за 10 г</string>
+    <string name="price">Вартість: %1$s</string>
+    <string name="rate_hint">Введіть сьогоднішню ціну, щоб побачити вартість. Торкніться рядка ціни ще раз, щоб перемкнути «за толу» та «за 10 г».</string>
+    <string name="tola_standard">1 тола = 11,664 г</string>
+    <string name="tola_ten">1 тола = 10 г</string>
+    <string name="note">1 тола = 12 маша = 96 ратті. Ювеліри в Індії часто рахують толу як 10 грамів; виберіть той розмір, яким користується ваш ювелір.</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

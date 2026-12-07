@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">กล้องหลัก</string>
+    <string name="explain_level3">Level 3 คือระดับสูงสุด มีทุกอย่างของ Full และเพิ่มการถ่าย RAW กับการประมวลผลซ้ำ แอปกล้องแมนนวลและม็อดกล้องใช้งานได้เต็มที่</string>
+    <string name="explain_full">Full หมายถึงควบคุมแมนนวลได้ครบ ทั้งความเร็วชัตเตอร์ ISO และโฟกัส ทีละเฟรม นี่คือระดับที่แอปกล้องแมนนวลและม็อดกล้องส่วนใหญ่ต้องการ</string>
+    <string name="explain_limited">Limited หมายถึง Camera2 ใช้งานได้ แต่ผู้ผลิตตัดการควบคุมแมนนวลบางอย่างออก รายการด้านล่างแสดงว่ากล้องนี้มีอะไรบ้าง</string>
+    <string name="explain_legacy">Legacy หมายถึงระบบกล้องแบบเก่าที่ครอบด้วย Camera2 ไม่มีการควบคุมแมนนวลและไม่มี RAW ม็อดกล้องส่วนใหญ่จะใช้ไม่ได้</string>
+    <string name="explain_external">นี่คือกล้องภายนอก เช่น เว็บแคม USB ทำงานคล้าย Limited โดยมีความต่างเล็กน้อย</string>
+    <string name="explain_none">ไม่พบกล้องในอุปกรณ์นี้</string>
+    <string name="camera_title">กล้อง %1$s</string>
+    <string name="facing_back">หลัง</string>
+    <string name="facing_front">หน้า</string>
+    <string name="facing_external">ภายนอก</string>
+    <string name="row_level">ระดับฮาร์ดแวร์</string>
+    <string name="row_raw">ภาพ RAW</string>
+    <string name="row_manual">ชัตเตอร์และ ISO แบบแมนนวล</string>
+    <string name="row_post">ปรับแต่งภาพแบบแมนนวล</string>
+    <string name="row_burst">ถ่ายต่อเนื่อง</string>
+    <string name="row_af">ออโต้โฟกัส</string>
+    <string name="row_ois">กันสั่นแบบออปติคัล</string>
+    <string name="row_flash">แฟลช</string>
+    <string name="row_resolution">ความละเอียดเซนเซอร์</string>
+    <string name="row_focal">ทางยาวโฟกัส</string>
+    <string name="row_aperture">รูรับแสง</string>
+    <string name="row_iso">ช่วง ISO</string>
+    <string name="row_shutter">ความเร็วชัตเตอร์</string>
+    <string name="row_zoom">ซูมดิจิทัล (สูงสุด)</string>
+    <string name="row_caps">ความสามารถที่รายงาน</string>
+    <string name="yes">ใช่</string>
+    <string name="no">ไม่</string>
+    <string name="note">ไม่ต้องขอสิทธิ์ใช้กล้อง แอปไม่เคยเปิดกล้อง เพียงอ่านข้อมูลที่กล้องแต่ละตัวรายงานเกี่ยวกับตัวเองเท่านั้น</string>
+    <string name="copy">คัดลอกรายงาน</string>
+    <string name="share">แชร์รายงาน</string>
+    <string name="copied">คัดลอกรายงานแล้ว</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tola Gram Dönüştürücü</string>
+    <string name="unit_tola">Tola</string>
+    <string name="unit_masha">Maşa</string>
+    <string name="unit_ratti">Ratti</string>
+    <string name="unit_gram">Gram</string>
+    <string name="breakdown">%1$s tola  %2$s Maşa  %3$s ratti</string>
+    <string name="rate_per_tola">Tola başına fiyat</string>
+    <string name="rate_per_10g">10 g başına fiyat</string>
+    <string name="price">Tutar: %1$s</string>
+    <string name="rate_hint">Tutarı görmek için bugünkü fiyatı yazın. Tola başına ve 10 g başına arasında geçiş yapmak için fiyat satırına tekrar dokunun.</string>
+    <string name="tola_standard">1 tola = 11.664 g</string>
+    <string name="tola_ten">1 tola = 10 g</string>
+    <string name="note">1 tola = 12 maşa = 96 ratti. Hindistan\'daki kuyumcular bir tolayı çoğu zaman 10 gram sayar; kuyumcunuzun kullandığı ölçüyü seçin.</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

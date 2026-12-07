@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widevine Checker</string>
+    <string name="level_caption">Sicherheitsstufe</string>
+    <string name="verdict_l1">HD- und 4K-Streaming möglich</string>
+    <string name="verdict_l2">Meist nur Standardauflösung</string>
+    <string name="verdict_l3">Nur Standardauflösung (etwa 480p)</string>
+    <string name="verdict_none">Widevine wird nicht unterstützt</string>
+    <string name="verdict_unknown">Stufe nicht erkannt</string>
+    <string name="explain_l1">Dieses Gerät hat Widevine L1, die höchste Stufe. Videos werden im sicheren Bereich des Chips entschlüsselt und dekodiert. Das verlangen Streaming-Apps für HD, Full HD und 4K.</string>
+    <string name="explain_l2">Dieses Gerät hat Widevine L2. Nur die Entschlüsselung läuft im sicheren Bereich des Chips. Die meisten Streaming-Apps behandeln das wie L3 und spielen in Standardauflösung ab.</string>
+    <string name="explain_l3">Dieses Gerät hat Widevine L3, die reine Software-Stufe. Die meisten Streaming-Apps begrenzen es auf Standardauflösung (etwa 480p), auch auf einem HD-Display.</string>
+    <string name="explain_none">Auf diesem Gerät wurde kein Widevine-DRM gefunden. Die meisten Streaming-Apps können hier keine geschützten Videos abspielen.</string>
+    <string name="explain_unknown">Das DRM-Modul hat eine Stufe gemeldet, die diese App nicht kennt. Die Details unten zeigen genau, was es gemeldet hat.</string>
+    <string name="why_l3">Häufige Gründe für L3: entsperrter Bootloader oder Root, eine Custom-ROM oder ein Gerät, das der Hersteller nie für L1 zertifiziert hat.</string>
+    <string name="note">Streaming-Apps führen außerdem eigene Listen zertifizierter Geräte. L1 garantiert also nicht in jeder App HD.</string>
+    <string name="section_widevine">Widevine-Details</string>
+    <string name="section_other">Andere DRM-Systeme</string>
+    <string name="row_device">Gerät</string>
+    <string name="row_android">Android-Version</string>
+    <string name="row_vendor">Anbieter</string>
+    <string name="row_version">Version</string>
+    <string name="row_description">Beschreibung</string>
+    <string name="row_hdcp">HDCP-Stufe (jetzt)</string>
+    <string name="row_hdcp_max">HDCP-Stufe (maximal)</string>
+    <string name="row_sessions">Maximale Sitzungen</string>
+    <string name="row_usage">Nutzungsberichte</string>
+    <string name="row_algorithms">Algorithmen</string>
+    <string name="supported">Unterstützt</string>
+    <string name="not_supported">Nicht unterstützt</string>
+    <string name="copy">Bericht kopieren</string>
+    <string name="share">Bericht teilen</string>
+    <string name="copied">Bericht kopiert</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

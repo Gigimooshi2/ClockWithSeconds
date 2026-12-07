@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">तोला ग्राम कन्वर्टर</string>
+    <string name="unit_tola">तोला</string>
+    <string name="unit_masha">माशा</string>
+    <string name="unit_ratti">रत्ती</string>
+    <string name="unit_gram">ग्राम</string>
+    <string name="breakdown">%1$s तोला  %2$s माशा  %3$s रत्ती</string>
+    <string name="rate_per_tola">भाव प्रति तोला</string>
+    <string name="rate_per_10g">भाव प्रति 10 ग्राम</string>
+    <string name="price">कीमत: %1$s</string>
+    <string name="rate_hint">कीमत देखने के लिए आज का भाव लिखें। प्रति तोला और प्रति 10 ग्राम के बीच बदलने के लिए भाव वाली पंक्ति को दोबारा दबाएँ।</string>
+    <string name="tola_standard">1 तोला = 11.664 ग्राम</string>
+    <string name="tola_ten">1 तोला = 10 ग्राम</string>
+    <string name="note">1 तोला = 12 माशा = 96 रत्ती। भारत में कई ज्वेलर 1 तोला को 10 ग्राम मानते हैं; आपका ज्वेलर जो माप मानता है, वही चुनें।</string>
+    <string name="privacy_settings">गोपनीयता सेटिंग</string>
+</resources>

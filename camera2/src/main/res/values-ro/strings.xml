@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">Camera principală</string>
+    <string name="explain_level3">Level 3 este cel mai înalt nivel. Are tot ce oferă Full, plus captură RAW și reprocesare. Aplicațiile de cameră manuală și modurile de cameră au acces complet.</string>
+    <string name="explain_full">Full înseamnă control manual complet: timp de expunere, ISO și focalizare, cadru cu cadru. De asta au nevoie aplicațiile de cameră manuală și majoritatea modurilor de cameră.</string>
+    <string name="explain_limited">Limited înseamnă că funcționează Camera2, dar producătorul a lăsat pe dinafară unele controale manuale. Lista de mai jos arată care sunt disponibile la această cameră.</string>
+    <string name="explain_legacy">Legacy înseamnă vechiul sistem de cameră în spatele unui înveliș Camera2. Fără controale manuale și fără RAW; majoritatea modurilor de cameră nu vor funcționa.</string>
+    <string name="explain_external">Aceasta este o cameră externă, de exemplu o cameră web USB. Se comportă ca Limited, cu câteva diferențe.</string>
+    <string name="explain_none">Nu s-a găsit nicio cameră pe acest dispozitiv.</string>
+    <string name="camera_title">Camera %1$s</string>
+    <string name="facing_back">Spate</string>
+    <string name="facing_front">Față</string>
+    <string name="facing_external">Externă</string>
+    <string name="row_level">Nivel hardware</string>
+    <string name="row_raw">Fotografii RAW</string>
+    <string name="row_manual">Expunere și ISO manuale</string>
+    <string name="row_post">Post-procesare manuală</string>
+    <string name="row_burst">Fotografiere în rafală</string>
+    <string name="row_af">Focalizare automată</string>
+    <string name="row_ois">Stabilizare optică</string>
+    <string name="row_flash">Bliț</string>
+    <string name="row_resolution">Rezoluția senzorului</string>
+    <string name="row_focal">Distanță focală</string>
+    <string name="row_aperture">Diafragmă</string>
+    <string name="row_iso">Interval ISO</string>
+    <string name="row_shutter">Timp de expunere</string>
+    <string name="row_zoom">Zoom digital (max.)</string>
+    <string name="row_caps">Capabilități raportate</string>
+    <string name="yes">Da</string>
+    <string name="no">Nu</string>
+    <string name="note">Nu este nevoie de permisiunea pentru cameră. Aplicația nu deschide niciodată camera; citește doar ce raportează fiecare cameră despre ea însăși.</string>
+    <string name="copy">Copiază raportul</string>
+    <string name="share">Distribuie raportul</string>
+    <string name="copied">Raport copiat</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

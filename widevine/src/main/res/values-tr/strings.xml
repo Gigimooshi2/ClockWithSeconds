@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widevine Checker</string>
+    <string name="level_caption">Güvenlik seviyesi</string>
+    <string name="verdict_l1">HD ve 4K yayın destekleniyor</string>
+    <string name="verdict_l2">Genellikle yalnızca standart çözünürlük</string>
+    <string name="verdict_l3">Yalnızca standart çözünürlük (yaklaşık 480p)</string>
+    <string name="verdict_none">Widevine desteklenmiyor</string>
+    <string name="verdict_unknown">Seviye tanınmadı</string>
+    <string name="explain_l1">Bu cihazda en yüksek seviye olan Widevine L1 var. Video, çipin güvenli bölümünde çözülür ve işlenir; yayın uygulamaları HD, Full HD ve 4K için bunu şart koşar.</string>
+    <string name="explain_l2">Bu cihazda Widevine L2 var. Yalnızca şifre çözme çipin güvenli bölümünde yapılır. Çoğu yayın uygulaması bunu L3 gibi görür ve standart çözünürlükte oynatır.</string>
+    <string name="explain_l3">Bu cihazda yalnızca yazılımla çalışan Widevine L3 var. Çoğu yayın uygulaması, ekran HD olsa bile bunu standart çözünürlükle (yaklaşık 480p) sınırlar.</string>
+    <string name="explain_none">Bu cihazda Widevine DRM bulunamadı. Çoğu yayın uygulaması burada korumalı video oynatamaz.</string>
+    <string name="explain_unknown">DRM modülü bu uygulamanın tanımadığı bir seviye bildirdi. Aşağıdaki ayrıntılar tam olarak ne bildirdiğini gösterir.</string>
+    <string name="why_l3">L3\'ün yaygın nedenleri: kilidi açılmış bootloader veya root, özel ROM ya da üreticinin L1 için hiç sertifikalandırmadığı bir cihaz.</string>
+    <string name="note">Yayın uygulamalarının kendi sertifikalı cihaz listeleri de vardır; bu yüzden L1 her uygulamada HD garantisi vermez.</string>
+    <string name="section_widevine">Widevine ayrıntıları</string>
+    <string name="section_other">Diğer DRM sistemleri</string>
+    <string name="row_device">Cihaz</string>
+    <string name="row_android">Android sürümü</string>
+    <string name="row_vendor">Sağlayıcı</string>
+    <string name="row_version">Sürüm</string>
+    <string name="row_description">Açıklama</string>
+    <string name="row_hdcp">HDCP seviyesi (şu an)</string>
+    <string name="row_hdcp_max">HDCP seviyesi (en yüksek)</string>
+    <string name="row_sessions">En fazla oturum</string>
+    <string name="row_usage">Kullanım raporlama</string>
+    <string name="row_algorithms">Algoritmalar</string>
+    <string name="supported">Destekleniyor</string>
+    <string name="not_supported">Desteklenmiyor</string>
+    <string name="copy">Raporu kopyala</string>
+    <string name="share">Raporu paylaş</string>
+    <string name="copied">Rapor kopyalandı</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

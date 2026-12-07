@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">तोळा ग्रॅम कन्व्हर्टर</string>
+    <string name="unit_tola">तोळा</string>
+    <string name="unit_masha">मासा</string>
+    <string name="unit_ratti">गुंज</string>
+    <string name="unit_gram">ग्रॅम</string>
+    <string name="breakdown">%1$s तोळा  %2$s मासा  %3$s गुंज</string>
+    <string name="rate_per_tola">भाव प्रति तोळा</string>
+    <string name="rate_per_10g">भाव प्रति 10 ग्रॅम</string>
+    <string name="price">किंमत: %1$s</string>
+    <string name="rate_hint">किंमत पाहण्यासाठी आजचा भाव लिहा. प्रति तोळा आणि प्रति 10 ग्रॅम यांमध्ये बदलण्यासाठी भावाच्या ओळीवर पुन्हा टॅप करा.</string>
+    <string name="tola_standard">1 तोळा = 11.664 ग्रॅम</string>
+    <string name="tola_ten">1 तोळा = 10 ग्रॅम</string>
+    <string name="note">1 तोळा = 12 मासे = 96 गुंजा. भारतात अनेक सराफ 1 तोळा म्हणजे 10 ग्रॅम धरतात; तुमचा सराफ जे माप धरतो ते निवडा.</string>
+    <string name="privacy_settings">गोपनीयता सेटिंग्ज</string>
+</resources>

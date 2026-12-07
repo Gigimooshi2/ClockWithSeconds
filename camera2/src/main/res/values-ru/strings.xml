@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">Основная камера</string>
+    <string name="explain_level3">Level 3 — высший уровень. В нём есть всё из Full, а также съёмка в RAW и повторная обработка. Приложения ручной съёмки и моды камеры получают полный доступ.</string>
+    <string name="explain_full">Full — это полное ручное управление: выдержка, ISO и фокус для каждого кадра. Именно это нужно приложениям ручной съёмки и большинству модов камеры.</string>
+    <string name="explain_limited">Limited означает, что Camera2 работает, но производитель не включил часть ручных настроек. В списке ниже видно, какие из них есть у этой камеры.</string>
+    <string name="explain_legacy">Legacy — это старая система камеры под оболочкой Camera2. Нет ручных настроек и RAW; большинство модов камеры работать не будут.</string>
+    <string name="explain_external">Это внешняя камера, например USB-веб-камера. Она ведёт себя как Limited с небольшими отличиями.</string>
+    <string name="explain_none">На этом устройстве камера не найдена.</string>
+    <string name="camera_title">Камера %1$s</string>
+    <string name="facing_back">Задняя</string>
+    <string name="facing_front">Фронтальная</string>
+    <string name="facing_external">Внешняя</string>
+    <string name="row_level">Уровень оборудования</string>
+    <string name="row_raw">Фото в RAW</string>
+    <string name="row_manual">Ручные выдержка и ISO</string>
+    <string name="row_post">Ручная постобработка</string>
+    <string name="row_burst">Серийная съёмка</string>
+    <string name="row_af">Автофокус</string>
+    <string name="row_ois">Оптическая стабилизация</string>
+    <string name="row_flash">Вспышка</string>
+    <string name="row_resolution">Разрешение сенсора</string>
+    <string name="row_focal">Фокусное расстояние</string>
+    <string name="row_aperture">Диафрагма</string>
+    <string name="row_iso">Диапазон ISO</string>
+    <string name="row_shutter">Выдержка</string>
+    <string name="row_zoom">Цифровой зум (макс.)</string>
+    <string name="row_caps">Заявленные возможности</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+    <string name="note">Разрешение на камеру не требуется. Приложение никогда не включает камеру; оно только читает то, что каждая камера сообщает о себе.</string>
+    <string name="copy">Копировать отчёт</string>
+    <string name="share">Поделиться отчётом</string>
+    <string name="copied">Отчёт скопирован</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

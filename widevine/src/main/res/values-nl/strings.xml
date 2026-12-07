@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widevine Checker</string>
+    <string name="level_caption">Beveiligingsniveau</string>
+    <string name="verdict_l1">Streamen in HD en 4K ondersteund</string>
+    <string name="verdict_l2">Meestal alleen standaardkwaliteit</string>
+    <string name="verdict_l3">Alleen standaardkwaliteit (ongeveer 480p)</string>
+    <string name="verdict_none">Widevine wordt niet ondersteund</string>
+    <string name="verdict_unknown">Niveau niet herkend</string>
+    <string name="explain_l1">Dit apparaat heeft Widevine L1, het hoogste niveau. Video wordt ontsleuteld en gedecodeerd in het beveiligde deel van de chip. Dat eisen streaming-apps voor HD, Full HD en 4K.</string>
+    <string name="explain_l2">Dit apparaat heeft Widevine L2. Alleen het ontsleutelen gebeurt in het beveiligde deel van de chip. De meeste streaming-apps behandelen dit als L3 en spelen af in standaardkwaliteit.</string>
+    <string name="explain_l3">Dit apparaat heeft Widevine L3, het niveau dat alleen met software werkt. De meeste streaming-apps beperken dit tot standaardkwaliteit (ongeveer 480p), ook op een HD-scherm.</string>
+    <string name="explain_none">Er is geen Widevine DRM gevonden op dit apparaat. De meeste streaming-apps kunnen hier geen beveiligde video afspelen.</string>
+    <string name="explain_unknown">De DRM-module gaf een niveau terug dat deze app niet kent. De details hieronder laten precies zien wat er is gemeld.</string>
+    <string name="why_l3">Veelvoorkomende redenen voor L3: een ontgrendelde bootloader of root, een custom ROM, of een apparaat dat de fabrikant nooit voor L1 heeft gecertificeerd.</string>
+    <string name="note">Streaming-apps houden ook een eigen lijst met gecertificeerde apparaten bij, dus L1 garandeert niet in elke app HD.</string>
+    <string name="section_widevine">Widevine-details</string>
+    <string name="section_other">Andere DRM-systemen</string>
+    <string name="row_device">Apparaat</string>
+    <string name="row_android">Android-versie</string>
+    <string name="row_vendor">Leverancier</string>
+    <string name="row_version">Versie</string>
+    <string name="row_description">Beschrijving</string>
+    <string name="row_hdcp">HDCP-niveau (nu)</string>
+    <string name="row_hdcp_max">HDCP-niveau (maximaal)</string>
+    <string name="row_sessions">Maximaal aantal sessies</string>
+    <string name="row_usage">Gebruiksrapportage</string>
+    <string name="row_algorithms">Algoritmen</string>
+    <string name="supported">Ondersteund</string>
+    <string name="not_supported">Niet ondersteund</string>
+    <string name="copy">Rapport kopiëren</string>
+    <string name="share">Rapport delen</string>
+    <string name="copied">Rapport gekopieerd</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">محول تولة غرام</string>
+    <string name="unit_tola">تولة</string>
+    <string name="unit_masha">ماشة</string>
+    <string name="unit_ratti">رتي</string>
+    <string name="unit_gram">غرام</string>
+    <string name="breakdown">%1$s تولة  %2$s ماشة  %3$s رتي</string>
+    <string name="rate_per_tola">السعر لكل تولة</string>
+    <string name="rate_per_10g">السعر لكل 10 غرام</string>
+    <string name="price">القيمة: %1$s</string>
+    <string name="rate_hint">اكتب سعر اليوم لمعرفة القيمة. اضغط على سطر السعر مرة أخرى للتبديل بين السعر لكل تولة ولكل 10 غرام.</string>
+    <string name="tola_standard">1 تولة = 11.664 غرام</string>
+    <string name="tola_ten">1 تولة = 10 غرام</string>
+    <string name="note">1 تولة = 12 ماشة = 96 رتي. كثير من الصاغة في الهند يحسبون التولة 10 غرامات؛ اختر المقاس الذي يستخدمه صائغك.</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

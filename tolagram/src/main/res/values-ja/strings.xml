@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">トラ・グラム換算</string>
+    <string name="unit_tola">トラ</string>
+    <string name="unit_masha">マーシャ</string>
+    <string name="unit_ratti">ラッティ</string>
+    <string name="unit_gram">グラム</string>
+    <string name="breakdown">%1$s トラ  %2$s マーシャ  %3$s ラッティ</string>
+    <string name="rate_per_tola">1トラあたりの価格</string>
+    <string name="rate_per_10g">10gあたりの価格</string>
+    <string name="price">金額：%1$s</string>
+    <string name="rate_hint">今日の価格を入力すると金額が表示されます。価格の行をもう一度タップすると、1トラあたりと10gあたりを切り替えられます。</string>
+    <string name="tola_standard">1トラ＝11.664g</string>
+    <string name="tola_ten">1トラ＝10g</string>
+    <string name="note">1トラ＝12マーシャ＝96ラッティ。インドの宝石店では1トラを10グラムとして数えることがよくあります。お使いの店に合うほうを選んでください。</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

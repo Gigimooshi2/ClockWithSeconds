@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">Ana kamera</string>
+    <string name="explain_level3">Level 3 en yüksek seviyedir. Full\'deki her şeye ek olarak RAW çekim ve yeniden işleme sunar. Manuel kamera uygulamaları ve kamera modları tam erişim alır.</string>
+    <string name="explain_full">Full, tam manuel kontrol demektir: enstantane hızı, ISO ve odak, kare kare. Manuel kamera uygulamalarının ve çoğu kamera modunun ihtiyaç duyduğu seviye budur.</string>
+    <string name="explain_limited">Limited, Camera2\'nin çalıştığı ama üreticinin bazı manuel kontrolleri dışarıda bıraktığı anlamına gelir. Aşağıdaki liste bu kamerada hangilerinin olduğunu gösterir.</string>
+    <string name="explain_legacy">Legacy, Camera2 kabuğunun arkasındaki eski kamera sistemi demektir. Manuel kontrol ve RAW yoktur; çoğu kamera modu çalışmaz.</string>
+    <string name="explain_external">Bu, USB web kamerası gibi harici bir kameradır. Birkaç farkla Limited gibi davranır.</string>
+    <string name="explain_none">Bu cihazda kamera bulunamadı.</string>
+    <string name="camera_title">Kamera %1$s</string>
+    <string name="facing_back">Arka</string>
+    <string name="facing_front">Ön</string>
+    <string name="facing_external">Harici</string>
+    <string name="row_level">Donanım seviyesi</string>
+    <string name="row_raw">RAW fotoğraf</string>
+    <string name="row_manual">Manuel enstantane ve ISO</string>
+    <string name="row_post">Manuel son işleme</string>
+    <string name="row_burst">Seri çekim</string>
+    <string name="row_af">Otomatik odak</string>
+    <string name="row_ois">Optik sabitleme</string>
+    <string name="row_flash">Flaş</string>
+    <string name="row_resolution">Sensör çözünürlüğü</string>
+    <string name="row_focal">Odak uzaklığı</string>
+    <string name="row_aperture">Diyafram</string>
+    <string name="row_iso">ISO aralığı</string>
+    <string name="row_shutter">Enstantane hızı</string>
+    <string name="row_zoom">Dijital zoom (en fazla)</string>
+    <string name="row_caps">Bildirilen yetenekler</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+    <string name="note">Kamera izni gerekmez. Uygulama hiçbir zaman kamerayı açmaz; yalnızca her kameranın kendisi hakkında bildirdiklerini okur.</string>
+    <string name="copy">Raporu kopyala</string>
+    <string name="share">Raporu paylaş</string>
+    <string name="copied">Rapor kopyalandı</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

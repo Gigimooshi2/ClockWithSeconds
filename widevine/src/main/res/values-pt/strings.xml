@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widevine Checker</string>
+    <string name="level_caption">Nível de segurança</string>
+    <string name="verdict_l1">Streaming em HD e 4K compatível</string>
+    <string name="verdict_l2">Normalmente só definição padrão</string>
+    <string name="verdict_l3">Só definição padrão (cerca de 480p)</string>
+    <string name="verdict_none">Widevine não é compatível</string>
+    <string name="verdict_unknown">Nível não reconhecido</string>
+    <string name="explain_l1">Este aparelho tem Widevine L1, o nível mais alto. O vídeo é descriptografado e decodificado dentro da área segura do chip, o que os apps de streaming exigem para HD, Full HD e 4K.</string>
+    <string name="explain_l2">Este aparelho tem Widevine L2. Só a descriptografia acontece dentro da área segura do chip. A maioria dos apps de streaming trata como L3 e reproduz em definição padrão.</string>
+    <string name="explain_l3">Este aparelho tem Widevine L3, o nível que funciona só por software. A maioria dos apps de streaming limita a definição padrão (cerca de 480p), mesmo em tela HD.</string>
+    <string name="explain_none">Nenhum Widevine DRM foi encontrado neste aparelho. A maioria dos apps de streaming não consegue reproduzir vídeo protegido aqui.</string>
+    <string name="explain_unknown">O módulo DRM respondeu com um nível que este app não conhece. Os detalhes abaixo mostram exatamente o que ele informou.</string>
+    <string name="why_l3">Motivos comuns para L3: bootloader desbloqueado ou root, uma ROM personalizada, ou um aparelho que o fabricante nunca certificou para L1.</string>
+    <string name="note">Os apps de streaming também mantêm a própria lista de aparelhos certificados, então L1 não garante HD em todos.</string>
+    <string name="section_widevine">Detalhes do Widevine</string>
+    <string name="section_other">Outros sistemas DRM</string>
+    <string name="row_device">Aparelho</string>
+    <string name="row_android">Versão do Android</string>
+    <string name="row_vendor">Fornecedor</string>
+    <string name="row_version">Versão</string>
+    <string name="row_description">Descrição</string>
+    <string name="row_hdcp">Nível HDCP (agora)</string>
+    <string name="row_hdcp_max">Nível HDCP (máximo)</string>
+    <string name="row_sessions">Máximo de sessões</string>
+    <string name="row_usage">Relatório de uso</string>
+    <string name="row_algorithms">Algoritmos</string>
+    <string name="supported">Compatível</string>
+    <string name="not_supported">Não compatível</string>
+    <string name="copy">Copiar relatório</string>
+    <string name="share">Compartilhar relatório</string>
+    <string name="copied">Relatório copiado</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

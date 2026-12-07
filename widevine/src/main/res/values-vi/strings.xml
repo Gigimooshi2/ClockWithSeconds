@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widevine Checker</string>
+    <string name="level_caption">Mức bảo mật</string>
+    <string name="verdict_l1">Hỗ trợ xem trực tuyến HD và 4K</string>
+    <string name="verdict_l2">Thường chỉ có độ phân giải tiêu chuẩn</string>
+    <string name="verdict_l3">Chỉ có độ phân giải tiêu chuẩn (khoảng 480p)</string>
+    <string name="verdict_none">Không hỗ trợ Widevine</string>
+    <string name="verdict_unknown">Không nhận ra mức này</string>
+    <string name="explain_l1">Thiết bị này có Widevine L1, mức cao nhất. Video được giải mã ngay trong vùng bảo mật của chip, đây là điều các ứng dụng xem trực tuyến yêu cầu để phát HD, Full HD và 4K.</string>
+    <string name="explain_l2">Thiết bị này có Widevine L2. Chỉ bước giải mã khóa diễn ra trong vùng bảo mật của chip. Hầu hết ứng dụng xem trực tuyến coi mức này như L3 và phát ở độ phân giải tiêu chuẩn.</string>
+    <string name="explain_l3">Thiết bị này có Widevine L3, mức chỉ dùng phần mềm. Hầu hết ứng dụng xem trực tuyến giới hạn ở độ phân giải tiêu chuẩn (khoảng 480p), kể cả khi màn hình là HD.</string>
+    <string name="explain_none">Không tìm thấy Widevine DRM trên thiết bị này. Hầu hết ứng dụng xem trực tuyến không thể phát video được bảo vệ tại đây.</string>
+    <string name="explain_unknown">Mô-đun DRM trả về một mức mà ứng dụng này không biết. Phần chi tiết bên dưới cho thấy chính xác những gì nó báo cáo.</string>
+    <string name="why_l3">Lý do thường gặp của L3: bootloader đã mở khóa hoặc root, ROM tùy chỉnh, hoặc thiết bị chưa được nhà sản xuất chứng nhận L1.</string>
+    <string name="note">Các ứng dụng xem trực tuyến còn có danh sách thiết bị được chứng nhận riêng, nên L1 không đảm bảo có HD trong mọi ứng dụng.</string>
+    <string name="section_widevine">Chi tiết Widevine</string>
+    <string name="section_other">Hệ thống DRM khác</string>
+    <string name="row_device">Thiết bị</string>
+    <string name="row_android">Phiên bản Android</string>
+    <string name="row_vendor">Nhà cung cấp</string>
+    <string name="row_version">Phiên bản</string>
+    <string name="row_description">Mô tả</string>
+    <string name="row_hdcp">Mức HDCP (hiện tại)</string>
+    <string name="row_hdcp_max">Mức HDCP (tối đa)</string>
+    <string name="row_sessions">Số phiên tối đa</string>
+    <string name="row_usage">Báo cáo sử dụng</string>
+    <string name="row_algorithms">Thuật toán</string>
+    <string name="supported">Được hỗ trợ</string>
+    <string name="not_supported">Không được hỗ trợ</string>
+    <string name="copy">Sao chép báo cáo</string>
+    <string name="share">Chia sẻ báo cáo</string>
+    <string name="copied">Đã sao chép báo cáo</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

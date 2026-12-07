@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tola Gramm Umrechner</string>
+    <string name="unit_tola">Tola</string>
+    <string name="unit_masha">Masha</string>
+    <string name="unit_ratti">Ratti</string>
+    <string name="unit_gram">Gramm</string>
+    <string name="breakdown">%1$s tola  %2$s masha  %3$s ratti</string>
+    <string name="rate_per_tola">Preis pro Tola</string>
+    <string name="rate_per_10g">Preis pro 10 g</string>
+    <string name="price">Wert: %1$s</string>
+    <string name="rate_hint">Gib den heutigen Preis ein, um den Wert zu sehen. Tippe erneut auf die Preiszeile, um zwischen pro Tola und pro 10 g zu wechseln.</string>
+    <string name="tola_standard">1 tola = 11.664 g</string>
+    <string name="tola_ten">1 tola = 10 g</string>
+    <string name="note">1 Tola = 12 Masha = 96 Ratti. Juweliere in Indien rechnen eine Tola oft als 10 Gramm; wähle die Größe, die dein Juwelier verwendet.</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widevine Checker</string>
+    <string name="level_caption">Рівень захисту</string>
+    <string name="verdict_l1">Стримінг у HD та 4K підтримується</string>
+    <string name="verdict_l2">Зазвичай лише стандартна якість</string>
+    <string name="verdict_l3">Лише стандартна якість (близько 480p)</string>
+    <string name="verdict_none">Widevine не підтримується</string>
+    <string name="verdict_unknown">Рівень не розпізнано</string>
+    <string name="explain_l1">На цьому пристрої Widevine L1 — найвищий рівень. Відео розшифровується й декодується в захищеній частині чипа, а цього стримінгові застосунки вимагають для HD, Full HD і 4K.</string>
+    <string name="explain_l2">На цьому пристрої Widevine L2. У захищеній частині чипа виконується лише розшифрування. Більшість стримінгових застосунків вважають його рівним L3 і відтворюють у стандартній якості.</string>
+    <string name="explain_l3">На цьому пристрої Widevine L3 — суто програмний рівень. Більшість стримінгових застосунків обмежують його стандартною якістю (близько 480p), навіть на HD-екрані.</string>
+    <string name="explain_none">Widevine DRM на цьому пристрої не знайдено. Більшість стримінгових застосунків не зможуть відтворювати тут захищене відео.</string>
+    <string name="explain_unknown">Модуль DRM повідомив рівень, якого цей застосунок не знає. У відомостях нижче показано, що саме він повідомив.</string>
+    <string name="why_l3">Поширені причини L3: розблокований завантажувач або root, кастомна прошивка чи пристрій, який виробник не сертифікував для L1.</string>
+    <string name="note">Стримінгові застосунки мають і власні списки сертифікованих пристроїв, тож L1 не гарантує HD у кожному застосунку.</string>
+    <string name="section_widevine">Відомості про Widevine</string>
+    <string name="section_other">Інші системи DRM</string>
+    <string name="row_device">Пристрій</string>
+    <string name="row_android">Версія Android</string>
+    <string name="row_vendor">Постачальник</string>
+    <string name="row_version">Версія</string>
+    <string name="row_description">Опис</string>
+    <string name="row_hdcp">Рівень HDCP (зараз)</string>
+    <string name="row_hdcp_max">Рівень HDCP (максимум)</string>
+    <string name="row_sessions">Максимум сеансів</string>
+    <string name="row_usage">Звіти про використання</string>
+    <string name="row_algorithms">Алгоритми</string>
+    <string name="supported">Підтримується</string>
+    <string name="not_supported">Не підтримується</string>
+    <string name="copy">Копіювати звіт</string>
+    <string name="share">Поділитися звітом</string>
+    <string name="copied">Звіт скопійовано</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

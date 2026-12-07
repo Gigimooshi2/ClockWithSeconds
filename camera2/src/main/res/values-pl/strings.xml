@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">Główny aparat</string>
+    <string name="explain_level3">Level 3 to najwyższy poziom. Ma wszystko, co Full, a do tego zapis RAW i ponowne przetwarzanie. Aplikacje do ręcznego fotografowania i mody aparatu mają pełny dostęp.</string>
+    <string name="explain_full">Full oznacza pełną kontrolę ręczną: czas naświetlania, ISO i ostrość, klatka po klatce. Tego potrzebują aplikacje do ręcznego fotografowania i większość modów aparatu.</string>
+    <string name="explain_limited">Limited oznacza, że Camera2 działa, ale producent pominął część ręcznych ustawień. Lista poniżej pokazuje, które z nich ma ten aparat.</string>
+    <string name="explain_legacy">Legacy oznacza stary system aparatu ukryty za nakładką Camera2. Brak ręcznych ustawień i RAW; większość modów aparatu nie zadziała.</string>
+    <string name="explain_external">To aparat zewnętrzny, na przykład kamera internetowa USB. Zachowuje się jak Limited, z kilkoma różnicami.</string>
+    <string name="explain_none">Na tym urządzeniu nie znaleziono aparatu.</string>
+    <string name="camera_title">Aparat %1$s</string>
+    <string name="facing_back">Tylny</string>
+    <string name="facing_front">Przedni</string>
+    <string name="facing_external">Zewnętrzny</string>
+    <string name="row_level">Poziom sprzętowy</string>
+    <string name="row_raw">Zdjęcia RAW</string>
+    <string name="row_manual">Ręczna migawka i ISO</string>
+    <string name="row_post">Ręczna obróbka</string>
+    <string name="row_burst">Zdjęcia seryjne</string>
+    <string name="row_af">Autofokus</string>
+    <string name="row_ois">Stabilizacja optyczna</string>
+    <string name="row_flash">Lampa błyskowa</string>
+    <string name="row_resolution">Rozdzielczość matrycy</string>
+    <string name="row_focal">Ogniskowa</string>
+    <string name="row_aperture">Przysłona</string>
+    <string name="row_iso">Zakres ISO</string>
+    <string name="row_shutter">Czas naświetlania</string>
+    <string name="row_zoom">Zoom cyfrowy (maks.)</string>
+    <string name="row_caps">Zgłoszone możliwości</string>
+    <string name="yes">Tak</string>
+    <string name="no">Nie</string>
+    <string name="note">Uprawnienie do aparatu nie jest potrzebne. Aplikacja nigdy nie włącza aparatu; odczytuje tylko to, co każdy aparat sam o sobie zgłasza.</string>
+    <string name="copy">Kopiuj raport</string>
+    <string name="share">Udostępnij raport</string>
+    <string name="copied">Skopiowano raport</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera2 API Level Checker</string>
+    <string name="main_camera">המצלמה הראשית</string>
+    <string name="explain_level3">Level 3 היא הרמה הגבוהה ביותר. יש בה כל מה שיש ב-Full, ובנוסף צילום RAW ועיבוד חוזר. אפליקציות צילום ידני ומודים למצלמה מקבלים גישה מלאה.</string>
+    <string name="explain_full">Full פירושו שליטה ידנית מלאה: מהירות תריס, ISO ופוקוס, פריים אחרי פריים. זה מה שאפליקציות צילום ידני ורוב המודים למצלמה צריכים.</string>
+    <string name="explain_limited">Limited פירושו ש-Camera2 עובד, אבל היצרן השמיט חלק מהשליטה הידנית. ברשימה למטה רואים מה יש במצלמה הזאת.</string>
+    <string name="explain_legacy">Legacy פירושו מערכת המצלמה הישנה מאחורי מעטפת של Camera2. אין שליטה ידנית ואין RAW; רוב המודים למצלמה לא יעבדו.</string>
+    <string name="explain_external">זו מצלמה חיצונית, למשל מצלמת רשת ב-USB. היא מתנהגת כמו Limited, עם כמה הבדלים.</string>
+    <string name="explain_none">לא נמצאה מצלמה במכשיר הזה.</string>
+    <string name="camera_title">מצלמה %1$s</string>
+    <string name="facing_back">אחורית</string>
+    <string name="facing_front">קדמית</string>
+    <string name="facing_external">חיצונית</string>
+    <string name="row_level">רמת חומרה</string>
+    <string name="row_raw">תמונות RAW</string>
+    <string name="row_manual">תריס ו-ISO ידניים</string>
+    <string name="row_post">עיבוד ידני אחרי צילום</string>
+    <string name="row_burst">צילום רצף</string>
+    <string name="row_af">פוקוס אוטומטי</string>
+    <string name="row_ois">ייצוב אופטי</string>
+    <string name="row_flash">פלאש</string>
+    <string name="row_resolution">רזולוציית החיישן</string>
+    <string name="row_focal">אורך מוקד</string>
+    <string name="row_aperture">צמצם</string>
+    <string name="row_iso">טווח ISO</string>
+    <string name="row_shutter">מהירות תריס</string>
+    <string name="row_zoom">זום דיגיטלי (מקסימום)</string>
+    <string name="row_caps">יכולות מדווחות</string>
+    <string name="yes">כן</string>
+    <string name="no">לא</string>
+    <string name="note">אין צורך בהרשאת מצלמה. האפליקציה אף פעם לא פותחת מצלמה; היא רק קוראת מה שכל מצלמה מדווחת על עצמה.</string>
+    <string name="copy">העתקת הדוח</string>
+    <string name="share">שיתוף הדוח</string>
+    <string name="copied">הדוח הועתק</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

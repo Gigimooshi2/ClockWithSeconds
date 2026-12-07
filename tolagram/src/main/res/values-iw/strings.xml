@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ממיר טולה לגרם</string>
+    <string name="unit_tola">טולה</string>
+    <string name="unit_masha">מאשה</string>
+    <string name="unit_ratti">רטי</string>
+    <string name="unit_gram">גרם</string>
+    <string name="breakdown">%1$s טולה  %2$s מאשה  %3$s רטי</string>
+    <string name="rate_per_tola">מחיר לטולה</string>
+    <string name="rate_per_10g">מחיר ל-10 גרם</string>
+    <string name="price">שווי: %1$s</string>
+    <string name="rate_hint">מקלידים את המחיר של היום כדי לראות את השווי. נגיעה נוספת בשורת המחיר מחליפה בין מחיר לטולה למחיר ל-10 גרם.</string>
+    <string name="tola_standard">טולה אחת = 11.664 גרם</string>
+    <string name="tola_ten">טולה אחת = 10 גרם</string>
+    <string name="note">טולה אחת = 12 מאשה = 96 רטי. צורפים בהודו סופרים לעיתים קרובות טולה כ-10 גרם; בוחרים את הגודל שהצורף שלך משתמש בו.</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

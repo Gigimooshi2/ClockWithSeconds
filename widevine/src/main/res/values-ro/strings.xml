@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widevine Checker</string>
+    <string name="level_caption">Nivel de securitate</string>
+    <string name="verdict_l1">Streaming HD și 4K acceptat</string>
+    <string name="verdict_l2">De obicei doar definiție standard</string>
+    <string name="verdict_l3">Doar definiție standard (aproximativ 480p)</string>
+    <string name="verdict_none">Widevine nu este acceptat</string>
+    <string name="verdict_unknown">Nivel nerecunoscut</string>
+    <string name="explain_l1">Acest dispozitiv are Widevine L1, cel mai înalt nivel. Videoclipul este decriptat și decodat în partea securizată a cipului, lucru cerut de aplicațiile de streaming pentru HD, Full HD și 4K.</string>
+    <string name="explain_l2">Acest dispozitiv are Widevine L2. Doar decriptarea are loc în partea securizată a cipului. Majoritatea aplicațiilor de streaming îl tratează ca pe L3 și redau în definiție standard.</string>
+    <string name="explain_l3">Acest dispozitiv are Widevine L3, nivelul care funcționează doar prin software. Majoritatea aplicațiilor de streaming îl limitează la definiție standard (aproximativ 480p), chiar și pe un ecran HD.</string>
+    <string name="explain_none">Pe acest dispozitiv nu s-a găsit Widevine DRM. Majoritatea aplicațiilor de streaming nu pot reda aici conținut video protejat.</string>
+    <string name="explain_unknown">Modulul DRM a răspuns cu un nivel pe care aplicația nu îl cunoaște. Detaliile de mai jos arată exact ce a raportat.</string>
+    <string name="why_l3">Motive frecvente pentru L3: bootloader deblocat sau root, un ROM personalizat sau un dispozitiv pe care producătorul nu l-a certificat pentru L1.</string>
+    <string name="note">Aplicațiile de streaming au și propria listă de dispozitive certificate, deci L1 nu garantează HD în fiecare aplicație.</string>
+    <string name="section_widevine">Detalii Widevine</string>
+    <string name="section_other">Alte sisteme DRM</string>
+    <string name="row_device">Dispozitiv</string>
+    <string name="row_android">Versiune Android</string>
+    <string name="row_vendor">Furnizor</string>
+    <string name="row_version">Versiune</string>
+    <string name="row_description">Descriere</string>
+    <string name="row_hdcp">Nivel HDCP (acum)</string>
+    <string name="row_hdcp_max">Nivel HDCP (maxim)</string>
+    <string name="row_sessions">Număr maxim de sesiuni</string>
+    <string name="row_usage">Raportarea utilizării</string>
+    <string name="row_algorithms">Algoritmi</string>
+    <string name="supported">Acceptat</string>
+    <string name="not_supported">Neacceptat</string>
+    <string name="copy">Copiază raportul</string>
+    <string name="share">Distribuie raportul</string>
+    <string name="copied">Raport copiat</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>
