@@ -120,11 +120,6 @@ tap_text "Rate per tola"; sleep 1; shot tola_4_per_10g
 tap_id tolaTen; sleep 1; shot tola_5_ten_gram_tola
 adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 4; shot tola_6_reopened
 dark yes; sleep 2; shot tola_7_dark; dark no
-adb shell "setprop persist.sys.locale hi-IN; stop; sleep 5; start" >/dev/null 2>&1; sleep 50
-adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 8; shot tola_8_hindi
-adb shell "setprop persist.sys.locale en-US; stop; sleep 5; start" >/dev/null 2>&1; sleep 50
-adb shell svc wifi disable; adb shell svc data disable
-adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 6
 check $M $P
 fi
 
@@ -135,6 +130,14 @@ run_app $M $P; shot cam_0_this_device
 start_demo $P --ez demo true; shot cam_1_demo; swipe_up; shot cam_2_demo_details; swipe_up; shot cam_3_demo_front
 tap_id share; sleep 3; shot cam_4_share; adb shell input keyevent 4; sleep 1
 dark yes; start_demo $P --ez demo true; shot cam_5_dark; dark no; check $M $P
+fi
+
+# ---------- Hindi screen for Tola Gram (restarts Android, so it runs last) ----------
+if want tolagram; then
+P=com.suit.tolagramconverter
+adb shell "setprop persist.sys.locale hi-IN; stop; sleep 5; start" >/dev/null 2>&1; sleep 60
+adb shell svc wifi disable; adb shell svc data disable
+adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 10; shot tola_8_hindi
 fi
 
 cat $REPORT
