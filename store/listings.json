@@ -106,5 +106,17 @@
   "tagline": "Legacy, Limited, Full or Level 3?",
   "short": "See if your camera is Legacy, Limited, Full or Level 3, with RAW and manual.",
   "full": "Camera2 API Level Checker looks at every camera on your phone and shows its Camera2 hardware support level: Legacy, Limited, Full or Level 3.\n\nManual camera apps and camera mods need Full or Level 3 to unlock manual controls and RAW. Open the app and you see where your phone stands.\n\nWHAT YOU GET\n• The main camera's level in large type, with what it means\n• Every camera listed: back, front and extra lenses\n• RAW photos, manual shutter and ISO, manual post-processing, burst capture\n• Autofocus, optical stabilisation and flash\n• Sensor resolution, focal length, aperture, ISO range and shutter speed range\n• The full list of capabilities each camera reports\n• Copy or share the report\n• No camera permission: the app never opens your camera\n• Works offline, in 18 languages\n\nGOOD TO KNOW\nThe app reports what each camera says about itself. It cannot raise the level: that is set by the phone maker.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
+ },
+ "tolagram": {
+  "title": "Tola Gram Converter",
+  "tagline": "Tola, masha, ratti and grams",
+  "short": "Convert tola, masha, ratti and grams, and work out the gold price. Big keys.",
+  "full": "Tola Gram Converter turns gold and silver weights between tola, masha, ratti and grams as you type, and works out the price from today's rate.\n\nMade for the jeweller's counter: large numbers, large keys, no small print.\n\nFEATURES\n• Type in any unit: tola, masha, ratti or gram. The others update at once\n• Shows the weight the traditional way too, for example 2 tola 3 masha 4 ratti\n• Price calculator: enter the rate per tola or per 10 grams and see the value of your weight\n• Choose your tola: the traditional 11.664 g, or the 10 g tola many Indian jewellers use\n• Big on-screen keys, easy on older eyes\n• Remembers your last weight and rate\n• Works offline\n• In English, Hindi, Marathi, Gujarati, Urdu and 17 more languages\n\n1 tola = 12 masha = 96 ratti = 11.664 grams.\n\nThe app does not fetch live gold rates: you type the rate your jeweller quotes.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
+ },
+ "poojabell": {
+  "title": "Pooja Bell: Aarti Ghanti",
+  "tagline": "Ring the aarti bell on your phone",
+  "short": "Ring a pooja bell on your phone: tap, shake, or let it ring during aarti.",
+  "full": "Pooja Bell puts a brass bell on your phone for daily pooja and aarti.\n\nTap the bell, shake the phone like a real ghanti, or switch on aarti mode and the bell rings by itself while your hands hold the aarti plate.\n\nFEATURES\n• Two bells: a bright hand bell (ghanti) and a deep temple bell (ghanta)\n• Tap the bell or shake the phone to ring it\n• Aarti mode: rings by itself for 1, 3, 5 or 10 minutes, then stops\n• The bell swings as it rings\n• Remembers your bell and settings\n• Works offline, no permissions needed\n• In English, Hindi, Marathi, Gujarati and 17 more languages\n\nTip: the bell uses the media volume. If you hear nothing, turn it up with the volume keys.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
  }
 }

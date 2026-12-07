@@ -1,0 +1,356 @@
+=== Language: Hindi (hi-IN) ===
+App name: तोला ग्राम कन्वर्टर
+Short description: तोला, माशा, रत्ती और ग्राम बदलें और सोने की कीमत निकालें। बड़े बटन।
+Full description:
+तोला ग्राम कन्वर्टर सोने-चाँदी का वज़न तोला, माशा, रत्ती और ग्राम में तुरंत बदलता है और आज के भाव से कीमत निकालता है।
+
+• किसी भी इकाई में लिखें: तोला, माशा, रत्ती या ग्राम। बाकी अपने आप बदल जाते हैं
+• पारंपरिक तरीके से भी दिखाता है, जैसे 2 तोला 3 माशा 4 रत्ती
+• कीमत: प्रति तोला या प्रति 10 ग्राम का भाव लिखें और अपने वज़न की कीमत देखें
+• तोला चुनें: पारंपरिक 11.664 ग्राम या ज्वेलरों वाला 10 ग्राम
+• बड़े बटन और बड़े अंक, बुज़ुर्गों के लिए आसान
+• बिना इंटरनेट चलता है
+
+1 तोला = 12 माशा = 96 रत्ती = 11.664 ग्राम। ऐप सोने का लाइव भाव नहीं लाता: आप अपने ज्वेलर का बताया भाव लिखते हैं।
+
+SUIT की ओर से: एक ऐप, एक काम, अच्छे से।
+
+=== Language: Marathi (mr-IN) ===
+App name: तोळा ग्रॅम कन्व्हर्टर
+Short description: तोळा, मासा, गुंज आणि ग्रॅम बदला आणि सोन्याची किंमत काढा. मोठी बटणे.
+Full description:
+तोळा ग्रॅम कन्व्हर्टर सोन्या-चांदीचे वजन तोळा, मासा, गुंज आणि ग्रॅममध्ये लगेच बदलतो आणि आजच्या भावावरून किंमत काढतो.
+
+• कोणत्याही एककात लिहा: तोळा, मासा, गुंज किंवा ग्रॅम. बाकीचे आपोआप बदलतात
+• पारंपरिक पद्धतीनेही दाखवतो, उदा. 2 तोळे 3 मासे 4 गुंजा
+• किंमत: प्रति तोळा किंवा प्रति 10 ग्रॅम भाव लिहा आणि तुमच्या वजनाची किंमत पाहा
+• तोळा निवडा: पारंपरिक 11.664 ग्रॅम किंवा सराफांचा 10 ग्रॅम
+• मोठी बटणे आणि मोठे अंक, ज्येष्ठांसाठी सोपे
+• इंटरनेटशिवाय चालते
+
+1 तोळा = 12 मासे = 96 गुंजा = 11.664 ग्रॅम. अ‍ॅप सोन्याचा थेट भाव आणत नाही: तुमच्या सराफाने सांगितलेला भाव तुम्ही लिहायचा.
+
+SUIT कडून: एक अ‍ॅप, एक काम, नीट केलेले.
+
+=== Language: Gujarati (gu) ===
+App name: તોલા ગ્રામ કન્વર્ટર
+Short description: તોલા, માશા, રતી અને ગ્રામ બદલો અને સોનાની કિંમત કાઢો. મોટાં બટન.
+Full description:
+તોલા ગ્રામ કન્વર્ટર સોના-ચાંદીનું વજન તોલા, માશા, રતી અને ગ્રામમાં તરત બદલે છે અને આજના ભાવ પરથી કિંમત કાઢે છે.
+
+• કોઈ પણ એકમમાં લખો: તોલા, માશા, રતી કે ગ્રામ. બાકીના આપમેળે બદલાય છે
+• પરંપરાગત રીતે પણ બતાવે છે, જેમ કે 2 તોલા 3 માશા 4 રતી
+• કિંમત: પ્રતિ તોલા કે પ્રતિ 10 ગ્રામનો ભાવ લખો અને તમારા વજનની કિંમત જુઓ
+• તોલો પસંદ કરો: પરંપરાગત 11.664 ગ્રામ કે ઝવેરીઓનો 10 ગ્રામ
+• મોટાં બટન અને મોટા આંકડા, વડીલો માટે સહેલું
+• ઇન્ટરનેટ વગર ચાલે છે
+
+1 તોલા = 12 માશા = 96 રતી = 11.664 ગ્રામ. ઍપ સોનાનો લાઇવ ભાવ લાવતી નથી: તમારા ઝવેરીએ કહેલો ભાવ તમે લખો છો.
+
+SUIT તરફથી: એક ઍપ, એક કામ, સારી રીતે.
+
+=== Language: Urdu (ur) ===
+App name: تولہ گرام کنورٹر
+Short description: تولہ، ماشہ، رتی اور گرام بدلیں اور سونے کی قیمت نکالیں۔ بڑے بٹن۔
+Full description:
+تولہ گرام کنورٹر سونے چاندی کا وزن تولہ، ماشہ، رتی اور گرام میں فوراً بدلتا ہے اور آج کے ریٹ سے قیمت نکالتا ہے۔
+
+• کسی بھی اکائی میں لکھیں: تولہ، ماشہ، رتی یا گرام۔ باقی خود بدل جاتے ہیں
+• روایتی انداز میں بھی دکھاتا ہے، جیسے 2 تولہ 3 ماشہ 4 رتی
+• قیمت: فی تولہ یا فی 10 گرام ریٹ لکھیں اور اپنے وزن کی قیمت دیکھیں
+• تولہ چنیں: روایتی 11.664 گرام یا 10 گرام والا
+• بڑے بٹن اور بڑے ہندسے، بزرگوں کے لیے آسان
+• انٹرنیٹ کے بغیر چلتا ہے
+
+1 تولہ = 12 ماشہ = 96 رتی = 11.664 گرام۔ ایپ سونے کا لائیو ریٹ نہیں لاتی: آپ اپنے جیولر کا بتایا ہوا ریٹ لکھتے ہیں۔
+
+SUIT کی جانب سے: ایک ایپ، ایک کام، اچھی طرح۔
+
+=== Language: Spanish (Latin America) (es-419) ===
+App name: Conversor Tola Gramo
+Short description: Convierte tola, masha, ratti y gramos, y calcula el valor del oro.
+Full description:
+Convierte pesos de oro y plata entre tola, masha, ratti y gramos mientras escribes, y calcula el valor con el precio de hoy.
+
+• Escribe en cualquier unidad: las demás se actualizan al instante
+• Muestra también el peso a la manera tradicional, por ejemplo 2 tola 3 masha 4 ratti
+• Calculadora de valor: precio por tola o por 10 gramos
+• Elige tu tola: la tradicional de 11,664 g o la de 10 g
+• Teclas y números grandes
+• Funciona sin conexión
+
+1 tola = 12 masha = 96 ratti = 11,664 gramos. La app no descarga precios en vivo: tú escribes el precio que te da tu joyero.
+
+Hecho por SUIT: una app, una tarea, bien hecha.
+
+=== Language: Portuguese (Brazil) (pt-BR) ===
+App name: Conversor Tola Grama
+Short description: Converta tola, masha, ratti e gramas e calcule o valor do ouro.
+Full description:
+Converte pesos de ouro e prata entre tola, masha, ratti e gramas enquanto você digita, e calcula o valor com o preço de hoje.
+
+• Digite em qualquer unidade: as outras se atualizam na hora
+• Mostra também o peso do jeito tradicional, por exemplo 2 tola 3 masha 4 ratti
+• Calculadora de valor: preço por tola ou por 10 gramas
+• Escolha sua tola: a tradicional de 11,664 g ou a de 10 g
+• Teclas e números grandes
+• Funciona offline
+
+1 tola = 12 masha = 96 ratti = 11,664 gramas. O app não busca preços ao vivo: você digita o preço informado pelo seu joalheiro.
+
+Feito pela SUIT: um app, uma tarefa, bem feita.
+
+=== Language: German (de-DE) ===
+App name: Tola Gramm Umrechner
+Short description: Tola, Masha, Ratti und Gramm umrechnen und den Goldwert berechnen.
+Full description:
+Rechnet Gold- und Silbergewichte beim Tippen zwischen Tola, Masha, Ratti und Gramm um und berechnet den Wert zum heutigen Preis.
+
+• In jeder Einheit eingeben: die anderen ändern sich sofort mit
+• Zeigt das Gewicht auch traditionell, zum Beispiel 2 Tola 3 Masha 4 Ratti
+• Wertrechner: Preis pro Tola oder pro 10 Gramm
+• Tola wählbar: traditionell 11,664 g oder 10 g
+• Große Tasten und Zahlen
+• Funktioniert offline
+
+1 Tola = 12 Masha = 96 Ratti = 11,664 Gramm. Die App lädt keine Live-Preise: Du gibst den Preis deines Juweliers ein.
+
+Von SUIT: eine App, eine Aufgabe, gut gemacht.
+
+=== Language: Russian (ru-RU) ===
+App name: Конвертер тола в граммы
+Short description: Тола, маша, ратти и граммы: пересчёт веса и стоимость золота.
+Full description:
+Пересчитывает вес золота и серебра между толой, машей, ратти и граммами по мере ввода и считает стоимость по сегодняшней цене.
+
+• Вводите в любой единице: остальные обновляются сразу
+• Показывает вес и по традиции, например 2 толы 3 маши 4 ратти
+• Расчёт стоимости: цена за толу или за 10 граммов
+• Выбор толы: традиционная 11,664 г или 10 г
+• Крупные кнопки и цифры
+• Работает офлайн
+
+1 тола = 12 маша = 96 ратти = 11,664 грамма. Приложение не загружает текущие цены: вы вводите цену, которую назвал ювелир.
+
+Сделано SUIT: одно приложение — одна задача.
+
+=== Language: Hebrew (iw-IL) ===
+App name: ממיר טולה לגרם
+Short description: המרת טולה, מאשה, רטי וגרם, וחישוב שווי הזהב. מקשים גדולים.
+Full description:
+ממיר משקלי זהב וכסף בין טולה, מאשה, רטי וגרם תוך כדי הקלדה, ומחשב את השווי לפי המחיר של היום.
+
+• מקלידים בכל יחידה: השאר מתעדכנות מיד
+• מציג גם בדרך המסורתית, למשל 2 טולה 3 מאשה 4 רטי
+• מחשבון שווי: מחיר לטולה או ל-10 גרם
+• בחירת טולה: המסורתית של 11.664 גרם או טולה של 10 גרם
+• מקשים וספרות גדולים
+• עובד בלי אינטרנט
+
+טולה אחת = 12 מאשה = 96 רטי = 11.664 גרם. האפליקציה לא מורידה מחירים חיים: מקלידים את המחיר שהצורף נותן.
+
+נוצר על ידי SUIT: אפליקציה אחת, משימה אחת, עשויה היטב.
+
+=== Language: Italian (it-IT) ===
+App name: Convertitore Tola Grammi
+Short description: Converti tola, masha, ratti e grammi e calcola il valore dell'oro.
+Full description:
+Converte i pesi di oro e argento tra tola, masha, ratti e grammi mentre scrivi e calcola il valore al prezzo di oggi.
+
+• Scrivi in qualsiasi unità: le altre si aggiornano subito
+• Mostra il peso anche nel modo tradizionale, ad esempio 2 tola 3 masha 4 ratti
+• Calcolo del valore: prezzo per tola o per 10 grammi
+• Scegli la tola: tradizionale da 11,664 g o da 10 g
+• Tasti e numeri grandi
+• Funziona offline
+
+1 tola = 12 masha = 96 ratti = 11,664 grammi. L'app non scarica prezzi in tempo reale: scrivi tu il prezzo del tuo gioielliere.
+
+Creata da SUIT: un'app, un compito, fatto bene.
+
+=== Language: Turkish (tr-TR) ===
+App name: Tola Gram Dönüştürücü
+Short description: Tola, maşa, ratti ve gramı çevirin, altının tutarını hesaplayın.
+Full description:
+Altın ve gümüş ağırlıklarını siz yazarken tola, maşa, ratti ve gram arasında çevirir ve bugünkü fiyatla tutarı hesaplar.
+
+• İstediğiniz birimde yazın: diğerleri anında güncellenir
+• Ağırlığı geleneksel biçimde de gösterir, örneğin 2 tola 3 maşa 4 ratti
+• Tutar hesabı: tola başına veya 10 gram başına fiyat
+• Tola seçimi: geleneksel 11,664 g veya 10 g
+• Büyük tuşlar ve rakamlar
+• Çevrimdışı çalışır
+
+1 tola = 12 maşa = 96 ratti = 11,664 gram. Uygulama canlı fiyat indirmez: kuyumcunuzun verdiği fiyatı siz yazarsınız.
+
+SUIT tarafından: tek uygulama, tek iş, iyi yapılmış.
+
+=== Language: Indonesian (id) ===
+App name: Konverter Tola Gram
+Short description: Ubah tola, masha, ratti, dan gram, lalu hitung nilai emasnya.
+Full description:
+Mengubah berat emas dan perak antara tola, masha, ratti, dan gram saat Anda mengetik, dan menghitung nilainya dari harga hari ini.
+
+• Ketik dalam satuan apa pun: yang lain langsung ikut berubah
+• Menampilkan juga cara tradisional, misalnya 2 tola 3 masha 4 ratti
+• Hitung nilai: harga per tola atau per 10 gram
+• Pilih tola: tradisional 11,664 g atau 10 g
+• Tombol dan angka besar
+• Bisa offline
+
+1 tola = 12 masha = 96 ratti = 11,664 gram. Aplikasi tidak mengambil harga langsung: Anda mengetik harga dari toko emas Anda.
+
+Dibuat oleh SUIT: satu aplikasi, satu tugas, dikerjakan dengan baik.
+
+=== Language: Arabic (ar) ===
+App name: محول تولة غرام
+Short description: حوّل بين التولة والماشة والرتي والغرام واحسب قيمة الذهب. أزرار كبيرة.
+Full description:
+يحوّل أوزان الذهب والفضة بين التولة والماشة والرتي والغرام أثناء الكتابة، ويحسب القيمة بسعر اليوم.
+
+• اكتب بأي وحدة فتتحدث البقية فورًا
+• يعرض الوزن بالطريقة التقليدية أيضًا، مثل 2 تولة 3 ماشة 4 رتي
+• حساب القيمة: السعر لكل تولة أو لكل 10 غرامات
+• اختر التولة: التقليدية 11.664 غرام أو 10 غرامات
+• أزرار وأرقام كبيرة
+• يعمل بدون إنترنت
+
+1 تولة = 12 ماشة = 96 رتي = 11.664 غرام. التطبيق لا يجلب الأسعار الحية: أنت تكتب السعر الذي يعطيك إياه الصائغ.
+
+من SUIT: تطبيق واحد، مهمة واحدة، بإتقان.
+
+=== Language: Japanese (ja-JP) ===
+App name: トラ・グラム換算
+Short description: トラ・マーシャ・ラッティ・グラムを換算し、金の価格も計算できます。
+Full description:
+金や銀の重さを、入力しながらトラ・マーシャ・ラッティ・グラムに換算し、今日の価格から金額を計算します。
+
+• どの単位でも入力でき、ほかの単位もすぐに更新
+• 2トラ3マーシャ4ラッティのような伝統的な表記も表示
+• 金額計算：1トラあたり、または10gあたりの価格
+• トラの種類を選択：伝統的な11.664g、または10g
+• 大きなキーと数字
+• オフラインで動作
+
+1トラ＝12マーシャ＝96ラッティ＝11.664グラム。価格は自動取得しません。お店で聞いた価格を入力してください。
+
+SUIT製：ひとつのアプリに、ひとつの機能。
+
+=== Language: Korean (ko-KR) ===
+App name: 톨라 그램 변환기
+Short description: 톨라, 마샤, 라티, 그램을 변환하고 금 가격도 계산하세요.
+Full description:
+금과 은의 무게를 입력하는 대로 톨라, 마샤, 라티, 그램으로 변환하고 오늘 시세로 금액을 계산합니다.
+
+• 어떤 단위로 입력해도 나머지가 바로 바뀝니다
+• 2톨라 3마샤 4라티 같은 전통 표기도 함께 표시
+• 금액 계산: 톨라당 또는 10g당 시세
+• 톨라 선택: 전통 11.664g 또는 10g
+• 큰 버튼과 큰 숫자
+• 오프라인 동작
+
+1톨라 = 12마샤 = 96라티 = 11.664그램. 실시간 시세는 가져오지 않습니다. 보석상이 알려 준 시세를 직접 입력하세요.
+
+SUIT 제작: 앱 하나, 기능 하나, 제대로.
+
+=== Language: Polish (pl-PL) ===
+App name: Przelicznik tola na gramy
+Short description: Przeliczaj tola, masza, ratti i gramy oraz licz wartość złota.
+Full description:
+Przelicza wagę złota i srebra między tolą, maszą, ratti i gramami podczas pisania oraz liczy wartość według dzisiejszej ceny.
+
+• Wpisuj w dowolnej jednostce: pozostałe zmieniają się od razu
+• Pokazuje wagę także tradycyjnie, na przykład 2 tola 3 masza 4 ratti
+• Kalkulator wartości: cena za tolę lub za 10 gramów
+• Wybór toli: tradycyjna 11,664 g albo 10 g
+• Duże klawisze i cyfry
+• Działa offline
+
+1 tola = 12 masza = 96 ratti = 11,664 grama. Aplikacja nie pobiera cen na żywo: wpisujesz cenę podaną przez jubilera.
+
+Od SUIT: jedna aplikacja, jedno zadanie, dobrze zrobione.
+
+=== Language: Dutch (nl-NL) ===
+App name: Tola Gram Omrekenen
+Short description: Reken tola, masha, ratti en gram om en bereken de goudwaarde.
+Full description:
+Rekent goud- en zilvergewichten tijdens het typen om tussen tola, masha, ratti en gram en berekent de waarde met de prijs van vandaag.
+
+• Typ in elke eenheid: de andere veranderen direct mee
+• Toont het gewicht ook op de traditionele manier, bijvoorbeeld 2 tola 3 masha 4 ratti
+• Waardeberekening: prijs per tola of per 10 gram
+• Kies je tola: traditioneel 11,664 g of 10 g
+• Grote toetsen en cijfers
+• Werkt offline
+
+1 tola = 12 masha = 96 ratti = 11,664 gram. De app haalt geen live prijzen op: je typt de prijs die je juwelier noemt.
+
+Gemaakt door SUIT: één app, één taak, goed gedaan.
+
+=== Language: Romanian (ro) ===
+App name: Convertor Tola Gram
+Short description: Convertește tola, masha, ratti și grame și calculează valoarea aurului.
+Full description:
+Convertește greutăți de aur și argint între tola, masha, ratti și grame pe măsură ce scrii și calculează valoarea la prețul de azi.
+
+• Scrie în orice unitate: celelalte se actualizează imediat
+• Arată greutatea și în mod tradițional, de exemplu 2 tola 3 masha 4 ratti
+• Calculul valorii: preț pe tola sau pe 10 grame
+• Alege tola: tradițională de 11,664 g sau de 10 g
+• Taste și cifre mari
+• Funcționează offline
+
+1 tola = 12 masha = 96 ratti = 11,664 grame. Aplicația nu descarcă prețuri live: scrii prețul primit de la bijutier.
+
+Creat de SUIT: o aplicație, o sarcină, bine făcută.
+
+=== Language: Thai (th) ===
+App name: แปลงโทลาเป็นกรัม
+Short description: แปลงโทลา มาชา รัตติ และกรัม พร้อมคำนวณมูลค่าทองคำ ปุ่มใหญ่กดง่าย
+Full description:
+แปลงน้ำหนักทองและเงินระหว่างโทลา มาชา รัตติ และกรัมทันทีที่พิมพ์ และคำนวณมูลค่าจากราคาวันนี้
+
+• พิมพ์ในหน่วยใดก็ได้ หน่วยอื่นเปลี่ยนตามทันที
+• แสดงแบบดั้งเดิมด้วย เช่น 2 โทลา 3 มาชา 4 รัตติ
+• คำนวณมูลค่า: ราคาต่อโทลาหรือต่อ 10 กรัม
+• เลือกขนาดโทลา: แบบดั้งเดิม 11.664 กรัม หรือ 10 กรัม
+• ปุ่มและตัวเลขขนาดใหญ่
+• ใช้งานออฟไลน์ได้
+
+1 โทลา = 12 มาชา = 96 รัตติ = 11.664 กรัม แอปไม่ได้ดึงราคาทองสด คุณพิมพ์ราคาที่ร้านแจ้งเอง
+
+สร้างโดย SUIT: หนึ่งแอป หนึ่งหน้าที่ ทำได้ดี
+
+=== Language: Ukrainian (uk) ===
+App name: Конвертер тола в грами
+Short description: Тола, маша, ратті та грами: перерахунок ваги й вартість золота.
+Full description:
+Перераховує вагу золота та срібла між толою, машею, ратті й грамами під час введення та рахує вартість за сьогоднішньою ціною.
+
+• Вводьте в будь-якій одиниці: решта оновлюється одразу
+• Показує вагу й традиційно, наприклад 2 толи 3 маші 4 ратті
+• Розрахунок вартості: ціна за толу або за 10 грамів
+• Вибір толи: традиційна 11,664 г або 10 г
+• Великі кнопки та цифри
+• Працює офлайн
+
+1 тола = 12 маша = 96 ратті = 11,664 грама. Застосунок не завантажує поточні ціни: ви вводите ціну, яку назвав ювелір.
+
+Створено SUIT: один застосунок — одне завдання.
+
+=== Language: Vietnamese (vi) ===
+App name: Đổi Tola sang Gram
+Short description: Đổi tola, masha, ratti và gam, đồng thời tính giá trị vàng. Phím to.
+Full description:
+Đổi khối lượng vàng bạc giữa tola, masha, ratti và gam ngay khi bạn nhập, và tính thành tiền theo giá hôm nay.
+
+• Nhập ở đơn vị nào cũng được: các đơn vị khác cập nhật ngay
+• Hiển thị cả cách ghi truyền thống, ví dụ 2 tola 3 masha 4 ratti
+• Tính thành tiền: giá mỗi tola hoặc mỗi 10 gam
+• Chọn cỡ tola: truyền thống 11,664 g hoặc 10 g
+• Phím và chữ số lớn
+• Dùng được khi không có mạng
+
+1 tola = 12 masha = 96 ratti = 11,664 gam. Ứng dụng không tải giá trực tuyến: bạn nhập giá tiệm vàng báo.
+
+Do SUIT phát triển: một ứng dụng, một việc, làm thật tốt.
