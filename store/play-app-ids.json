@@ -19,5 +19,11 @@
     "copytext": "4974651883855811001"
   },
   "status_2026-12-01": "13 new apps drafted: forms, listing, graphics, store settings, 178 countries, production release with AAB (minSdk 24). Only the IARC content rating is left for each, plus Send for review.",
-  "medicalid_note": "2026-12-02: Play weekly limit for creating new apps reached; create Medical ID (com.suit.medicalid, package was available) next week."
+  "medicalid_note": "2026-12-02: Play weekly limit for creating new apps reached; create Medical ID (com.suit.medicalid, package was available) next week.",
+  "admob_2026-12-07": {
+    "widevine": "~1302974698 /3737566348",
+    "tolagram": "~5980586308 /2041341294",
+    "camera2": "~5789014617 /6911679546",
+    "poojabell": "~5382975450 /5446554635"
+  }
 }
