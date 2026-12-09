@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alarm Headphone</string>
+    <string name="alarm_off">Alarm mati</string>
+    <string name="rings_in">Berbunyi dalam %1$s</string>
+    <string name="duration">%1$d j %2$d mnt</string>
+    <string name="repeat_daily">Ulangi setiap hari</string>
+    <string name="headphones_on">Headphone terhubung</string>
+    <string name="headphones_off">Tidak ada headphone terhubung</string>
+    <string name="if_none">Jika tidak ada headphone terhubung:</string>
+    <string name="fallback_vibrate">Getar saja</string>
+    <string name="fallback_speaker">Bunyikan lewat speaker</string>
+    <string name="volume">Volume alarm di headphone</string>
+    <string name="test">Tes suara</string>
+    <string name="stop">Stop</string>
+    <string name="snooze">Tunda (%1$d mnt)</string>
+    <string name="ringing">Alarm</string>
+    <string name="channel">Alarm</string>
+    <string name="tip">Alarm diputar sebagai media, jadi hanya terdengar di headphone. Pastikan headphone tetap terhubung dan terisi daya, dan jangan geser tutup aplikasi ini.</string>
+    <string name="exact_note">Alarm dan pengingat dinonaktifkan untuk aplikasi ini, jadi alarm bisa terlambat berbunyi. Ketuk untuk mengizinkan.</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

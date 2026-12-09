@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tablă de Cribbage</string>
+    <string name="p1">Roșu</string>
+    <string name="p2">Verde</string>
+    <string name="p3">Albastru</string>
+    <string name="undo">Anulează</string>
+    <string name="new_game">Joc nou</string>
+    <string name="new_game_q">Începi un joc nou? Punctele vor fi șterse.</string>
+    <string name="players">%1$d jucători</string>
+    <string name="play_to">Joc până la %1$d</string>
+    <string name="wins">%1$s câștigă!</string>
+    <string name="skunk">Skunk!</string>
+    <string name="double_skunk">Skunk dublu!</string>
+    <string name="games">Jocuri câștigate: %1$d</string>
+    <string name="player_name">Numele jucătorului</string>
+    <string name="hint">Atinge un jucător, apoi punctele obținute.</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

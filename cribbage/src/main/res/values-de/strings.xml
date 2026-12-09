@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cribbage-Brett</string>
+    <string name="p1">Rot</string>
+    <string name="p2">Grün</string>
+    <string name="p3">Blau</string>
+    <string name="undo">Rückgängig</string>
+    <string name="new_game">Neues Spiel</string>
+    <string name="new_game_q">Neues Spiel starten? Die Punkte werden gelöscht.</string>
+    <string name="players">%1$d Spieler</string>
+    <string name="play_to">Spiel bis %1$d</string>
+    <string name="wins">%1$s gewinnt!</string>
+    <string name="skunk">Skunk!</string>
+    <string name="double_skunk">Doppelter Skunk!</string>
+    <string name="games">Gewonnene Spiele: %1$d</string>
+    <string name="player_name">Spielername</string>
+    <string name="hint">Tippe auf einen Spieler und dann auf die Punkte.</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

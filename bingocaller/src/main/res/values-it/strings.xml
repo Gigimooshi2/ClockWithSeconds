@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chiamata Bingo</string>
+    <string name="call_next">Prossimo</string>
+    <string name="auto_call">Automatico</string>
+    <string name="new_game">Nuova partita</string>
+    <string name="new_game_q">Iniziare una nuova partita? I numeri chiamati verranno cancellati.</string>
+    <string name="balls">%1$d palline</string>
+    <string name="voice">Voce</string>
+    <string name="every">Ogni %1$d s</string>
+    <string name="called">Chiamati: %1$d di %2$d</string>
+    <string name="all_called">Tutti i numeri sono stati chiamati</string>
+    <string name="start_hint">Tocca Prossimo per iniziare</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

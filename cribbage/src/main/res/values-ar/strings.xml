@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">لوحة كريبج</string>
+    <string name="p1">الأحمر</string>
+    <string name="p2">الأخضر</string>
+    <string name="p3">الأزرق</string>
+    <string name="undo">تراجع</string>
+    <string name="new_game">لعبة جديدة</string>
+    <string name="new_game_q">هل تريد بدء لعبة جديدة؟ ستُمسح النقاط.</string>
+    <string name="players">%1$d لاعبين</string>
+    <string name="play_to">اللعب حتى %1$d</string>
+    <string name="wins">فاز %1$s!</string>
+    <string name="skunk">سكنك!</string>
+    <string name="double_skunk">سكنك مزدوج!</string>
+    <string name="games">الألعاب المكسوبة: %1$d</string>
+    <string name="player_name">اسم اللاعب</string>
+    <string name="hint">اضغط على لاعب ثم على النقاط التي أحرزها.</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

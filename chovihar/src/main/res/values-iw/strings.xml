@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">זמני צ\'וביהאר ונבקארסי</string>
+    <string name="sunrise">זריחה</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">48 דקות אחרי הזריחה</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">רבע מהיום</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">שלוש שמיניות מהיום</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">חצות היום</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">שלושה רבעים מהיום</string>
+    <string name="chovihar">צ\'וביהאר (שקיעה)</string>
+    <string name="chovihar_sub">אחרי השעה הזו אין אוכל ואין מים</string>
+    <string name="next_in">%1$s בעוד %2$s</string>
+    <string name="duration">%1$d שע\' %2$d דק\'</string>
+    <string name="sun_set">השמש שקעה. הצ\'וביהאר התחיל.</string>
+    <string name="choose_city">בחירת עיר</string>
+    <string name="search">חיפוש</string>
+    <string name="other_place">מקום אחר (קו רוחב, קו אורך)</string>
+    <string name="latitude">קו רוחב</string>
+    <string name="longitude">קו אורך</string>
+    <string name="today">היום</string>
+    <string name="note">הזמנים מחושבים לפי מיקום השמש במקום שנבחר. הם עשויים להיות שונים בדקה או שתיים מהפנצ\'אנג שלך. במקרה של ספק, נוהגים לפי הסנגה שלך.</string>
+    <string name="no_sun">ביום הזה השמש לא זורחת או לא שוקעת כאן.</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

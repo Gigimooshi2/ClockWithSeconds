@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cribbagebord</string>
+    <string name="p1">Rood</string>
+    <string name="p2">Groen</string>
+    <string name="p3">Blauw</string>
+    <string name="undo">Ongedaan maken</string>
+    <string name="new_game">Nieuw spel</string>
+    <string name="new_game_q">Nieuw spel starten? De scores worden gewist.</string>
+    <string name="players">%1$d spelers</string>
+    <string name="play_to">Spelen tot %1$d</string>
+    <string name="wins">%1$s wint!</string>
+    <string name="skunk">Skunk!</string>
+    <string name="double_skunk">Dubbele skunk!</string>
+    <string name="games">Gewonnen spellen: %1$d</string>
+    <string name="player_name">Naam speler</string>
+    <string name="hint">Tik op een speler en dan op de punten.</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

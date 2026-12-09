@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Data juliańska dziś</string>
+    <string name="today_label">Dzisiejsza data juliańska</string>
+    <string name="day_of_year">Dzień %1$d z %2$d</string>
+    <string name="days_left">Dni do końca roku: %1$d</string>
+    <string name="week">Tydzień %1$d</string>
+    <string name="jdn">Dzień juliański (astronomia): %1$s</string>
+    <string name="convert">Przelicz</string>
+    <string name="pick_date">Wybierz datę</string>
+    <string name="julian_hint">Data juliańska: YYDDD, YYYYDDD lub DDD</string>
+    <string name="invalid">Nieprawidłowa data juliańska</string>
+    <string name="copied">Skopiowano</string>
+    <string name="tap_copy">Dotknij liczby, aby ją skopiować</string>
+    <string name="widget_desc">Dzisiejsza data juliańska</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

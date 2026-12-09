@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kulaklık Alarmı</string>
+    <string name="alarm_off">Alarm kapalı</string>
+    <string name="rings_in">%1$s sonra çalacak</string>
+    <string name="duration">%1$d sa %2$d dk</string>
+    <string name="repeat_daily">Her gün tekrarla</string>
+    <string name="headphones_on">Kulaklık bağlı</string>
+    <string name="headphones_off">Bağlı kulaklık yok</string>
+    <string name="if_none">Kulaklık bağlı değilse:</string>
+    <string name="fallback_vibrate">Yalnızca titreşim</string>
+    <string name="fallback_speaker">Hoparlörden çal</string>
+    <string name="volume">Kulaklıktaki alarm sesi</string>
+    <string name="test">Sesi dene</string>
+    <string name="stop">Durdur</string>
+    <string name="snooze">Ertele (%1$d dk)</string>
+    <string name="ringing">Alarm</string>
+    <string name="channel">Alarm</string>
+    <string name="tip">Alarm medya sesi olarak çalar, bu yüzden yalnızca kulaklığınızdan duyulur. Kulaklığı bağlı ve şarjlı tutun, bu uygulamayı kaydırarak kapatmayın.</string>
+    <string name="exact_note">Bu uygulama için alarmlar ve hatırlatıcılar kapalı, bu yüzden alarm geç çalabilir. İzin vermek için dokunun.</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

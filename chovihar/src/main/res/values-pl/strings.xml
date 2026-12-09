@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Czas chovihar i navkarsi</string>
+    <string name="sunrise">Wschód słońca</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">48 minut po wschodzie słońca</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">Ćwierć dnia</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">Trzy ósme dnia</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">Południe słoneczne</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">Trzy czwarte dnia</string>
+    <string name="chovihar">Chovihar (zachód słońca)</string>
+    <string name="chovihar_sub">Po tej godzinie bez jedzenia i wody</string>
+    <string name="next_in">%1$s za %2$s</string>
+    <string name="duration">%1$d godz. %2$d min</string>
+    <string name="sun_set">Słońce zaszło. Chovihar się rozpoczął.</string>
+    <string name="choose_city">Wybierz miasto</string>
+    <string name="search">Szukaj</string>
+    <string name="other_place">Inne miejsce (szerokość, długość)</string>
+    <string name="latitude">Szerokość geograficzna</string>
+    <string name="longitude">Długość geograficzna</string>
+    <string name="today">Dziś</string>
+    <string name="note">Godziny są wyliczane z położenia słońca w wybranym miejscu. Mogą różnić się o minutę lub dwie od twojego panchangu. W razie wątpliwości kieruj się swoją sanghą.</string>
+    <string name="no_sun">Tego dnia słońce tutaj nie wschodzi lub nie zachodzi.</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

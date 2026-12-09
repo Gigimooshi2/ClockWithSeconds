@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pemanggil Bingo</string>
+    <string name="call_next">Berikutnya</string>
+    <string name="auto_call">Otomatis</string>
+    <string name="new_game">Game baru</string>
+    <string name="new_game_q">Mulai game baru? Angka yang sudah dipanggil akan dihapus.</string>
+    <string name="balls">%1$d bola</string>
+    <string name="voice">Suara</string>
+    <string name="every">Tiap %1$d dtk</string>
+    <string name="called">Dipanggil: %1$d dari %2$d</string>
+    <string name="all_called">Semua angka sudah dipanggil</string>
+    <string name="start_hint">Ketuk Berikutnya untuk mulai</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

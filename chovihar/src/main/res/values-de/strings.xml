@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chovihar- und Navkarsi-Zeit</string>
+    <string name="sunrise">Sonnenaufgang</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">48 Minuten nach Sonnenaufgang</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">Ein Viertel des Tages</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">Drei Achtel des Tages</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">Sonnenmittag</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">Drei Viertel des Tages</string>
+    <string name="chovihar">Chovihar (Sonnenuntergang)</string>
+    <string name="chovihar_sub">Danach kein Essen und kein Wasser</string>
+    <string name="next_in">%1$s in %2$s</string>
+    <string name="duration">%1$d Std. %2$d Min.</string>
+    <string name="sun_set">Die Sonne ist untergegangen. Chovihar hat begonnen.</string>
+    <string name="choose_city">Stadt wählen</string>
+    <string name="search">Suchen</string>
+    <string name="other_place">Anderer Ort (Breite, Länge)</string>
+    <string name="latitude">Breitengrad</string>
+    <string name="longitude">Längengrad</string>
+    <string name="today">Heute</string>
+    <string name="note">Die Zeiten werden aus dem Sonnenstand am gewählten Ort berechnet. Sie können um ein bis zwei Minuten von deinem Panchang abweichen. Im Zweifel richte dich nach deinem Sangh.</string>
+    <string name="no_sun">An diesem Tag geht die Sonne hier nicht auf oder unter.</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

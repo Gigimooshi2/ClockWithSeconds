@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bảng điểm Cribbage</string>
+    <string name="p1">Đỏ</string>
+    <string name="p2">Xanh lá</string>
+    <string name="p3">Xanh dương</string>
+    <string name="undo">Hoàn tác</string>
+    <string name="new_game">Ván mới</string>
+    <string name="new_game_q">Bắt đầu ván mới? Điểm sẽ bị xóa.</string>
+    <string name="players">%1$d người chơi</string>
+    <string name="play_to">Chơi đến %1$d</string>
+    <string name="wins">%1$s thắng!</string>
+    <string name="skunk">Skunk!</string>
+    <string name="double_skunk">Skunk kép!</string>
+    <string name="games">Số ván thắng: %1$d</string>
+    <string name="player_name">Tên người chơi</string>
+    <string name="hint">Chạm vào người chơi, rồi chạm số điểm ghi được.</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

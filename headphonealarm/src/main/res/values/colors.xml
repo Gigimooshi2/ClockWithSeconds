@@ -1,0 +1,7 @@
+<resources>
+    <color name="colorPrimary">#00695C</color>
+    <color name="colorPrimaryDark">#004D40</color>
+    <color name="colorAccent">#E64A19</color>
+    <color name="good">#2E7D32</color>
+    <color name="warn">#C62828</color>
+</resources>

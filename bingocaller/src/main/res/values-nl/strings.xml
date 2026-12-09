@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bingo-omroeper</string>
+    <string name="call_next">Volgende</string>
+    <string name="auto_call">Automatisch</string>
+    <string name="new_game">Nieuw spel</string>
+    <string name="new_game_q">Nieuw spel starten? De getrokken nummers worden gewist.</string>
+    <string name="balls">%1$d ballen</string>
+    <string name="voice">Stem</string>
+    <string name="every">Elke %1$d s</string>
+    <string name="called">Getrokken: %1$d van %2$d</string>
+    <string name="all_called">Alle nummers zijn getrokken</string>
+    <string name="start_hint">Tik op Volgende om te beginnen</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

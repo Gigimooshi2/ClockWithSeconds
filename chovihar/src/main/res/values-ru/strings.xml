@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Човихар и навкарси: время</string>
+    <string name="sunrise">Восход</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">Через 48 минут после восхода</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">Четверть дня</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">Три восьмых дня</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">Солнечный полдень</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">Три четверти дня</string>
+    <string name="chovihar">Човихар (закат)</string>
+    <string name="chovihar_sub">После этого ни еды, ни воды</string>
+    <string name="next_in">%1$s через %2$s</string>
+    <string name="duration">%1$d ч %2$d мин</string>
+    <string name="sun_set">Солнце село. Човихар начался.</string>
+    <string name="choose_city">Выбрать город</string>
+    <string name="search">Поиск</string>
+    <string name="other_place">Другое место (широта, долгота)</string>
+    <string name="latitude">Широта</string>
+    <string name="longitude">Долгота</string>
+    <string name="today">Сегодня</string>
+    <string name="note">Время рассчитывается по положению солнца в выбранном месте. Оно может на одну-две минуты отличаться от вашего панчанга. Если сомневаетесь, следуйте своей сангхе.</string>
+    <string name="no_sun">В этот день солнце здесь не восходит или не заходит.</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

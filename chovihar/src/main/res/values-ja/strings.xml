@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">チョビハール・ナブカルシ時刻</string>
+    <string name="sunrise">日の出</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">日の出の48分後</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">昼の4分の1</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">昼の8分の3</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">南中</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">昼の4分の3</string>
+    <string name="chovihar">チョビハール（日没）</string>
+    <string name="chovihar_sub">この時刻以降は飲食しません</string>
+    <string name="next_in">%1$sまで %2$s</string>
+    <string name="duration">%1$d時間%2$d分</string>
+    <string name="sun_set">日が沈みました。チョビハールが始まりました。</string>
+    <string name="choose_city">都市を選択</string>
+    <string name="search">検索</string>
+    <string name="other_place">その他の場所（緯度・経度）</string>
+    <string name="latitude">緯度</string>
+    <string name="longitude">経度</string>
+    <string name="today">今日</string>
+    <string name="note">時刻は選んだ場所での太陽の位置から計算しています。お使いのパンチャーングと1〜2分ずれることがあります。迷ったときはサンガに従ってください。</string>
+    <string name="no_sun">この日、ここでは日の出または日没がありません。</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

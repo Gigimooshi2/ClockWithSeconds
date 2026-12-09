@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">เวลาโจวิหารและนวการสี</string>
+    <string name="sunrise">พระอาทิตย์ขึ้น</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">48 นาทีหลังพระอาทิตย์ขึ้น</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">หนึ่งในสี่ของกลางวัน</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">สามในแปดของกลางวัน</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">เที่ยงวัน</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">สามในสี่ของกลางวัน</string>
+    <string name="chovihar">โจวิหาร (พระอาทิตย์ตก)</string>
+    <string name="chovihar_sub">หลังเวลานี้งดอาหารและน้ำ</string>
+    <string name="next_in">%1$s ในอีก %2$s</string>
+    <string name="duration">%1$d ชม. %2$d นาที</string>
+    <string name="sun_set">พระอาทิตย์ตกแล้ว โจวิหารเริ่มแล้ว</string>
+    <string name="choose_city">เลือกเมือง</string>
+    <string name="search">ค้นหา</string>
+    <string name="other_place">สถานที่อื่น (ละติจูด ลองจิจูด)</string>
+    <string name="latitude">ละติจูด</string>
+    <string name="longitude">ลองจิจูด</string>
+    <string name="today">วันนี้</string>
+    <string name="note">เวลาคำนวณจากตำแหน่งดวงอาทิตย์ ณ สถานที่ที่เลือก อาจต่างจากปัญจางค์ของคุณหนึ่งถึงสองนาที หากไม่แน่ใจให้ยึดตามสังฆะของคุณ</string>
+    <string name="no_sun">วันนี้ที่นี่พระอาทิตย์ไม่ขึ้นหรือไม่ตก</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

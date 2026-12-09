@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Waktu Chovihar dan Navkarsi</string>
+    <string name="sunrise">Matahari terbit</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">48 menit setelah matahari terbit</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">Seperempat hari</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">Tiga per delapan hari</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">Tengah hari</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">Tiga perempat hari</string>
+    <string name="chovihar">Chovihar (matahari terbenam)</string>
+    <string name="chovihar_sub">Tidak makan dan minum setelah waktu ini</string>
+    <string name="next_in">%1$s dalam %2$s</string>
+    <string name="duration">%1$d j %2$d mnt</string>
+    <string name="sun_set">Matahari sudah terbenam. Chovihar sudah dimulai.</string>
+    <string name="choose_city">Pilih kota</string>
+    <string name="search">Cari</string>
+    <string name="other_place">Tempat lain (lintang, bujur)</string>
+    <string name="latitude">Lintang</string>
+    <string name="longitude">Bujur</string>
+    <string name="today">Hari ini</string>
+    <string name="note">Waktu dihitung dari posisi matahari di tempat yang dipilih. Bisa berbeda satu atau dua menit dari panchang Anda. Jika ragu, ikuti sangh Anda.</string>
+    <string name="no_sun">Pada hari ini matahari tidak terbit atau terbenam di sini.</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

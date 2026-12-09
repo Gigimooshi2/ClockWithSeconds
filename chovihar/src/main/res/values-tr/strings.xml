@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chovihar ve Navkarsi Vakti</string>
+    <string name="sunrise">Gün doğumu</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">Gün doğumundan 48 dakika sonra</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">Günün dörtte biri</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">Günün sekizde üçü</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">Güneş öğlesi</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">Günün dörtte üçü</string>
+    <string name="chovihar">Chovihar (gün batımı)</string>
+    <string name="chovihar_sub">Bu saatten sonra yiyecek ve su yok</string>
+    <string name="next_in">%2$s sonra %1$s</string>
+    <string name="duration">%1$d sa %2$d dk</string>
+    <string name="sun_set">Güneş battı. Chovihar başladı.</string>
+    <string name="choose_city">Şehir seç</string>
+    <string name="search">Ara</string>
+    <string name="other_place">Başka yer (enlem, boylam)</string>
+    <string name="latitude">Enlem</string>
+    <string name="longitude">Boylam</string>
+    <string name="today">Bugün</string>
+    <string name="note">Saatler, seçilen yerde güneşin konumuna göre hesaplanır. Panchang\'ınızdan bir iki dakika farklı olabilir. Emin değilseniz sangh\'ınıza uyun.</string>
+    <string name="no_sun">Bu gün burada güneş doğmuyor veya batmıyor.</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

@@ -1,0 +1,6 @@
+<resources>
+    <color name="colorPrimary">#A9B665</color>
+    <color name="colorPrimaryDark">#2E3312</color>
+    <color name="colorAccent">#FFB300</color>
+    <color name="card">#262A18</color>
+</resources>

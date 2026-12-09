@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">שעון מעורר לאוזניות</string>
+    <string name="alarm_off">השעון המעורר כבוי</string>
+    <string name="rings_in">יצלצל בעוד %1$s</string>
+    <string name="duration">%1$d שע\' %2$d דק\'</string>
+    <string name="repeat_daily">חזרה בכל יום</string>
+    <string name="headphones_on">אוזניות מחוברות</string>
+    <string name="headphones_off">אין אוזניות מחוברות</string>
+    <string name="if_none">אם אין אוזניות מחוברות:</string>
+    <string name="fallback_vibrate">רטט בלבד</string>
+    <string name="fallback_speaker">לצלצל ברמקול</string>
+    <string name="volume">עוצמת הצלצול באוזניות</string>
+    <string name="test">בדיקת צליל</string>
+    <string name="stop">עצירה</string>
+    <string name="snooze">נודניק (%1$d דק\')</string>
+    <string name="ringing">שעון מעורר</string>
+    <string name="channel">שעון מעורר</string>
+    <string name="tip">הצלצול מתנגן כמדיה, ולכן נשמע רק באוזניות. כדאי להשאיר אותן מחוברות וטעונות, ולא לסגור את האפליקציה בהחלקה.</string>
+    <string name="exact_note">\"התראות ותזכורות\" כבויות לאפליקציה הזו, ולכן השעון עלול לצלצל באיחור. נוגעים כדי לאפשר.</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

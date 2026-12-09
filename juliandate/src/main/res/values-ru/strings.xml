@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Юлианская дата сегодня</string>
+    <string name="today_label">Юлианская дата сегодня</string>
+    <string name="day_of_year">День %1$d из %2$d</string>
+    <string name="days_left">Осталось дней в году: %1$d</string>
+    <string name="week">Неделя %1$d</string>
+    <string name="jdn">Юлианский день (астрономия): %1$s</string>
+    <string name="convert">Перевести</string>
+    <string name="pick_date">Выбрать дату</string>
+    <string name="julian_hint">Юлианская дата: YYDDD, YYYYDDD или DDD</string>
+    <string name="invalid">Неверная юлианская дата</string>
+    <string name="copied">Скопировано</string>
+    <string name="tap_copy">Нажмите на число, чтобы скопировать</string>
+    <string name="widget_desc">Юлианская дата сегодня</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

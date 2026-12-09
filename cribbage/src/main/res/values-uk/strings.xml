@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Дошка для крибеджу</string>
+    <string name="p1">Червоний</string>
+    <string name="p2">Зелений</string>
+    <string name="p3">Синій</string>
+    <string name="undo">Скасувати</string>
+    <string name="new_game">Нова гра</string>
+    <string name="new_game_q">Почати нову гру? Очки буде скинуто.</string>
+    <string name="players">Гравців: %1$d</string>
+    <string name="play_to">Гра до %1$d</string>
+    <string name="wins">%1$s перемагає!</string>
+    <string name="skunk">Сканк!</string>
+    <string name="double_skunk">Подвійний сканк!</string>
+    <string name="games">Виграно партій: %1$d</string>
+    <string name="player_name">Ім\'я гравця</string>
+    <string name="hint">Виберіть гравця, потім натисніть набрані очки.</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

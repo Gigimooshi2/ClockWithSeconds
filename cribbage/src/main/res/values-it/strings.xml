@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tabellone Cribbage</string>
+    <string name="p1">Rosso</string>
+    <string name="p2">Verde</string>
+    <string name="p3">Blu</string>
+    <string name="undo">Annulla</string>
+    <string name="new_game">Nuova partita</string>
+    <string name="new_game_q">Iniziare una nuova partita? I punti verranno azzerati.</string>
+    <string name="players">%1$d giocatori</string>
+    <string name="play_to">Si gioca a %1$d</string>
+    <string name="wins">Vince %1$s!</string>
+    <string name="skunk">Skunk!</string>
+    <string name="double_skunk">Doppio skunk!</string>
+    <string name="games">Partite vinte: %1$d</string>
+    <string name="player_name">Nome del giocatore</string>
+    <string name="hint">Tocca un giocatore, poi i punti da segnare.</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

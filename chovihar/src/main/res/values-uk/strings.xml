@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Човіхар і навкарсі: час</string>
+    <string name="sunrise">Схід сонця</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">Через 48 хвилин після сходу</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">Чверть дня</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">Три восьмих дня</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">Сонячний полудень</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">Три чверті дня</string>
+    <string name="chovihar">Човіхар (захід сонця)</string>
+    <string name="chovihar_sub">Після цього ні їжі, ні води</string>
+    <string name="next_in">%1$s через %2$s</string>
+    <string name="duration">%1$d год %2$d хв</string>
+    <string name="sun_set">Сонце зайшло. Човіхар почався.</string>
+    <string name="choose_city">Вибрати місто</string>
+    <string name="search">Пошук</string>
+    <string name="other_place">Інше місце (широта, довгота)</string>
+    <string name="latitude">Широта</string>
+    <string name="longitude">Довгота</string>
+    <string name="today">Сьогодні</string>
+    <string name="note">Час обчислюється за положенням сонця у вибраному місці. Він може на хвилину-дві відрізнятися від вашого панчангу. Якщо сумніваєтеся, дотримуйтеся своєї сангхи.</string>
+    <string name="no_sun">Цього дня сонце тут не сходить або не заходить.</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

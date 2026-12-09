@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Бинго: ведущий</string>
+    <string name="call_next">Следующий</string>
+    <string name="auto_call">Автовызов</string>
+    <string name="new_game">Новая игра</string>
+    <string name="new_game_q">Начать новую игру? Названные номера будут сброшены.</string>
+    <string name="balls">%1$d шаров</string>
+    <string name="voice">Голос</string>
+    <string name="every">Каждые %1$d с</string>
+    <string name="called">Названо: %1$d из %2$d</string>
+    <string name="all_called">Все номера названы</string>
+    <string name="start_hint">Нажмите «Следующий», чтобы начать</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

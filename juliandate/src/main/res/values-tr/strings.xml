@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bugünün Jülyen Tarihi</string>
+    <string name="today_label">Bugünün Jülyen tarihi</string>
+    <string name="day_of_year">%2$d günün %1$d. günü</string>
+    <string name="days_left">Yılın kalan günü: %1$d</string>
+    <string name="week">%1$d. hafta</string>
+    <string name="jdn">Jülyen gün sayısı (astronomi): %1$s</string>
+    <string name="convert">Dönüştür</string>
+    <string name="pick_date">Tarih seç</string>
+    <string name="julian_hint">Jülyen tarihi: YYDDD, YYYYDDD veya DDD</string>
+    <string name="invalid">Geçerli bir Jülyen tarihi değil</string>
+    <string name="copied">Kopyalandı</string>
+    <string name="tap_copy">Kopyalamak için bir sayıya dokunun</string>
+    <string name="widget_desc">Bugünün Jülyen tarihi</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

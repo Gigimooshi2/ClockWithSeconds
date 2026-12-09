@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">כרוז בינגו</string>
+    <string name="call_next">המספר הבא</string>
+    <string name="auto_call">הכרזה אוטומטית</string>
+    <string name="new_game">משחק חדש</string>
+    <string name="new_game_q">להתחיל משחק חדש? המספרים שהוכרזו יימחקו.</string>
+    <string name="balls">%1$d כדורים</string>
+    <string name="voice">קול</string>
+    <string name="every">כל %1$d שנ\'</string>
+    <string name="called">הוכרזו: %1$d מתוך %2$d</string>
+    <string name="all_called">כל המספרים הוכרזו</string>
+    <string name="start_hint">נוגעים ב\"המספר הבא\" כדי להתחיל</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

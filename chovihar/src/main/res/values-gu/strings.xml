@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ચોવિહાર અને નવકારશી સમય</string>
+    <string name="sunrise">સૂર્યોદય</string>
+    <string name="navkarsi">નવકારશી</string>
+    <string name="navkarsi_sub">સૂર્યોદય પછી 48 મિનિટ</string>
+    <string name="porsi">પોરસી</string>
+    <string name="porsi_sub">દિવસનો ચોથો ભાગ</string>
+    <string name="sadh_porsi">સાઢ પોરસી</string>
+    <string name="sadh_sub">દિવસનો ત્રણ-અષ્ટમાંશ ભાગ</string>
+    <string name="purimaddh">પુરિમડ્ઢ</string>
+    <string name="purimaddh_sub">મધ્યાહ્ન</string>
+    <string name="avaddh">અવડ્ઢ</string>
+    <string name="avaddh_sub">દિવસનો પોણો ભાગ</string>
+    <string name="chovihar">ચોવિહાર (સૂર્યાસ્ત)</string>
+    <string name="chovihar_sub">આ પછી અન્ન-પાણી નહીં</string>
+    <string name="next_in">%1$s: %2$s બાકી</string>
+    <string name="duration">%1$d ક %2$d મિ</string>
+    <string name="sun_set">સૂર્યાસ્ત થઈ ગયો છે. ચોવિહાર શરૂ થઈ ગયો છે.</string>
+    <string name="choose_city">શહેર પસંદ કરો</string>
+    <string name="search">શોધો</string>
+    <string name="other_place">બીજું સ્થળ (અક્ષાંશ, રેખાંશ)</string>
+    <string name="latitude">અક્ષાંશ</string>
+    <string name="longitude">રેખાંશ</string>
+    <string name="today">આજે</string>
+    <string name="note">સમય પસંદ કરેલા સ્થળે સૂર્યની સ્થિતિ પરથી ગણવામાં આવ્યા છે. તે તમારા પંચાંગથી એક-બે મિનિટ જુદા હોઈ શકે. શંકા હોય તો તમારા સંઘને અનુસરો.</string>
+    <string name="no_sun">આ દિવસે અહીં સૂર્યોદય કે સૂર્યાસ્ત થતો નથી.</string>
+</resources>

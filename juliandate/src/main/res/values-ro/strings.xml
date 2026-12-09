@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Data iuliană de azi</string>
+    <string name="today_label">Data iuliană de azi</string>
+    <string name="day_of_year">Ziua %1$d din %2$d</string>
+    <string name="days_left">Zile rămase din an: %1$d</string>
+    <string name="week">Săptămâna %1$d</string>
+    <string name="jdn">Ziua iuliană (astronomie): %1$s</string>
+    <string name="convert">Convertește</string>
+    <string name="pick_date">Alege o dată</string>
+    <string name="julian_hint">Dată iuliană: YYDDD, YYYYDDD sau DDD</string>
+    <string name="invalid">Nu este o dată iuliană validă</string>
+    <string name="copied">Copiat</string>
+    <string name="tap_copy">Atinge un număr pentru a-l copia</string>
+    <string name="widget_desc">Data iuliană de azi</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

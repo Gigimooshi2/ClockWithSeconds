@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">빙고 번호 추첨기</string>
+    <string name="call_next">다음 번호</string>
+    <string name="auto_call">자동 추첨</string>
+    <string name="new_game">새 게임</string>
+    <string name="new_game_q">새 게임을 시작할까요? 나온 번호가 지워집니다.</string>
+    <string name="balls">공 %1$d개</string>
+    <string name="voice">음성</string>
+    <string name="every">%1$d초마다</string>
+    <string name="called">%2$d개 중 %1$d개</string>
+    <string name="all_called">모든 번호가 나왔습니다</string>
+    <string name="start_hint">‘다음 번호’를 탭하여 시작</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

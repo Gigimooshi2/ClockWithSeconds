@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cribbage Tahtası</string>
+    <string name="p1">Kırmızı</string>
+    <string name="p2">Yeşil</string>
+    <string name="p3">Mavi</string>
+    <string name="undo">Geri al</string>
+    <string name="new_game">Yeni oyun</string>
+    <string name="new_game_q">Yeni oyun başlatılsın mı? Puanlar silinecek.</string>
+    <string name="players">%1$d oyuncu</string>
+    <string name="play_to">%1$d puana kadar</string>
+    <string name="wins">%1$s kazandı!</string>
+    <string name="skunk">Skunk!</string>
+    <string name="double_skunk">Çifte skunk!</string>
+    <string name="games">Kazanılan oyun: %1$d</string>
+    <string name="player_name">Oyuncu adı</string>
+    <string name="hint">Bir oyuncuya, ardından alınan puana dokunun.</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

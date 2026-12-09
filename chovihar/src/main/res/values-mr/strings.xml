@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">चौविहार आणि नवकारसी वेळ</string>
+    <string name="sunrise">सूर्योदय</string>
+    <string name="navkarsi">नवकारसी</string>
+    <string name="navkarsi_sub">सूर्योदयानंतर 48 मिनिटांनी</string>
+    <string name="porsi">पोरसी</string>
+    <string name="porsi_sub">दिवसाचा एक चतुर्थांश</string>
+    <string name="sadh_porsi">साढ पोरसी</string>
+    <string name="sadh_sub">दिवसाचे तीन अष्टमांश</string>
+    <string name="purimaddh">पुरिमड्ढ</string>
+    <string name="purimaddh_sub">मध्यान्ह</string>
+    <string name="avaddh">अवड्ढ</string>
+    <string name="avaddh_sub">दिवसाचे तीन चतुर्थांश</string>
+    <string name="chovihar">चौविहार (सूर्यास्त)</string>
+    <string name="chovihar_sub">यानंतर अन्न-पाणी नाही</string>
+    <string name="next_in">%1$s: %2$s बाकी</string>
+    <string name="duration">%1$d ता %2$d मि</string>
+    <string name="sun_set">सूर्यास्त झाला आहे. चौविहार सुरू झाला आहे.</string>
+    <string name="choose_city">शहर निवडा</string>
+    <string name="search">शोधा</string>
+    <string name="other_place">इतर ठिकाण (अक्षांश, रेखांश)</string>
+    <string name="latitude">अक्षांश</string>
+    <string name="longitude">रेखांश</string>
+    <string name="today">आज</string>
+    <string name="note">वेळा निवडलेल्या ठिकाणी सूर्याच्या स्थितीवरून काढल्या आहेत. त्या तुमच्या पंचांगापेक्षा एक-दोन मिनिटांनी वेगळ्या असू शकतात. शंका असल्यास तुमच्या संघाचे पालन करा.</string>
+    <string name="no_sun">या दिवशी येथे सूर्योदय किंवा सूर्यास्त होत नाही.</string>
+</resources>

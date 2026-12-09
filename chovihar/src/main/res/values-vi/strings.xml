@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Giờ Chovihar và Navkarsi</string>
+    <string name="sunrise">Mặt trời mọc</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">48 phút sau khi mặt trời mọc</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">Một phần tư ngày</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">Ba phần tám ngày</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">Giữa trưa</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">Ba phần tư ngày</string>
+    <string name="chovihar">Chovihar (mặt trời lặn)</string>
+    <string name="chovihar_sub">Sau giờ này không ăn, không uống</string>
+    <string name="next_in">%1$s sau %2$s</string>
+    <string name="duration">%1$d giờ %2$d phút</string>
+    <string name="sun_set">Mặt trời đã lặn. Chovihar đã bắt đầu.</string>
+    <string name="choose_city">Chọn thành phố</string>
+    <string name="search">Tìm kiếm</string>
+    <string name="other_place">Nơi khác (vĩ độ, kinh độ)</string>
+    <string name="latitude">Vĩ độ</string>
+    <string name="longitude">Kinh độ</string>
+    <string name="today">Hôm nay</string>
+    <string name="note">Giờ được tính từ vị trí mặt trời tại nơi đã chọn. Có thể lệch một hai phút so với panchang của bạn. Nếu không chắc, hãy theo sangh của bạn.</string>
+    <string name="no_sun">Vào ngày này mặt trời không mọc hoặc không lặn ở đây.</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

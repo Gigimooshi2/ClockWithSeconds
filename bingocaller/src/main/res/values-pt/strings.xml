@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cantador de Bingo</string>
+    <string name="call_next">Próximo</string>
+    <string name="auto_call">Automático</string>
+    <string name="new_game">Novo jogo</string>
+    <string name="new_game_q">Começar um novo jogo? Os números cantados serão apagados.</string>
+    <string name="balls">%1$d bolas</string>
+    <string name="voice">Voz</string>
+    <string name="every">A cada %1$d s</string>
+    <string name="called">Cantados: %1$d de %2$d</string>
+    <string name="all_called">Todos os números já foram cantados</string>
+    <string name="start_hint">Toque em Próximo para começar</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tombala Çekici</string>
+    <string name="call_next">Sıradaki</string>
+    <string name="auto_call">Otomatik</string>
+    <string name="new_game">Yeni oyun</string>
+    <string name="new_game_q">Yeni oyun başlatılsın mı? Çekilen sayılar silinecek.</string>
+    <string name="balls">%1$d top</string>
+    <string name="voice">Ses</string>
+    <string name="every">%1$d sn\'de bir</string>
+    <string name="called">Çekilen: %1$d / %2$d</string>
+    <string name="all_called">Tüm sayılar çekildi</string>
+    <string name="start_hint">Başlamak için Sıradaki\'ne dokunun</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chovihar- en Navkarsi-tijd</string>
+    <string name="sunrise">Zonsopkomst</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">48 minuten na zonsopkomst</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">Een kwart van de dag</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">Drie achtste van de dag</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">Zonnemiddag</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">Drie kwart van de dag</string>
+    <string name="chovihar">Chovihar (zonsondergang)</string>
+    <string name="chovihar_sub">Hierna geen eten of water</string>
+    <string name="next_in">%1$s over %2$s</string>
+    <string name="duration">%1$d u %2$d min</string>
+    <string name="sun_set">De zon is onder. Chovihar is begonnen.</string>
+    <string name="choose_city">Stad kiezen</string>
+    <string name="search">Zoeken</string>
+    <string name="other_place">Andere plaats (breedte, lengte)</string>
+    <string name="latitude">Breedtegraad</string>
+    <string name="longitude">Lengtegraad</string>
+    <string name="today">Vandaag</string>
+    <string name="note">De tijden worden berekend uit de stand van de zon op de gekozen plaats. Ze kunnen een minuut of twee afwijken van je panchang. Volg bij twijfel je sangh.</string>
+    <string name="no_sun">Op deze dag komt de zon hier niet op of gaat ze niet onder.</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

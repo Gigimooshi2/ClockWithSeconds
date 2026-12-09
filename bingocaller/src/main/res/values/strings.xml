@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs: Google's public test IDs until the real AdMob app exists. Replace before release. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="app_name">Bingo Caller</string>
+    <string name="call_next">Call next</string>
+    <string name="auto_call">Auto call</string>
+    <string name="new_game">New game</string>
+    <string name="new_game_q">Start a new game? The called numbers will be cleared.</string>
+    <string name="balls">%1$d balls</string>
+    <string name="voice">Voice</string>
+    <string name="every">Every %1$d s</string>
+    <string name="called">Called: %1$d of %2$d</string>
+    <string name="all_called">All numbers have been called</string>
+    <string name="start_hint">Tap Call next to start</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

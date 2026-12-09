@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tanggal Julian Hari Ini</string>
+    <string name="today_label">Tanggal Julian hari ini</string>
+    <string name="day_of_year">Hari ke-%1$d dari %2$d</string>
+    <string name="days_left">Sisa hari dalam tahun ini: %1$d</string>
+    <string name="week">Minggu ke-%1$d</string>
+    <string name="jdn">Hari Julian (astronomi): %1$s</string>
+    <string name="convert">Konversi</string>
+    <string name="pick_date">Pilih tanggal</string>
+    <string name="julian_hint">Tanggal Julian: YYDDD, YYYYDDD, atau DDD</string>
+    <string name="invalid">Bukan tanggal Julian yang valid</string>
+    <string name="copied">Disalin</string>
+    <string name="tap_copy">Ketuk angka untuk menyalinnya</string>
+    <string name="widget_desc">Tanggal Julian hari ini</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

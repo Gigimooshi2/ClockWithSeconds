@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs: Google's public test IDs until the real AdMob app exists. Replace before release. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="app_name">Cribbage Board</string>
+    <string name="p1">Red</string>
+    <string name="p2">Green</string>
+    <string name="p3">Blue</string>
+    <string name="undo">Undo</string>
+    <string name="new_game">New game</string>
+    <string name="new_game_q">Start a new game? The scores will be cleared.</string>
+    <string name="players">%1$d players</string>
+    <string name="play_to">Play to %1$d</string>
+    <string name="wins">%1$s wins!</string>
+    <string name="skunk">Skunk!</string>
+    <string name="double_skunk">Double skunk!</string>
+    <string name="games">Games won: %1$d</string>
+    <string name="player_name">Player name</string>
+    <string name="hint">Tap a player, then tap the points to peg.</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

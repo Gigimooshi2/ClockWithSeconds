@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs: Google's public test IDs until the real AdMob app exists. Replace before release. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="app_name">Headphone Alarm</string>
+    <string name="alarm_off">Alarm off</string>
+    <string name="rings_in">Rings in %1$s</string>
+    <string name="duration">%1$d h %2$d min</string>
+    <string name="repeat_daily">Repeat every day</string>
+    <string name="headphones_on">Headphones connected</string>
+    <string name="headphones_off">No headphones connected</string>
+    <string name="if_none">If no headphones are connected:</string>
+    <string name="fallback_vibrate">Vibrate only</string>
+    <string name="fallback_speaker">Ring on the speaker</string>
+    <string name="volume">Alarm volume in the headphones</string>
+    <string name="test">Test sound</string>
+    <string name="stop">Stop</string>
+    <string name="snooze">Snooze (%1$d min)</string>
+    <string name="ringing">Alarm</string>
+    <string name="channel">Alarm</string>
+    <string name="tip">The alarm plays as media, so it sounds in your headphones only. Keep them connected and charged, and do not swipe this app away.</string>
+    <string name="exact_note">Alarms and reminders are switched off for this app, so the alarm may ring late. Tap to allow.</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

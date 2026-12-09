@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Papan Cribbage</string>
+    <string name="p1">Merah</string>
+    <string name="p2">Hijau</string>
+    <string name="p3">Biru</string>
+    <string name="undo">Urungkan</string>
+    <string name="new_game">Game baru</string>
+    <string name="new_game_q">Mulai game baru? Skor akan dihapus.</string>
+    <string name="players">%1$d pemain</string>
+    <string name="play_to">Main sampai %1$d</string>
+    <string name="wins">%1$s menang!</string>
+    <string name="skunk">Skunk!</string>
+    <string name="double_skunk">Skunk ganda!</string>
+    <string name="games">Game dimenangkan: %1$d</string>
+    <string name="player_name">Nama pemain</string>
+    <string name="hint">Ketuk pemain, lalu ketuk poin yang didapat.</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

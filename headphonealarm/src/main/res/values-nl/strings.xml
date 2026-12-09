@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Koptelefoonwekker</string>
+    <string name="alarm_off">Wekker uit</string>
+    <string name="rings_in">Gaat af over %1$s</string>
+    <string name="duration">%1$d u %2$d min</string>
+    <string name="repeat_daily">Elke dag herhalen</string>
+    <string name="headphones_on">Koptelefoon verbonden</string>
+    <string name="headphones_off">Geen koptelefoon verbonden</string>
+    <string name="if_none">Als er geen koptelefoon verbonden is:</string>
+    <string name="fallback_vibrate">Alleen trillen</string>
+    <string name="fallback_speaker">Afgaan via de speaker</string>
+    <string name="volume">Wekkervolume in de koptelefoon</string>
+    <string name="test">Geluid testen</string>
+    <string name="stop">Stop</string>
+    <string name="snooze">Snooze (%1$d min)</string>
+    <string name="ringing">Wekker</string>
+    <string name="channel">Wekker</string>
+    <string name="tip">De wekker speelt af als media en klinkt daardoor alleen in je koptelefoon. Houd die verbonden en opgeladen en veeg deze app niet weg.</string>
+    <string name="exact_note">Wekkers en herinneringen staan uit voor deze app, dus de wekker kan te laat afgaan. Tik om dit toe te staan.</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

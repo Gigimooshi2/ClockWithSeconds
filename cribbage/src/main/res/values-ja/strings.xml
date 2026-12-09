@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">クリベッジボード</string>
+    <string name="p1">赤</string>
+    <string name="p2">緑</string>
+    <string name="p3">青</string>
+    <string name="undo">元に戻す</string>
+    <string name="new_game">新しいゲーム</string>
+    <string name="new_game_q">新しいゲームを始めますか？スコアは消去されます。</string>
+    <string name="players">%1$d人プレイ</string>
+    <string name="play_to">%1$d点まで</string>
+    <string name="wins">%1$sの勝ち！</string>
+    <string name="skunk">スカンク！</string>
+    <string name="double_skunk">ダブルスカンク！</string>
+    <string name="games">勝ち数: %1$d</string>
+    <string name="player_name">プレイヤー名</string>
+    <string name="hint">プレイヤーをタップして、得点をタップします。</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

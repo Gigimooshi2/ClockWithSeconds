@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alarma en auriculares</string>
+    <string name="alarm_off">Alarma desactivada</string>
+    <string name="rings_in">Suena en %1$s</string>
+    <string name="duration">%1$d h %2$d min</string>
+    <string name="repeat_daily">Repetir todos los días</string>
+    <string name="headphones_on">Auriculares conectados</string>
+    <string name="headphones_off">No hay auriculares conectados</string>
+    <string name="if_none">Si no hay auriculares conectados:</string>
+    <string name="fallback_vibrate">Solo vibrar</string>
+    <string name="fallback_speaker">Sonar por el altavoz</string>
+    <string name="volume">Volumen de la alarma en los auriculares</string>
+    <string name="test">Probar sonido</string>
+    <string name="stop">Detener</string>
+    <string name="snooze">Posponer (%1$d min)</string>
+    <string name="ringing">Alarma</string>
+    <string name="channel">Alarma</string>
+    <string name="tip">La alarma suena como contenido multimedia, por eso solo se oye en tus auriculares. Mantenlos conectados y con batería, y no cierres esta app deslizándola.</string>
+    <string name="exact_note">Las alarmas y recordatorios están desactivados para esta app, así que la alarma puede sonar tarde. Toca para permitirlos.</string>
+    <string name="privacy_settings">Configuración de privacidad</string>
+</resources>

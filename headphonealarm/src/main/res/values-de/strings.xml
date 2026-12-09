@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kopfhörer-Wecker</string>
+    <string name="alarm_off">Wecker aus</string>
+    <string name="rings_in">Klingelt in %1$s</string>
+    <string name="duration">%1$d Std. %2$d Min.</string>
+    <string name="repeat_daily">Jeden Tag wiederholen</string>
+    <string name="headphones_on">Kopfhörer verbunden</string>
+    <string name="headphones_off">Keine Kopfhörer verbunden</string>
+    <string name="if_none">Wenn keine Kopfhörer verbunden sind:</string>
+    <string name="fallback_vibrate">Nur vibrieren</string>
+    <string name="fallback_speaker">Über den Lautsprecher klingeln</string>
+    <string name="volume">Wecklautstärke im Kopfhörer</string>
+    <string name="test">Ton testen</string>
+    <string name="stop">Stopp</string>
+    <string name="snooze">Schlummern (%1$d Min.)</string>
+    <string name="ringing">Wecker</string>
+    <string name="channel">Wecker</string>
+    <string name="tip">Der Wecker wird als Medienton abgespielt und ist deshalb nur im Kopfhörer zu hören. Lass die Kopfhörer verbunden und geladen und wische diese App nicht weg.</string>
+    <string name="exact_note">„Wecker und Erinnerungen“ ist für diese App ausgeschaltet, daher kann der Wecker zu spät klingeln. Zum Erlauben tippen.</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

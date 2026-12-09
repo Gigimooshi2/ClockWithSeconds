@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">منادي البنغو</string>
+    <string name="call_next">الرقم التالي</string>
+    <string name="auto_call">نداء تلقائي</string>
+    <string name="new_game">لعبة جديدة</string>
+    <string name="new_game_q">هل تريد بدء لعبة جديدة؟ ستُمسح الأرقام التي نودي بها.</string>
+    <string name="balls">%1$d كرة</string>
+    <string name="voice">الصوت</string>
+    <string name="every">كل %1$d ث</string>
+    <string name="called">تم النداء: %1$d من %2$d</string>
+    <string name="all_called">تم النداء على كل الأرقام</string>
+    <string name="start_hint">اضغط «الرقم التالي» للبدء</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

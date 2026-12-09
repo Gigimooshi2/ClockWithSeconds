@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Orari Chovihar e Navkarsi</string>
+    <string name="sunrise">Alba</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">48 minuti dopo l\'alba</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">Un quarto della giornata</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">Tre ottavi della giornata</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">Mezzogiorno solare</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">Tre quarti della giornata</string>
+    <string name="chovihar">Chovihar (tramonto)</string>
+    <string name="chovihar_sub">Dopo quest\'ora niente cibo né acqua</string>
+    <string name="next_in">%1$s tra %2$s</string>
+    <string name="duration">%1$d h %2$d min</string>
+    <string name="sun_set">Il sole è tramontato. Il chovihar è iniziato.</string>
+    <string name="choose_city">Scegli una città</string>
+    <string name="search">Cerca</string>
+    <string name="other_place">Altro luogo (latitudine, longitudine)</string>
+    <string name="latitude">Latitudine</string>
+    <string name="longitude">Longitudine</string>
+    <string name="today">Oggi</string>
+    <string name="note">Gli orari sono calcolati dalla posizione del sole nel luogo scelto. Possono differire di un minuto o due dal tuo panchang. In caso di dubbio, segui il tuo sangh.</string>
+    <string name="no_sun">In questo giorno qui il sole non sorge o non tramonta.</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

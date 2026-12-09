@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">초비하르·나브카르시 시간</string>
+    <string name="sunrise">일출</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">일출 48분 후</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">낮의 4분의 1</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">낮의 8분의 3</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">남중</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">낮의 4분의 3</string>
+    <string name="chovihar">초비하르(일몰)</string>
+    <string name="chovihar_sub">이 시간 이후에는 음식과 물을 먹지 않습니다</string>
+    <string name="next_in">%1$s까지 %2$s</string>
+    <string name="duration">%1$d시간 %2$d분</string>
+    <string name="sun_set">해가 졌습니다. 초비하르가 시작되었습니다.</string>
+    <string name="choose_city">도시 선택</string>
+    <string name="search">검색</string>
+    <string name="other_place">다른 장소(위도, 경도)</string>
+    <string name="latitude">위도</string>
+    <string name="longitude">경도</string>
+    <string name="today">오늘</string>
+    <string name="note">시간은 선택한 장소의 태양 위치로 계산합니다. 사용하는 판창과 1~2분 다를 수 있습니다. 확실하지 않으면 상가를 따르세요.</string>
+    <string name="no_sun">이 날 이곳에서는 해가 뜨거나 지지 않습니다.</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

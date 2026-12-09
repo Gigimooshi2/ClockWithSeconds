@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Báo thức tai nghe</string>
+    <string name="alarm_off">Báo thức đang tắt</string>
+    <string name="rings_in">Sẽ kêu sau %1$s</string>
+    <string name="duration">%1$d giờ %2$d phút</string>
+    <string name="repeat_daily">Lặp lại hằng ngày</string>
+    <string name="headphones_on">Đã kết nối tai nghe</string>
+    <string name="headphones_off">Chưa kết nối tai nghe</string>
+    <string name="if_none">Nếu không có tai nghe nào được kết nối:</string>
+    <string name="fallback_vibrate">Chỉ rung</string>
+    <string name="fallback_speaker">Kêu qua loa ngoài</string>
+    <string name="volume">Âm lượng báo thức trong tai nghe</string>
+    <string name="test">Thử âm thanh</string>
+    <string name="stop">Dừng</string>
+    <string name="snooze">Báo lại (%1$d phút)</string>
+    <string name="ringing">Báo thức</string>
+    <string name="channel">Báo thức</string>
+    <string name="tip">Báo thức phát dưới dạng âm thanh đa phương tiện nên chỉ nghe được trong tai nghe. Hãy giữ tai nghe luôn kết nối và đủ pin, và đừng vuốt tắt ứng dụng này.</string>
+    <string name="exact_note">Báo thức và lời nhắc đang tắt cho ứng dụng này nên báo thức có thể kêu trễ. Chạm để cho phép.</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

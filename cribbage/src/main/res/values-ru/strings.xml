@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Доска для криббеджа</string>
+    <string name="p1">Красный</string>
+    <string name="p2">Зелёный</string>
+    <string name="p3">Синий</string>
+    <string name="undo">Отменить</string>
+    <string name="new_game">Новая игра</string>
+    <string name="new_game_q">Начать новую игру? Очки будут сброшены.</string>
+    <string name="players">Игроков: %1$d</string>
+    <string name="play_to">Игра до %1$d</string>
+    <string name="wins">%1$s побеждает!</string>
+    <string name="skunk">Сканк!</string>
+    <string name="double_skunk">Двойной сканк!</string>
+    <string name="games">Выиграно партий: %1$d</string>
+    <string name="player_name">Имя игрока</string>
+    <string name="hint">Выберите игрока, затем нажмите набранные очки.</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">التاريخ اليولياني اليوم</string>
+    <string name="today_label">التاريخ اليولياني اليوم</string>
+    <string name="day_of_year">اليوم %1$d من %2$d</string>
+    <string name="days_left">الأيام المتبقية في السنة: %1$d</string>
+    <string name="week">الأسبوع %1$d</string>
+    <string name="jdn">رقم اليوم اليولياني (فلك): %1$s</string>
+    <string name="convert">تحويل</string>
+    <string name="pick_date">اختيار تاريخ</string>
+    <string name="julian_hint">التاريخ اليولياني: YYDDD أو YYYYDDD أو DDD</string>
+    <string name="invalid">تاريخ يولياني غير صالح</string>
+    <string name="copied">تم النسخ</string>
+    <string name="tap_copy">اضغط على رقم لنسخه</string>
+    <string name="widget_desc">التاريخ اليولياني اليوم</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ora de Chovihar și Navkarsi</string>
+    <string name="sunrise">Răsărit</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">La 48 de minute după răsărit</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">Un sfert din zi</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">Trei optimi din zi</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">Amiaza solară</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">Trei sferturi din zi</string>
+    <string name="chovihar">Chovihar (apus)</string>
+    <string name="chovihar_sub">Fără mâncare și apă după această oră</string>
+    <string name="next_in">%1$s peste %2$s</string>
+    <string name="duration">%1$d h %2$d min</string>
+    <string name="sun_set">Soarele a apus. Chovihar a început.</string>
+    <string name="choose_city">Alege un oraș</string>
+    <string name="search">Caută</string>
+    <string name="other_place">Alt loc (latitudine, longitudine)</string>
+    <string name="latitude">Latitudine</string>
+    <string name="longitude">Longitudine</string>
+    <string name="today">Azi</string>
+    <string name="note">Orele sunt calculate din poziția soarelui în locul ales. Pot diferi cu un minut sau două față de panchangul tău. Dacă ai îndoieli, urmează-ți sangha.</string>
+    <string name="no_sun">În această zi soarele nu răsare sau nu apune aici.</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

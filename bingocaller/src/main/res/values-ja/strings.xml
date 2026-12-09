@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ビンゴ 読み上げ</string>
+    <string name="call_next">次の番号</string>
+    <string name="auto_call">自動</string>
+    <string name="new_game">新しいゲーム</string>
+    <string name="new_game_q">新しいゲームを始めますか？出た番号は消去されます。</string>
+    <string name="balls">%1$d球</string>
+    <string name="voice">音声</string>
+    <string name="every">%1$d秒ごと</string>
+    <string name="called">%2$d個中 %1$d個</string>
+    <string name="all_called">すべての番号が出ました</string>
+    <string name="start_hint">「次の番号」をタップして開始</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

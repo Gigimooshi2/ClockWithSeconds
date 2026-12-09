@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Juliaanse datum vandaag</string>
+    <string name="today_label">Juliaanse datum van vandaag</string>
+    <string name="day_of_year">Dag %1$d van %2$d</string>
+    <string name="days_left">Resterende dagen dit jaar: %1$d</string>
+    <string name="week">Week %1$d</string>
+    <string name="jdn">Juliaanse dag (astronomie): %1$s</string>
+    <string name="convert">Omrekenen</string>
+    <string name="pick_date">Datum kiezen</string>
+    <string name="julian_hint">Juliaanse datum: YYDDD, YYYYDDD of DDD</string>
+    <string name="invalid">Geen geldige Juliaanse datum</string>
+    <string name="copied">Gekopieerd</string>
+    <string name="tap_copy">Tik op een getal om het te kopiëren</string>
+    <string name="widget_desc">Juliaanse datum van vandaag</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

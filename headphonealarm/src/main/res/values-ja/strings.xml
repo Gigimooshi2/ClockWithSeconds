@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ヘッドホンアラーム</string>
+    <string name="alarm_off">アラームはオフです</string>
+    <string name="rings_in">%1$s後に鳴ります</string>
+    <string name="duration">%1$d時間%2$d分</string>
+    <string name="repeat_daily">毎日繰り返す</string>
+    <string name="headphones_on">ヘッドホン接続中</string>
+    <string name="headphones_off">ヘッドホンが接続されていません</string>
+    <string name="if_none">ヘッドホンが接続されていないとき:</string>
+    <string name="fallback_vibrate">バイブのみ</string>
+    <string name="fallback_speaker">スピーカーで鳴らす</string>
+    <string name="volume">ヘッドホンでのアラーム音量</string>
+    <string name="test">音をテスト</string>
+    <string name="stop">停止</string>
+    <string name="snooze">スヌーズ（%1$d分）</string>
+    <string name="ringing">アラーム</string>
+    <string name="channel">アラーム</string>
+    <string name="tip">アラームはメディア音として再生されるため、ヘッドホンからだけ聞こえます。ヘッドホンは接続して充電しておき、このアプリをスワイプで終了しないでください。</string>
+    <string name="exact_note">このアプリの「アラームとリマインダー」がオフのため、アラームが遅れることがあります。タップして許可してください。</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

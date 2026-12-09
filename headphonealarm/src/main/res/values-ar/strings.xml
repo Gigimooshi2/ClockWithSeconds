@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">منبّه سماعات الرأس</string>
+    <string name="alarm_off">المنبّه متوقف</string>
+    <string name="rings_in">يرنّ بعد %1$s</string>
+    <string name="duration">%1$d س %2$d د</string>
+    <string name="repeat_daily">التكرار كل يوم</string>
+    <string name="headphones_on">السماعات متصلة</string>
+    <string name="headphones_off">لا توجد سماعات متصلة</string>
+    <string name="if_none">إذا لم تكن هناك سماعات متصلة:</string>
+    <string name="fallback_vibrate">اهتزاز فقط</string>
+    <string name="fallback_speaker">الرنين من مكبّر الصوت</string>
+    <string name="volume">مستوى صوت المنبّه في السماعات</string>
+    <string name="test">تجربة الصوت</string>
+    <string name="stop">إيقاف</string>
+    <string name="snooze">غفوة (%1$d د)</string>
+    <string name="ringing">منبّه</string>
+    <string name="channel">منبّه</string>
+    <string name="tip">يُشغَّل المنبّه كوسائط، لذلك يُسمع في سماعاتك فقط. أبقِ السماعات متصلة ومشحونة، ولا تغلق هذا التطبيق بالسحب.</string>
+    <string name="exact_note">المنبّهات والتذكيرات متوقفة لهذا التطبيق، لذا قد يتأخر رنين المنبّه. اضغط للسماح.</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

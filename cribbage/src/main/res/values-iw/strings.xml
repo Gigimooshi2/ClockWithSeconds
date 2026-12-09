@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">לוח קריבג\'</string>
+    <string name="p1">אדום</string>
+    <string name="p2">ירוק</string>
+    <string name="p3">כחול</string>
+    <string name="undo">ביטול</string>
+    <string name="new_game">משחק חדש</string>
+    <string name="new_game_q">להתחיל משחק חדש? הניקוד יימחק.</string>
+    <string name="players">%1$d שחקנים</string>
+    <string name="play_to">משחק עד %1$d</string>
+    <string name="wins">%1$s ניצח!</string>
+    <string name="skunk">סקאנק!</string>
+    <string name="double_skunk">סקאנק כפול!</string>
+    <string name="games">משחקים שנוצחו: %1$d</string>
+    <string name="player_name">שם השחקן</string>
+    <string name="hint">נוגעים בשחקן ואז בנקודות שהוא צבר.</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

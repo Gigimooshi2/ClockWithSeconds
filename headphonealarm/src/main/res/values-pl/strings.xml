@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Budzik w słuchawkach</string>
+    <string name="alarm_off">Budzik wyłączony</string>
+    <string name="rings_in">Zadzwoni za %1$s</string>
+    <string name="duration">%1$d godz. %2$d min</string>
+    <string name="repeat_daily">Powtarzaj codziennie</string>
+    <string name="headphones_on">Słuchawki podłączone</string>
+    <string name="headphones_off">Brak podłączonych słuchawek</string>
+    <string name="if_none">Gdy słuchawki nie są podłączone:</string>
+    <string name="fallback_vibrate">Tylko wibracje</string>
+    <string name="fallback_speaker">Dzwoń przez głośnik</string>
+    <string name="volume">Głośność budzika w słuchawkach</string>
+    <string name="test">Sprawdź dźwięk</string>
+    <string name="stop">Stop</string>
+    <string name="snooze">Drzemka (%1$d min)</string>
+    <string name="ringing">Budzik</string>
+    <string name="channel">Budzik</string>
+    <string name="tip">Budzik gra jako multimedia, więc słychać go tylko w słuchawkach. Trzymaj je podłączone i naładowane i nie zamykaj tej aplikacji przesunięciem.</string>
+    <string name="exact_note">Alarmy i przypomnienia są wyłączone dla tej aplikacji, więc budzik może zadzwonić z opóźnieniem. Dotknij, aby zezwolić.</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

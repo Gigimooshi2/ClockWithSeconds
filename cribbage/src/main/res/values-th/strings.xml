@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">กระดานคริบเบจ</string>
+    <string name="p1">แดง</string>
+    <string name="p2">เขียว</string>
+    <string name="p3">น้ำเงิน</string>
+    <string name="undo">เลิกทำ</string>
+    <string name="new_game">เกมใหม่</string>
+    <string name="new_game_q">เริ่มเกมใหม่ไหม คะแนนจะถูกล้าง</string>
+    <string name="players">ผู้เล่น %1$d คน</string>
+    <string name="play_to">เล่นถึง %1$d แต้ม</string>
+    <string name="wins">%1$s ชนะ!</string>
+    <string name="skunk">สกังก์!</string>
+    <string name="double_skunk">ดับเบิลสกังก์!</string>
+    <string name="games">เกมที่ชนะ: %1$d</string>
+    <string name="player_name">ชื่อผู้เล่น</string>
+    <string name="hint">แตะผู้เล่น แล้วแตะแต้มที่ได้</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

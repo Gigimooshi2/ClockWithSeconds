@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">크리비지 보드</string>
+    <string name="p1">빨강</string>
+    <string name="p2">초록</string>
+    <string name="p3">파랑</string>
+    <string name="undo">실행 취소</string>
+    <string name="new_game">새 게임</string>
+    <string name="new_game_q">새 게임을 시작할까요? 점수가 지워집니다.</string>
+    <string name="players">%1$d인 플레이</string>
+    <string name="play_to">%1$d점까지</string>
+    <string name="wins">%1$s 승리!</string>
+    <string name="skunk">스컹크!</string>
+    <string name="double_skunk">더블 스컹크!</string>
+    <string name="games">이긴 게임: %1$d</string>
+    <string name="player_name">플레이어 이름</string>
+    <string name="hint">플레이어를 탭한 다음 얻은 점수를 탭하세요.</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

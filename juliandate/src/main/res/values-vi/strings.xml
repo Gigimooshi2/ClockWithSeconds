@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ngày Julian hôm nay</string>
+    <string name="today_label">Ngày Julian hôm nay</string>
+    <string name="day_of_year">Ngày %1$d trên %2$d</string>
+    <string name="days_left">Số ngày còn lại trong năm: %1$d</string>
+    <string name="week">Tuần %1$d</string>
+    <string name="jdn">Số ngày Julian (thiên văn): %1$s</string>
+    <string name="convert">Chuyển đổi</string>
+    <string name="pick_date">Chọn ngày</string>
+    <string name="julian_hint">Ngày Julian: YYDDD, YYYYDDD hoặc DDD</string>
+    <string name="invalid">Không phải ngày Julian hợp lệ</string>
+    <string name="copied">Đã sao chép</string>
+    <string name="tap_copy">Chạm vào một số để sao chép</string>
+    <string name="widget_desc">Ngày Julian hôm nay</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

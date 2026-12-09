@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">วันที่จูเลียนวันนี้</string>
+    <string name="today_label">วันที่จูเลียนของวันนี้</string>
+    <string name="day_of_year">วันที่ %1$d จาก %2$d</string>
+    <string name="days_left">จำนวนวันที่เหลือในปีนี้: %1$d</string>
+    <string name="week">สัปดาห์ที่ %1$d</string>
+    <string name="jdn">เลขวันจูเลียน (ดาราศาสตร์): %1$s</string>
+    <string name="convert">แปลง</string>
+    <string name="pick_date">เลือกวันที่</string>
+    <string name="julian_hint">วันที่จูเลียน: YYDDD, YYYYDDD หรือ DDD</string>
+    <string name="invalid">ไม่ใช่วันที่จูเลียนที่ถูกต้อง</string>
+    <string name="copied">คัดลอกแล้ว</string>
+    <string name="tap_copy">แตะตัวเลขเพื่อคัดลอก</string>
+    <string name="widget_desc">วันที่จูเลียนของวันนี้</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">תאריך יוליאני היום</string>
+    <string name="today_label">התאריך היוליאני של היום</string>
+    <string name="day_of_year">יום %1$d מתוך %2$d</string>
+    <string name="days_left">ימים שנותרו בשנה: %1$d</string>
+    <string name="week">שבוע %1$d</string>
+    <string name="jdn">מספר יום יוליאני (אסטרונומיה): %1$s</string>
+    <string name="convert">המרה</string>
+    <string name="pick_date">בחירת תאריך</string>
+    <string name="julian_hint">תאריך יוליאני: YYDDD, YYYYDDD או DDD</string>
+    <string name="invalid">זה לא תאריך יוליאני תקין</string>
+    <string name="copied">הועתק</string>
+    <string name="tap_copy">נוגעים במספר כדי להעתיק אותו</string>
+    <string name="widget_desc">התאריך היוליאני של היום</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">وقت تشوفيهار ونافكارسي</string>
+    <string name="sunrise">شروق الشمس</string>
+    <string name="navkarsi">Navkarsi</string>
+    <string name="navkarsi_sub">بعد الشروق بـ 48 دقيقة</string>
+    <string name="porsi">Porsi</string>
+    <string name="porsi_sub">ربع النهار</string>
+    <string name="sadh_porsi">Sadh Porsi</string>
+    <string name="sadh_sub">ثلاثة أثمان النهار</string>
+    <string name="purimaddh">Purimaddh</string>
+    <string name="purimaddh_sub">منتصف النهار</string>
+    <string name="avaddh">Avaddh</string>
+    <string name="avaddh_sub">ثلاثة أرباع النهار</string>
+    <string name="chovihar">تشوفيهار (الغروب)</string>
+    <string name="chovihar_sub">لا طعام ولا ماء بعد هذا الوقت</string>
+    <string name="next_in">%1$s بعد %2$s</string>
+    <string name="duration">%1$d س %2$d د</string>
+    <string name="sun_set">غربت الشمس. بدأ التشوفيهار.</string>
+    <string name="choose_city">اختيار مدينة</string>
+    <string name="search">بحث</string>
+    <string name="other_place">مكان آخر (خط العرض، خط الطول)</string>
+    <string name="latitude">خط العرض</string>
+    <string name="longitude">خط الطول</string>
+    <string name="today">اليوم</string>
+    <string name="note">تُحسب الأوقات من موقع الشمس في المكان المختار. قد تختلف دقيقة أو دقيقتين عن البانشانغ لديك. عند الشك، اتبع السانغ الخاص بك.</string>
+    <string name="no_sun">الشمس لا تشرق أو لا تغرب هنا في هذا اليوم.</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

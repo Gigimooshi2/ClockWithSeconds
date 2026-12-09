@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sveglia in cuffia</string>
+    <string name="alarm_off">Sveglia disattivata</string>
+    <string name="rings_in">Suona tra %1$s</string>
+    <string name="duration">%1$d h %2$d min</string>
+    <string name="repeat_daily">Ripeti ogni giorno</string>
+    <string name="headphones_on">Cuffie collegate</string>
+    <string name="headphones_off">Nessuna cuffia collegata</string>
+    <string name="if_none">Se non ci sono cuffie collegate:</string>
+    <string name="fallback_vibrate">Solo vibrazione</string>
+    <string name="fallback_speaker">Suona dall\'altoparlante</string>
+    <string name="volume">Volume della sveglia in cuffia</string>
+    <string name="test">Prova suono</string>
+    <string name="stop">Stop</string>
+    <string name="snooze">Posponi (%1$d min)</string>
+    <string name="ringing">Sveglia</string>
+    <string name="channel">Sveglia</string>
+    <string name="tip">La sveglia viene riprodotta come contenuto multimediale, quindi si sente solo in cuffia. Tieni le cuffie collegate e cariche e non chiudere questa app scorrendola via.</string>
+    <string name="exact_note">Sveglie e promemoria sono disattivati per questa app, quindi la sveglia potrebbe suonare in ritardo. Tocca per consentire.</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

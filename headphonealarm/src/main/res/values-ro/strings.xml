@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alarmă în căști</string>
+    <string name="alarm_off">Alarmă oprită</string>
+    <string name="rings_in">Sună peste %1$s</string>
+    <string name="duration">%1$d h %2$d min</string>
+    <string name="repeat_daily">Repetă zilnic</string>
+    <string name="headphones_on">Căști conectate</string>
+    <string name="headphones_off">Nicio pereche de căști conectată</string>
+    <string name="if_none">Dacă nu sunt căști conectate:</string>
+    <string name="fallback_vibrate">Doar vibrație</string>
+    <string name="fallback_speaker">Sună în difuzor</string>
+    <string name="volume">Volumul alarmei în căști</string>
+    <string name="test">Testează sunetul</string>
+    <string name="stop">Stop</string>
+    <string name="snooze">Amână (%1$d min)</string>
+    <string name="ringing">Alarmă</string>
+    <string name="channel">Alarmă</string>
+    <string name="tip">Alarma este redată ca media, așa că se aude doar în căști. Ține-le conectate și încărcate și nu închide aplicația glisând-o.</string>
+    <string name="exact_note">Alarmele și mementourile sunt dezactivate pentru această aplicație, așa că alarma poate suna târziu. Atinge pentru a permite.</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

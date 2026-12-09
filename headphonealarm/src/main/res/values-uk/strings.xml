@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Будильник у навушниках</string>
+    <string name="alarm_off">Будильник вимкнено</string>
+    <string name="rings_in">Задзвонить через %1$s</string>
+    <string name="duration">%1$d год %2$d хв</string>
+    <string name="repeat_daily">Повторювати щодня</string>
+    <string name="headphones_on">Навушники підключено</string>
+    <string name="headphones_off">Навушники не підключено</string>
+    <string name="if_none">Якщо навушники не підключено:</string>
+    <string name="fallback_vibrate">Лише вібрація</string>
+    <string name="fallback_speaker">Дзвонити через динамік</string>
+    <string name="volume">Гучність будильника в навушниках</string>
+    <string name="test">Перевірити звук</string>
+    <string name="stop">Стоп</string>
+    <string name="snooze">Відкласти (%1$d хв)</string>
+    <string name="ringing">Будильник</string>
+    <string name="channel">Будильник</string>
+    <string name="tip">Будильник звучить як медіа, тому його чути лише в навушниках. Тримайте їх підключеними й зарядженими та не змахуйте цей застосунок.</string>
+    <string name="exact_note">Будильники й нагадування вимкнено для цього застосунку, тому будильник може задзвонити із запізненням. Натисніть, щоб дозволити.</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

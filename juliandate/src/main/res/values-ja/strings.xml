@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">今日のユリウス日付</string>
+    <string name="today_label">今日のユリウス日付</string>
+    <string name="day_of_year">%2$d日中 %1$d日目</string>
+    <string name="days_left">今年の残り日数: %1$d</string>
+    <string name="week">第%1$d週</string>
+    <string name="jdn">ユリウス通日（天文学）: %1$s</string>
+    <string name="convert">変換</string>
+    <string name="pick_date">日付を選択</string>
+    <string name="julian_hint">ユリウス日付: YYDDD、YYYYDDD、DDD</string>
+    <string name="invalid">有効なユリウス日付ではありません</string>
+    <string name="copied">コピーしました</string>
+    <string name="tap_copy">数字をタップするとコピーできます</string>
+    <string name="widget_desc">今日のユリウス日付</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">นาฬิกาปลุกหูฟัง</string>
+    <string name="alarm_off">ปิดปลุกอยู่</string>
+    <string name="rings_in">จะปลุกในอีก %1$s</string>
+    <string name="duration">%1$d ชม. %2$d นาที</string>
+    <string name="repeat_daily">ปลุกซ้ำทุกวัน</string>
+    <string name="headphones_on">เชื่อมต่อหูฟังแล้ว</string>
+    <string name="headphones_off">ไม่ได้เชื่อมต่อหูฟัง</string>
+    <string name="if_none">ถ้าไม่ได้เชื่อมต่อหูฟัง:</string>
+    <string name="fallback_vibrate">สั่นอย่างเดียว</string>
+    <string name="fallback_speaker">ดังออกลำโพง</string>
+    <string name="volume">ระดับเสียงปลุกในหูฟัง</string>
+    <string name="test">ทดสอบเสียง</string>
+    <string name="stop">หยุด</string>
+    <string name="snooze">เลื่อนปลุก (%1$d นาที)</string>
+    <string name="ringing">นาฬิกาปลุก</string>
+    <string name="channel">นาฬิกาปลุก</string>
+    <string name="tip">เสียงปลุกเล่นเป็นเสียงสื่อ จึงดังในหูฟังเท่านั้น เชื่อมต่อหูฟังและชาร์จไว้เสมอ และอย่าปัดปิดแอปนี้</string>
+    <string name="exact_note">การปลุกและการช่วยเตือนถูกปิดสำหรับแอปนี้ เสียงปลุกจึงอาจดังช้า แตะเพื่ออนุญาต</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

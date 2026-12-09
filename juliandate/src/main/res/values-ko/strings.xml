@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">오늘의 율리우스 날짜</string>
+    <string name="today_label">오늘의 율리우스 날짜</string>
+    <string name="day_of_year">%2$d일 중 %1$d일째</string>
+    <string name="days_left">올해 남은 일수: %1$d</string>
+    <string name="week">%1$d주차</string>
+    <string name="jdn">율리우스일(천문학): %1$s</string>
+    <string name="convert">변환</string>
+    <string name="pick_date">날짜 선택</string>
+    <string name="julian_hint">율리우스 날짜: YYDDD, YYYYDDD 또는 DDD</string>
+    <string name="invalid">올바른 율리우스 날짜가 아닙니다</string>
+    <string name="copied">복사됨</string>
+    <string name="tap_copy">숫자를 탭하면 복사됩니다</string>
+    <string name="widget_desc">오늘의 율리우스 날짜</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

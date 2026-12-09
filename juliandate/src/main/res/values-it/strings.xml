@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Data giuliana di oggi</string>
+    <string name="today_label">Data giuliana di oggi</string>
+    <string name="day_of_year">Giorno %1$d di %2$d</string>
+    <string name="days_left">Giorni rimasti nell\'anno: %1$d</string>
+    <string name="week">Settimana %1$d</string>
+    <string name="jdn">Giorno giuliano (astronomia): %1$s</string>
+    <string name="convert">Converti</string>
+    <string name="pick_date">Scegli una data</string>
+    <string name="julian_hint">Data giuliana: YYDDD, YYYYDDD o DDD</string>
+    <string name="invalid">Data giuliana non valida</string>
+    <string name="copied">Copiato</string>
+    <string name="tap_copy">Tocca un numero per copiarlo</string>
+    <string name="widget_desc">Data giuliana di oggi</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>
