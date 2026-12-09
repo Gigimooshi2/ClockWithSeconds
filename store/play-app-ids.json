@@ -58,5 +58,31 @@
    "app": "ca-app-pub-3328090379611973~4868943906",
    "banner": "ca-app-pub-3328090379611973/1867376040"
   }
+ },
+ "status_2026-12-09c": {
+  "sent_for_review": [
+   "Julian Date Today",
+   "Cribbage Board",
+   "Bingo Caller",
+   "Chovihar and Navkarsi Time",
+   "Headphone Alarm"
+  ],
+  "live": [
+   "Pooja Bell",
+   "Camera2 API Level Checker",
+   "Tola Gram Converter"
+  ],
+  "still_in_review": [
+   "Widevine Checker",
+   "Medical ID"
+  ],
+  "categories": {
+   "juliandate": "Tools",
+   "cribbage": "Tools",
+   "bingocaller": "Entertainment",
+   "chovihar": "Lifestyle",
+   "headphonealarm": "Tools"
+  },
+  "notes": "Headphone Alarm: declared alarm clock for full-screen intent (opted in to pre-grant review) and USE_EXACT_ALARM. Release 1 (1.0) for all five, 178 countries."
  }
 }
