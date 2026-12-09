@@ -30,7 +30,10 @@ def write_strings(mod, lang, pairs, raw_extra=''):
 
 # Real AdMob IDs (created 7 Dec 2026 in the pub-3328090379611973 account): app ID, banner unit.
 ADS = {'widevine': ('1302974698', '3737566348'), 'tolagram': ('5980586308', '2041341294'),
-       'camera2': ('5789014617', '6911679546'), 'poojabell': ('5382975450', '5446554635')}
+       'camera2': ('5789014617', '6911679546'), 'poojabell': ('5382975450', '5446554635'),
+       'headphonealarm': ('4426090778', '7953117298'), 'juliandate': ('7119702728', '2921437419'),
+       'cribbage': ('6182025576', '1608355744'), 'chovihar': ('8239670714', '3180457712'),
+       'bingocaller': ('4868943906', '1867376040')}
 
 def write_all(mod, keys, en, tr, base_extra):
     """en: list of English values; tr: {lang: list}; base_extra: raw XML lines for the default file."""

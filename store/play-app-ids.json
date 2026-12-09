@@ -36,5 +36,27 @@
   "poojabell": "~5382975450 /5446554635"
  },
  "status_2026-12-09": "widevine, tolagram, camera2, poojabell: created on Play, full setup done (declarations, IARC, data safety, listing + translations, 178 countries, production release 1.0) and sent for review. Categories: Tools, except poojabell = Lifestyle.",
- "status_2026-12-09b": "medicalid: full setup done and sent for review (category Medical; health declaration = Emergency and first aid services). Play entries reserved, no setup yet, apps not built: headphonealarm (com.suit.headphonealarm), juliandate (com.suit.juliandatetoday), cribbage (com.suit.cribbageboard), chovihar (com.suit.choviharnavkarsitime), bingocaller (com.suit.bingocaller). Ten apps created on Dec 9 without hitting the weekly limit. camera2 and tolagram went live the same day."
+ "status_2026-12-09b": "medicalid: full setup done and sent for review (category Medical; health declaration = Emergency and first aid services). Play entries reserved, no setup yet, apps not built: headphonealarm (com.suit.headphonealarm), juliandate (com.suit.juliandatetoday), cribbage (com.suit.cribbageboard), chovihar (com.suit.choviharnavkarsitime), bingocaller (com.suit.bingocaller). Ten apps created on Dec 9 without hitting the weekly limit. camera2 and tolagram went live the same day.",
+ "admob": {
+  "headphonealarm": {
+   "app": "ca-app-pub-3328090379611973~4426090778",
+   "banner": "ca-app-pub-3328090379611973/7953117298"
+  },
+  "juliandate": {
+   "app": "ca-app-pub-3328090379611973~7119702728",
+   "banner": "ca-app-pub-3328090379611973/2921437419"
+  },
+  "cribbage": {
+   "app": "ca-app-pub-3328090379611973~6182025576",
+   "banner": "ca-app-pub-3328090379611973/1608355744"
+  },
+  "chovihar": {
+   "app": "ca-app-pub-3328090379611973~8239670714",
+   "banner": "ca-app-pub-3328090379611973/3180457712"
+  },
+  "bingocaller": {
+   "app": "ca-app-pub-3328090379611973~4868943906",
+   "banner": "ca-app-pub-3328090379611973/1867376040"
+  }
+ }
 }

@@ -1,0 +1,288 @@
+=== Language: Spanish (Latin America) (es-419) ===
+App name: Cantador de Bingo
+Short description: Canta los números del bingo en voz alta: 75 o 90 bolas, modo automático.
+Full description:
+Convierte tu teléfono en el cantador del bingo. Saca los números al azar, los lee en voz alta y lleva el tablero.
+
+• Partidas de 75 bolas (B-I-N-G-O) y de 90 bolas
+• Lee cada número en voz alta
+• Canta a mano o deja que cante solo cada 3, 5, 8, 10 o 15 segundos
+• Bola grande con el número actual y los últimos cinco al lado
+• Tablero completo con los números cantados iluminados, para comprobar un cartón
+• La partida se guarda si sales de la app
+
+Para partidas en familia, en la escuela o en el club con cartones de papel. En la app no hay dinero, premios ni apuestas. La voz usa la síntesis de voz del teléfono.
+
+Hecho por SUIT: una app, una tarea, bien hecha.
+
+=== Language: Portuguese (Brazil) (pt-BR) ===
+App name: Cantador de Bingo
+Short description: Canta os números do bingo em voz alta: 75 ou 90 bolas, modo automático.
+Full description:
+Transforme seu celular no cantador do bingo. Ele sorteia os números, lê em voz alta e mantém o painel.
+
+• Jogos de 75 bolas (B-I-N-G-O) e de 90 bolas
+• Lê cada número em voz alta
+• Cante manualmente ou deixe cantar sozinho a cada 3, 5, 8, 10 ou 15 segundos
+• Bola grande com o número atual e os cinco últimos ao lado
+• Painel completo com os números cantados acesos, para conferir uma cartela
+• O jogo fica salvo se você sair do app
+
+Para jogos em família, na escola ou no clube com cartelas de papel. No app não há dinheiro, prêmios nem apostas. A voz usa a conversão de texto em fala do celular.
+
+Feito pela SUIT: um app, uma tarefa, bem feita.
+
+=== Language: German (de-DE) ===
+App name: Bingo-Ausrufer
+Short description: Sagt Bingozahlen laut an: 75 oder 90 Kugeln, Automatik, komplette Tafel.
+Full description:
+Mach dein Handy zum Ausrufer für den Bingoabend. Die App zieht die Zahlen zufällig, sagt sie laut an und führt die Tafel.
+
+• Spiele mit 75 Kugeln (B-I-N-G-O) und mit 90 Kugeln
+• Sagt jede Zahl laut an
+• Von Hand ziehen oder automatisch alle 3, 5, 8, 10 oder 15 Sekunden
+• Große Kugel für die aktuelle Zahl, daneben die letzten fünf
+• Komplette Tafel mit den gezogenen Zahlen, zum Prüfen eines Gewinnscheins
+• Das Spiel bleibt gespeichert, wenn du die App verlässt
+
+Für Spiele in Familie, Schule oder Verein mit Papierkarten. In der App gibt es kein Geld, keine Preise und kein Glücksspiel. Die Stimme nutzt die Sprachausgabe des Handys.
+
+Von SUIT: eine App, eine Aufgabe, gut gemacht.
+
+=== Language: Russian (ru-RU) ===
+App name: Бинго: ведущий
+Short description: Называет номера бинго вслух: 75 или 90 шаров, автовызов, полное табло.
+Full description:
+Превратите телефон в ведущего бинго. Приложение случайно выбирает номера, называет их вслух и ведёт табло.
+
+• Игры на 75 шаров (B-I-N-G-O) и на 90 шаров
+• Называет каждый номер вслух
+• Вызывайте вручную или автоматически каждые 3, 5, 8, 10 или 15 секунд
+• Крупный шар с текущим номером и пять последних рядом
+• Полное табло с названными номерами для проверки карточки
+• Игра сохраняется, если выйти из приложения
+
+Для игр в семье, школе или клубе с бумажными карточками. В приложении нет денег, призов и азартных игр. Голос использует синтез речи телефона.
+
+Сделано SUIT: одно приложение — одна задача.
+
+=== Language: Hebrew (iw-IL) ===
+App name: כרוז בינגו
+Short description: מכריז על מספרי בינגו בקול: 75 או 90 כדורים, הכרזה אוטומטית ולוח מלא.
+Full description:
+הופכים את הטלפון לכרוז של ערב הבינגו. האפליקציה מגרילה מספרים, מקריאה אותם בקול ושומרת את הלוח.
+
+• משחקים של 75 כדורים (B-I-N-G-O) ושל 90 כדורים
+• מקריאה כל מספר בקול
+• הכרזה ידנית או אוטומטית כל 3, 5, 8, 10 או 15 שניות
+• כדור גדול עם המספר הנוכחי וחמשת האחרונים לצידו
+• לוח מלא עם המספרים שהוכרזו, לבדיקת כרטיס זוכה
+• המשחק נשמר אם יוצאים מהאפליקציה
+
+למשחקים במשפחה, בבית הספר או במועדון עם כרטיסי נייר. באפליקציה אין כסף, אין פרסים ואין הימורים. הקול משתמש בהקראת הטקסט של הטלפון.
+
+נוצר על ידי SUIT: אפליקציה אחת, משימה אחת, עשויה היטב.
+
+=== Language: Italian (it-IT) ===
+App name: Chiamata Bingo
+Short description: Chiama i numeri del bingo ad alta voce: 75 o 90 palline, modalità automatica.
+Full description:
+Trasforma il telefono nel banditore della serata bingo. Estrae i numeri a caso, li legge ad alta voce e tiene il tabellone.
+
+• Partite a 75 palline (B-I-N-G-O) e a 90 palline
+• Legge ogni numero ad alta voce
+• Chiama a mano oppure in automatico ogni 3, 5, 8, 10 o 15 secondi
+• Pallina grande con il numero attuale e gli ultimi cinque accanto
+• Tabellone completo con i numeri chiamati accesi, per controllare una cartella
+• La partita resta salvata se esci dall'app
+
+Per partite in famiglia, a scuola o al circolo con cartelle di carta. Nell'app non ci sono soldi, premi né scommesse. La voce usa la sintesi vocale del telefono.
+
+Creata da SUIT: un'app, un compito, fatto bene.
+
+=== Language: Turkish (tr-TR) ===
+App name: Tombala Çekici
+Short description: Tombala sayılarını sesli okur: 75 veya 90 top, otomatik çekiliş, tam tablo.
+Full description:
+Telefonunuzu tombala gecesinin çekicisine dönüştürün. Sayıları rastgele çeker, sesli okur ve tabloyu tutar.
+
+• 75 toplu (B-I-N-G-O) ve 90 toplu oyunlar
+• Her sayıyı sesli okur
+• Elle çekin ya da 3, 5, 8, 10 veya 15 saniyede bir kendisi çeksin
+• Güncel sayı için büyük top, yanında son beş sayı
+• Çekilen sayıların yandığı tam tablo, kazanan kartı kontrol için
+• Uygulamadan çıkarsanız oyun kaydedilir
+
+Aile, okul ve kulüp oyunlarında kâğıt kartlarla kullanmak içindir. Uygulamada para, ödül veya kumar yoktur. Ses, telefonun metin okuma özelliğini kullanır.
+
+SUIT tarafından: tek uygulama, tek iş, iyi yapılmış.
+
+=== Language: Indonesian (id) ===
+App name: Pemanggil Bingo
+Short description: Memanggil angka bingo dengan suara: 75 atau 90 bola, otomatis, papan lengkap.
+Full description:
+Jadikan ponsel Anda pemanggil angka di malam bingo. Aplikasi mengundi angka secara acak, membacakannya, dan mencatat di papan.
+
+• Permainan 75 bola (B-I-N-G-O) dan 90 bola
+• Membacakan setiap angka dengan suara
+• Panggil manual atau otomatis tiap 3, 5, 8, 10, atau 15 detik
+• Bola besar untuk angka saat ini, dengan lima angka terakhir di sampingnya
+• Papan lengkap dengan angka yang sudah dipanggil, untuk memeriksa kartu pemenang
+• Permainan tersimpan jika Anda keluar dari aplikasi
+
+Untuk permainan keluarga, sekolah, atau komunitas dengan kartu kertas. Tidak ada uang, hadiah, atau judi di dalam aplikasi. Suara memakai fitur text-to-speech ponsel.
+
+Dibuat oleh SUIT: satu aplikasi, satu tugas, dikerjakan dengan baik.
+
+=== Language: Arabic (ar) ===
+App name: منادي البنغو
+Short description: ينادي أرقام البنغو بصوت عالٍ: 75 أو 90 كرة، نداء تلقائي ولوحة كاملة.
+Full description:
+حوّل هاتفك إلى منادي ليلة البنغو. يسحب التطبيق الأرقام عشوائيًا ويقرؤها بصوت عالٍ ويحفظ اللوحة.
+
+• ألعاب 75 كرة (B-I-N-G-O) و90 كرة
+• يقرأ كل رقم بصوت عالٍ
+• نادِ يدويًا أو دعه ينادي تلقائيًا كل 3 أو 5 أو 8 أو 10 أو 15 ثانية
+• كرة كبيرة للرقم الحالي وبجانبها آخر خمسة أرقام
+• لوحة كاملة تضيء الأرقام التي نودي بها، للتحقق من البطاقة الفائزة
+• تُحفظ اللعبة إذا خرجت من التطبيق
+
+لألعاب العائلة والمدرسة والنادي ببطاقات ورقية. لا يوجد في التطبيق مال ولا جوائز ولا مقامرة. يستخدم الصوت خاصية تحويل النص إلى كلام في هاتفك.
+
+من SUIT: تطبيق واحد، مهمة واحدة، بإتقان.
+
+=== Language: Japanese (ja-JP) ===
+App name: ビンゴ 読み上げ
+Short description: ビンゴの番号を読み上げ。75球・90球、自動モード、番号ボード付き。
+Full description:
+スマホがビンゴ大会の司会になります。番号をランダムに引いて読み上げ、ボードに記録します。
+
+• 75球（B-I-N-G-O）と90球のゲームに対応
+• すべての番号を音声で読み上げ
+• 手動、または3・5・8・10・15秒ごとの自動で進行
+• 現在の番号を大きなボールで表示、直前の5個も横に表示
+• 出た番号が光るボードで、ビンゴの確認も簡単
+• アプリを閉じてもゲームを保存
+
+家族、学校、サークルなどで紙のカードを使って遊ぶためのアプリです。アプリ内にお金、賞品、ギャンブルの要素はありません。音声は端末の読み上げ機能を使います。
+
+SUIT製：ひとつのアプリに、ひとつの機能。
+
+=== Language: Korean (ko-KR) ===
+App name: 빙고 번호 추첨기
+Short description: 빙고 번호를 소리 내어 불러 줍니다. 75개·90개 공, 자동 추첨, 전체 보드.
+Full description:
+휴대폰이 빙고 모임의 진행자가 됩니다. 번호를 무작위로 뽑아 소리 내어 읽고 보드에 표시합니다.
+
+• 75볼(B-I-N-G-O)과 90볼 게임 지원
+• 모든 번호를 음성으로 읽어 줍니다
+• 직접 뽑거나 3, 5, 8, 10, 15초마다 자동으로 추첨
+• 현재 번호는 큰 공으로, 최근 5개 번호는 옆에 표시
+• 나온 번호가 켜지는 전체 보드로 당첨 카드를 확인
+• 앱을 나가도 게임이 저장됩니다
+
+가족, 학교, 동호회에서 종이 카드로 즐기는 게임용입니다. 앱에는 돈, 상품, 도박 요소가 없습니다. 음성은 휴대폰의 텍스트 음성 변환을 사용합니다.
+
+SUIT 제작: 앱 하나, 기능 하나, 제대로.
+
+=== Language: Polish (pl-PL) ===
+App name: Bingo: losowanie liczb
+Short description: Czyta liczby bingo na głos: 75 lub 90 kul, tryb automatyczny, pełna tablica.
+Full description:
+Zamień telefon w prowadzącego wieczór bingo. Aplikacja losuje liczby, czyta je na głos i prowadzi tablicę.
+
+• Gry na 75 kul (B-I-N-G-O) i na 90 kul
+• Czyta każdą liczbę na głos
+• Losuj ręcznie albo automatycznie co 3, 5, 8, 10 lub 15 sekund
+• Duża kula z bieżącą liczbą i pięć ostatnich obok
+• Pełna tablica z podświetlonymi liczbami, do sprawdzenia zwycięskiej karty
+• Gra zapisuje się po wyjściu z aplikacji
+
+Do gier rodzinnych, szkolnych i klubowych z papierowymi kartami. W aplikacji nie ma pieniędzy, nagród ani hazardu. Głos korzysta z syntezatora mowy telefonu.
+
+Od SUIT: jedna aplikacja, jedno zadanie, dobrze zrobione.
+
+=== Language: Dutch (nl-NL) ===
+App name: Bingo-omroeper
+Short description: Roept bingonummers hardop om: 75 of 90 ballen, automatisch, volledig bord.
+Full description:
+Maak van je telefoon de omroeper van de bingoavond. De app trekt de nummers willekeurig, leest ze hardop voor en houdt het bord bij.
+
+• Spellen met 75 ballen (B-I-N-G-O) en met 90 ballen
+• Leest elk nummer hardop voor
+• Zelf trekken, of automatisch elke 3, 5, 8, 10 of 15 seconden
+• Grote bal voor het huidige nummer, met de laatste vijf ernaast
+• Volledig bord met de getrokken nummers, om een winnende kaart te controleren
+• Het spel wordt bewaard als je de app verlaat
+
+Voor spellen thuis, op school of bij de vereniging met papieren kaarten. In de app zit geen geld, geen prijzen en geen gokken. De stem gebruikt de tekst-naar-spraak van je telefoon.
+
+Gemaakt door SUIT: één app, één taak, goed gedaan.
+
+=== Language: Romanian (ro) ===
+App name: Crainic de Bingo
+Short description: Strigă numerele de bingo cu voce tare: 75 sau 90 de bile, mod automat.
+Full description:
+Transformă telefonul în crainicul serii de bingo. Aplicația extrage numerele la întâmplare, le citește cu voce tare și ține tabla.
+
+• Jocuri cu 75 de bile (B-I-N-G-O) și cu 90 de bile
+• Citește fiecare număr cu voce tare
+• Extrage manual sau automat la 3, 5, 8, 10 sau 15 secunde
+• Bilă mare pentru numărul curent, cu ultimele cinci alături
+• Tablă completă cu numerele strigate, pentru verificarea unui bilet câștigător
+• Jocul se salvează dacă ieși din aplicație
+
+Pentru jocuri în familie, la școală sau la club, cu bilete de hârtie. În aplicație nu există bani, premii sau jocuri de noroc. Vocea folosește funcția de citire a textului din telefon.
+
+Creat de SUIT: o aplicație, o sarcină, bine făcută.
+
+=== Language: Thai (th) ===
+App name: เครื่องขานเลขบิงโก
+Short description: ขานเลขบิงโกออกเสียง: 75 หรือ 90 ลูก ขานอัตโนมัติ มีกระดานครบทุกเลข
+Full description:
+เปลี่ยนมือถือให้เป็นคนขานเลขในวงบิงโก แอปสุ่มเลข อ่านออกเสียง และบันทึกบนกระดานให้
+
+• เล่นได้ทั้งแบบ 75 ลูก (B-I-N-G-O) และ 90 ลูก
+• อ่านทุกเลขออกเสียง
+• กดขานเอง หรือให้ขานอัตโนมัติทุก 3, 5, 8, 10 หรือ 15 วินาที
+• ลูกบอลใหญ่แสดงเลขปัจจุบัน พร้อมห้าเลขล่าสุดด้านข้าง
+• กระดานครบทุกเลขที่ไฮไลต์เลขที่ขานแล้ว ใช้ตรวจบัตรที่บิงโก
+• บันทึกเกมไว้เมื่อออกจากแอป
+
+สำหรับเล่นในครอบครัว โรงเรียน หรือชมรมด้วยบัตรกระดาษ ในแอปไม่มีเงิน ของรางวัล หรือการพนัน เสียงใช้ระบบอ่านออกเสียงของมือถือ
+
+สร้างโดย SUIT: หนึ่งแอป หนึ่งหน้าที่ ทำได้ดี
+
+=== Language: Ukrainian (uk) ===
+App name: Бінго: ведучий
+Short description: Називає номери бінго вголос: 75 або 90 куль, автовиклик, повне табло.
+Full description:
+Перетворіть телефон на ведучого бінго. Застосунок випадково обирає номери, називає їх уголос і веде табло.
+
+• Ігри на 75 куль (B-I-N-G-O) і на 90 куль
+• Називає кожен номер уголос
+• Викликайте вручну або автоматично кожні 3, 5, 8, 10 чи 15 секунд
+• Велика куля з поточним номером і п'ять останніх поруч
+• Повне табло з названими номерами для перевірки картки
+• Гра зберігається, якщо вийти із застосунку
+
+Для ігор у родині, школі чи клубі з паперовими картками. У застосунку немає грошей, призів та азартних ігор. Голос використовує синтез мовлення телефона.
+
+Створено SUIT: один застосунок — одне завдання.
+
+=== Language: Vietnamese (vi) ===
+App name: Gọi số Bingo
+Short description: Đọc to số bingo: 75 hoặc 90 bóng, tự động gọi, bảng số đầy đủ.
+Full description:
+Biến điện thoại thành người gọi số cho buổi chơi bingo. Ứng dụng rút số ngẫu nhiên, đọc to và ghi lên bảng.
+
+• Chơi kiểu 75 bóng (B-I-N-G-O) và 90 bóng
+• Đọc to từng số
+• Gọi bằng tay hoặc tự động mỗi 3, 5, 8, 10 hay 15 giây
+• Quả bóng lớn hiện số vừa gọi, năm số gần nhất ở bên cạnh
+• Bảng đầy đủ làm sáng các số đã gọi, để kiểm tra vé trúng
+• Ván chơi được lưu nếu bạn thoát ứng dụng
+
+Dành cho các buổi chơi trong gia đình, trường học, câu lạc bộ với vé giấy. Ứng dụng không có tiền, giải thưởng hay cờ bạc. Giọng đọc dùng tính năng chuyển văn bản thành giọng nói của điện thoại.
+
+Do SUIT phát triển: một ứng dụng, một việc, làm thật tốt.

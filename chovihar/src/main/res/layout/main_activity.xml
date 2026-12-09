@@ -24,7 +24,7 @@
             <Button
                 android:id="@+id/city"
                 android:layout_width="match_parent"
-                android:layout_height="54dp"
+                android:layout_height="50dp"
                 android:textAllCaps="false"
                 android:textSize="19sp" />
 
@@ -39,7 +39,7 @@
                     android:id="@+id/prev"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="56dp"
-                    android:layout_height="48dp"
+                    android:layout_height="42dp"
                     android:text="◀"
                     android:textSize="18sp" />
 
@@ -56,7 +56,7 @@
                     android:id="@+id/nextDay"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="56dp"
-                    android:layout_height="48dp"
+                    android:layout_height="42dp"
                     android:text="▶"
                     android:textSize="18sp" />
             </LinearLayout>

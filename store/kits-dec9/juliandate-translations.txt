@@ -1,0 +1,288 @@
+=== Language: Spanish (Latin America) (es-419) ===
+App name: Fecha juliana de hoy
+Short description: Hoy en formato juliano (YYDDD) de un vistazo. Convierte fechas. Widget.
+Full description:
+Fecha juliana de hoy muestra la fecha juliana al abrir la app: el formato YYDDD de cinco cifras que usan el ejército, la administración y la industria alimentaria, el YYYYDDD de siete cifras y el día del año.
+
+• La fecha juliana de hoy en grande: YYDDD, YYYYDDD y DDD
+• Toca un número para copiarlo
+• Día del año, días que quedan y número de semana
+• Convierte una fecha del calendario en fecha juliana y al revés
+• Widget para la pantalla de inicio que cambia a medianoche
+• Funciona sin conexión
+
+Aquí «fecha juliana» es la fecha ordinal (año más número de día), como la que aparece en envases de alimentos y etiquetas de envío. Tiene en cuenta los años bisiestos.
+
+Hecho por SUIT: una app, una tarea, bien hecha.
+
+=== Language: Portuguese (Brazil) (pt-BR) ===
+App name: Data juliana de hoje
+Short description: A data juliana de hoje (YYDDD) num relance. Converta datas. Widget.
+Full description:
+Data juliana de hoje mostra a data juliana assim que você abre o app: o formato YYDDD de cinco dígitos usado por militares, órgãos públicos e pela indústria de alimentos, o YYYYDDD de sete dígitos e o dia do ano.
+
+• A data juliana de hoje em letras grandes: YYDDD, YYYYDDD e DDD
+• Toque em um número para copiar
+• Dia do ano, dias restantes e número da semana
+• Converta uma data do calendário em data juliana e vice-versa
+• Widget para a tela inicial que muda à meia-noite
+• Funciona offline
+
+Aqui «data juliana» é a data ordinal (ano mais número do dia), como a impressa em embalagens de alimentos e etiquetas de envio. Anos bissextos são considerados.
+
+Feito pela SUIT: um app, uma tarefa, bem feita.
+
+=== Language: German (de-DE) ===
+App name: Julianisches Datum heute
+Short description: Das heutige julianische Datum (YYDDD) auf einen Blick. Mit Umrechner und Widget.
+Full description:
+Julianisches Datum heute zeigt beim Öffnen sofort das julianische Datum: das fünfstellige YYDDD, das Militär, Behörden und Lebensmittelhersteller verwenden, das siebenstellige YYYYDDD und den Tag des Jahres.
+
+• Das heutige julianische Datum in großer Schrift: YYDDD, YYYYDDD und DDD
+• Zum Kopieren auf eine Zahl tippen
+• Tag des Jahres, verbleibende Tage und Kalenderwoche
+• Kalenderdatum in julianisches Datum umrechnen und zurück
+• Widget für den Startbildschirm, das um Mitternacht wechselt
+• Funktioniert offline
+
+Mit „julianischem Datum“ ist hier das Ordinaldatum gemeint (Jahr plus Tagesnummer), wie es auf Lebensmittelverpackungen und Versandetiketten steht. Schaltjahre werden berücksichtigt.
+
+Von SUIT: eine App, eine Aufgabe, gut gemacht.
+
+=== Language: Russian (ru-RU) ===
+App name: Юлианская дата сегодня
+Short description: Сегодняшняя юлианская дата (YYDDD) с первого взгляда. Конвертер и виджет.
+Full description:
+Приложение сразу показывает сегодняшнюю юлианскую дату: пятизначный формат YYDDD, который используют военные, госучреждения и производители продуктов, семизначный YYYYDDD и номер дня в году.
+
+• Сегодняшняя юлианская дата крупно: YYDDD, YYYYDDD и DDD
+• Нажмите на число, чтобы скопировать
+• День года, сколько дней осталось и номер недели
+• Перевод календарной даты в юлианскую и обратно
+• Виджет на главный экран, который меняется в полночь
+• Работает без интернета
+
+Здесь «юлианская дата» означает порядковую дату (год и номер дня), как на упаковках продуктов и транспортных этикетках. Високосные годы учитываются.
+
+Сделано SUIT: одно приложение — одна задача.
+
+=== Language: Hebrew (iw-IL) ===
+App name: תאריך יוליאני היום
+Short description: התאריך היוליאני של היום (YYDDD) במבט אחד. המרה לשני הכיוונים. ווידג'ט.
+Full description:
+האפליקציה מציגה את התאריך היוליאני של היום מיד כשפותחים אותה: הפורמט YYDDD בן חמש הספרות שבשימוש בצבא, במשרדי ממשלה ובתעשיית המזון, הפורמט YYYYDDD בן שבע הספרות ומספר היום בשנה.
+
+• התאריך היוליאני של היום באותיות גדולות: YYDDD,‏ YYYYDDD ו-DDD
+• נוגעים במספר כדי להעתיק אותו
+• היום בשנה, כמה ימים נותרו ומספר השבוע
+• המרה מתאריך רגיל לתאריך יוליאני ובחזרה
+• ווידג'ט למסך הבית שמתחלף בחצות
+• עובדת בלי אינטרנט
+
+"תאריך יוליאני" כאן הוא תאריך סידורי (שנה ומספר היום), כמו זה שמודפס על אריזות מזון ותוויות משלוח. שנים מעוברות נלקחות בחשבון.
+
+נוצר על ידי SUIT: אפליקציה אחת, משימה אחת, עשויה היטב.
+
+=== Language: Italian (it-IT) ===
+App name: Data giuliana di oggi
+Short description: La data giuliana di oggi (YYDDD) a colpo d'occhio. Convertitore e widget.
+Full description:
+Data giuliana di oggi mostra subito la data giuliana: il formato YYDDD a cinque cifre usato da forze armate, uffici pubblici e industria alimentare, il formato YYYYDDD a sette cifre e il giorno dell'anno.
+
+• La data giuliana di oggi in grande: YYDDD, YYYYDDD e DDD
+• Tocca un numero per copiarlo
+• Giorno dell'anno, giorni rimasti e numero della settimana
+• Converti una data del calendario in data giuliana e viceversa
+• Widget per la schermata Home che cambia a mezzanotte
+• Funziona offline
+
+Qui «data giuliana» indica la data ordinale (anno più numero del giorno), come quella stampata sulle confezioni alimentari e sulle etichette di spedizione. Gli anni bisestili sono gestiti.
+
+Creata da SUIT: un'app, un compito, fatto bene.
+
+=== Language: Turkish (tr-TR) ===
+App name: Bugünün Jülyen Tarihi
+Short description: Bugünün Jülyen tarihi (YYDDD) tek bakışta. Tarih dönüştürücü ve widget.
+Full description:
+Uygulamayı açar açmaz bugünün Jülyen tarihini görürsünüz: ordu, resmî kurumlar ve gıda üreticilerinin kullandığı beş haneli YYDDD, yedi haneli YYYYDDD ve yılın günü.
+
+• Bugünün Jülyen tarihi büyük yazıyla: YYDDD, YYYYDDD ve DDD
+• Kopyalamak için bir sayıya dokunun
+• Yılın günü, kalan gün sayısı ve hafta numarası
+• Takvim tarihini Jülyen tarihine ve tersine dönüştürün
+• Gece yarısı değişen ana ekran widget'ı
+• İnternetsiz çalışır
+
+Burada «Jülyen tarihi», gıda ambalajlarında ve kargo etiketlerinde görülen sıra tarihidir (yıl ve gün numarası). Artık yıllar hesaba katılır.
+
+SUIT tarafından: tek uygulama, tek iş, iyi yapılmış.
+
+=== Language: Indonesian (id) ===
+App name: Tanggal Julian Hari Ini
+Short description: Tanggal Julian hari ini (YYDDD) sekilas. Konversi dua arah. Widget.
+Full description:
+Tanggal Julian Hari Ini langsung menampilkan tanggal Julian saat dibuka: format YYDDD lima digit yang dipakai militer, kantor pemerintah, dan industri makanan, format YYYYDDD tujuh digit, dan hari ke berapa dalam tahun ini.
+
+• Tanggal Julian hari ini dengan huruf besar: YYDDD, YYYYDDD, dan DDD
+• Ketuk angka untuk menyalinnya
+• Hari ke berapa, sisa hari, dan nomor minggu
+• Ubah tanggal kalender ke tanggal Julian dan sebaliknya
+• Widget layar utama yang berganti tepat tengah malam
+• Bisa dipakai offline
+
+Di sini «tanggal Julian» berarti tanggal ordinal (tahun plus nomor hari), seperti yang tercetak pada kemasan makanan dan label pengiriman. Tahun kabisat diperhitungkan.
+
+Dibuat oleh SUIT: satu aplikasi, satu tugas, dikerjakan dengan baik.
+
+=== Language: Arabic (ar) ===
+App name: التاريخ اليولياني اليوم
+Short description: التاريخ اليولياني لليوم (YYDDD) بنظرة واحدة. تحويل في الاتجاهين وأداة.
+Full description:
+يعرض التطبيق التاريخ اليولياني لليوم فور فتحه: صيغة YYDDD من خمسة أرقام المستخدمة في الجيش والدوائر الحكومية وصناعة الأغذية، وصيغة YYYYDDD من سبعة أرقام، ورقم اليوم في السنة.
+
+• التاريخ اليولياني لليوم بخط كبير: YYDDD وYYYYDDD وDDD
+• اضغط على رقم لنسخه
+• رقم اليوم في السنة والأيام المتبقية ورقم الأسبوع
+• حوّل تاريخ التقويم إلى تاريخ يولياني وبالعكس
+• أداة للشاشة الرئيسية تتغير عند منتصف الليل
+• يعمل بدون إنترنت
+
+المقصود هنا بـ«التاريخ اليولياني» هو التاريخ الترتيبي (السنة مع رقم اليوم) كما يُطبع على عبوات الأغذية وملصقات الشحن. تُحسب السنوات الكبيسة.
+
+من SUIT: تطبيق واحد، مهمة واحدة، بإتقان.
+
+=== Language: Japanese (ja-JP) ===
+App name: 今日のユリウス日付
+Short description: 今日のユリウス日付（YYDDD）がひと目でわかる。日付変換とウィジェット付き。
+Full description:
+アプリを開くとすぐに今日のユリウス日付を表示します。軍・官公庁・食品業界で使われる5桁のYYDDD、7桁のYYYYDDD、年間通算日に対応。
+
+• 今日のユリウス日付を大きく表示: YYDDD、YYYYDDD、DDD
+• 数字をタップしてコピー
+• 年間通算日、残り日数、週番号
+• カレンダーの日付とユリウス日付を相互に変換
+• 午前0時に切り替わるホーム画面ウィジェット
+• オフラインで動作
+
+ここでの「ユリウス日付」は、食品パッケージや出荷ラベルに印字される年と通算日の表記（年間通算日）のことです。うるう年にも対応しています。
+
+SUIT製：ひとつのアプリに、ひとつの機能。
+
+=== Language: Korean (ko-KR) ===
+App name: 오늘의 율리우스 날짜
+Short description: 오늘의 율리우스 날짜(YYDDD)를 한눈에. 날짜 변환과 위젯 제공.
+Full description:
+앱을 열면 바로 오늘의 율리우스 날짜가 보입니다. 군, 관공서, 식품 업계에서 쓰는 5자리 YYDDD, 7자리 YYYYDDD, 그리고 연중 일수를 보여 줍니다.
+
+• 오늘의 율리우스 날짜를 크게 표시: YYDDD, YYYYDDD, DDD
+• 숫자를 탭하면 복사
+• 연중 일수, 남은 일수, 주차
+• 달력 날짜와 율리우스 날짜를 서로 변환
+• 자정에 바뀌는 홈 화면 위젯
+• 오프라인 사용 가능
+
+여기서 ‘율리우스 날짜’는 식품 포장이나 배송 라벨에 인쇄되는 연도와 일 번호(연중 일수) 표기를 뜻합니다. 윤년도 처리합니다.
+
+SUIT 제작: 앱 하나, 기능 하나, 제대로.
+
+=== Language: Polish (pl-PL) ===
+App name: Data juliańska dziś
+Short description: Dzisiejsza data juliańska (YYDDD) od razu. Przelicznik dat i widżet.
+Full description:
+Aplikacja od razu pokazuje dzisiejszą datę juliańską: pięciocyfrowy format YYDDD używany w wojsku, urzędach i przemyśle spożywczym, siedmiocyfrowy YYYYDDD oraz dzień roku.
+
+• Dzisiejsza data juliańska dużą czcionką: YYDDD, YYYYDDD i DDD
+• Dotknij liczby, aby ją skopiować
+• Dzień roku, liczba dni do końca roku i numer tygodnia
+• Przeliczanie daty kalendarzowej na juliańską i odwrotnie
+• Widżet na ekran główny, który zmienia się o północy
+• Działa offline
+
+„Data juliańska” oznacza tu datę porządkową (rok i numer dnia), taką jak na opakowaniach żywności i etykietach wysyłkowych. Lata przestępne są uwzględniane.
+
+Od SUIT: jedna aplikacja, jedno zadanie, dobrze zrobione.
+
+=== Language: Dutch (nl-NL) ===
+App name: Juliaanse datum vandaag
+Short description: De Juliaanse datum van vandaag (YYDDD) in één oogopslag. Omrekenen en widget.
+Full description:
+Juliaanse datum vandaag toont meteen de Juliaanse datum: de vijfcijferige YYDDD die leger, overheid en voedingsindustrie gebruiken, de zevencijferige YYYYDDD en de dag van het jaar.
+
+• De Juliaanse datum van vandaag in grote cijfers: YYDDD, YYYYDDD en DDD
+• Tik op een getal om het te kopiëren
+• Dag van het jaar, resterende dagen en weeknummer
+• Kalenderdatum omrekenen naar Juliaanse datum en terug
+• Widget voor het startscherm die om middernacht verspringt
+• Werkt offline
+
+Met ‘Juliaanse datum’ wordt hier de ordinale datum bedoeld (jaar plus dagnummer), zoals op voedselverpakkingen en verzendlabels. Schrikkeljaren worden meegerekend.
+
+Gemaakt door SUIT: één app, één taak, goed gedaan.
+
+=== Language: Romanian (ro) ===
+App name: Data iuliană de azi
+Short description: Data iuliană de azi (YYDDD) dintr-o privire. Conversie în ambele sensuri.
+Full description:
+Aplicația arată imediat data iuliană de azi: formatul YYDDD din cinci cifre folosit de armată, instituții publice și industria alimentară, formatul YYYYDDD din șapte cifre și ziua din an.
+
+• Data iuliană de azi cu cifre mari: YYDDD, YYYYDDD și DDD
+• Atinge un număr pentru a-l copia
+• Ziua din an, zilele rămase și numărul săptămânii
+• Convertește o dată din calendar în dată iuliană și invers
+• Widget pentru ecranul de pornire care se schimbă la miezul nopții
+• Funcționează offline
+
+Aici „data iuliană” înseamnă data ordinală (anul plus numărul zilei), ca aceea tipărită pe ambalajele alimentare și pe etichetele de expediere. Anii bisecți sunt luați în calcul.
+
+Creat de SUIT: o aplicație, o sarcină, bine făcută.
+
+=== Language: Thai (th) ===
+App name: วันที่จูเลียนวันนี้
+Short description: วันที่จูเลียนของวันนี้ (YYDDD) ดูได้ทันที แปลงวันที่ได้สองทาง มีวิดเจ็ต
+Full description:
+เปิดแอปแล้วเห็นวันที่จูเลียนของวันนี้ทันที ทั้งรูปแบบ YYDDD ห้าหลักที่ใช้ในกองทัพ หน่วยงานรัฐ และอุตสาหกรรมอาหาร รูปแบบ YYYYDDD เจ็ดหลัก และลำดับวันของปี
+
+• วันที่จูเลียนของวันนี้ตัวใหญ่: YYDDD, YYYYDDD และ DDD
+• แตะตัวเลขเพื่อคัดลอก
+• ลำดับวันของปี จำนวนวันที่เหลือ และเลขสัปดาห์
+• แปลงวันที่ปฏิทินเป็นวันที่จูเลียนและแปลงกลับ
+• วิดเจ็ตหน้าจอหลักที่เปลี่ยนตอนเที่ยงคืน
+• ใช้งานแบบออฟไลน์ได้
+
+“วันที่จูเลียน” ในที่นี้หมายถึงวันที่แบบลำดับ (ปีกับเลขลำดับวัน) แบบที่พิมพ์บนบรรจุภัณฑ์อาหารและฉลากขนส่ง รองรับปีอธิกสุรทิน
+
+สร้างโดย SUIT: หนึ่งแอป หนึ่งหน้าที่ ทำได้ดี
+
+=== Language: Ukrainian (uk) ===
+App name: Юліанська дата сьогодні
+Short description: Сьогоднішня юліанська дата (YYDDD) з першого погляду. Конвертер і віджет.
+Full description:
+Застосунок одразу показує сьогоднішню юліанську дату: п'ятизначний формат YYDDD, яким користуються військові, держустанови та виробники продуктів, семизначний YYYYDDD і номер дня в році.
+
+• Сьогоднішня юліанська дата великим шрифтом: YYDDD, YYYYDDD і DDD
+• Торкніться числа, щоб скопіювати
+• День року, скільки днів залишилося і номер тижня
+• Переведення календарної дати в юліанську і навпаки
+• Віджет на головний екран, що змінюється опівночі
+• Працює без інтернету
+
+Тут «юліанська дата» означає порядкову дату (рік і номер дня), як на упаковках продуктів і транспортних етикетках. Високосні роки враховано.
+
+Створено SUIT: один застосунок — одне завдання.
+
+=== Language: Vietnamese (vi) ===
+App name: Ngày Julian hôm nay
+Short description: Ngày Julian hôm nay (YYDDD) trong nháy mắt. Chuyển đổi hai chiều. Có widget.
+Full description:
+Mở ứng dụng là thấy ngay ngày Julian hôm nay: dạng YYDDD năm chữ số dùng trong quân đội, cơ quan nhà nước và ngành thực phẩm, dạng YYYYDDD bảy chữ số và số thứ tự ngày trong năm.
+
+• Ngày Julian hôm nay cỡ chữ lớn: YYDDD, YYYYDDD và DDD
+• Chạm vào một số để sao chép
+• Ngày thứ mấy trong năm, số ngày còn lại và số tuần
+• Đổi ngày dương lịch sang ngày Julian và ngược lại
+• Widget màn hình chính tự đổi lúc nửa đêm
+• Dùng được khi không có mạng
+
+Ở đây “ngày Julian” là ngày thứ tự (năm cộng số thứ tự ngày), như in trên bao bì thực phẩm và nhãn vận chuyển. Có tính năm nhuận.
+
+Do SUIT phát triển: một ứng dụng, một việc, làm thật tốt.

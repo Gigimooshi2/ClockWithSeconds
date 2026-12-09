@@ -96,6 +96,8 @@ public class MainActivity extends AppCompatActivity {
         findViewById(R.id.newGame).setOnClickListener(v -> confirmIfPlaying(this::reset));
 
         show();
+        final View scroll = findViewById(R.id.scroll);
+        scroll.getViewTreeObserver().addOnGlobalLayoutListener(this::fitKeys);
         adView = findViewById(R.id.adView);
         AdsConsent.start(this, adView, null);
     }
@@ -128,6 +130,31 @@ public class MainActivity extends AppCompatActivity {
             }
             box.addView(line, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
         }
+    }
+
+    private int keyHeight;
+
+    /** Sizes the keys so the whole score pad fits on the screen without scrolling. */
+    private void fitKeys() {
+        android.view.ViewGroup scroll = findViewById(R.id.scroll);
+        LinearLayout keys = findViewById(R.id.keys);
+        View content = scroll.getChildAt(0);
+        int avail = scroll.getHeight();
+        if (avail == 0 || content.getHeight() == 0) return;
+        int other = content.getHeight() - keys.getHeight();
+        int h = Math.max(dp(34), Math.min(dp(58), (avail - other) / 5));
+        if (h == keyHeight) return;
+        keyHeight = h;
+        for (int r = 0; r < keys.getChildCount(); r++) {
+            LinearLayout line = (LinearLayout) keys.getChildAt(r);
+            for (int c = 0; c < line.getChildCount(); c++) {
+                View b = line.getChildAt(c);
+                b.getLayoutParams().height = h;
+                b.setMinimumHeight(0);
+                if (b instanceof Button) ((Button) b).setMinHeight(0);
+            }
+        }
+        keys.requestLayout();
     }
 
     private int dp(int v) { return Math.round(v * getResources().getDisplayMetrics().density); }
@@ -226,6 +253,7 @@ public class MainActivity extends AppCompatActivity {
             ((TextView) p.findViewById(R.id.name)).setText(names[i]);
             TextView s = p.findViewById(R.id.score);
             s.setText(String.valueOf(score[i]));
+            s.setTextSize(players == 3 ? 42 : 56);
             s.setTextColor(BoardView.COLORS[i]);
             ((TextView) p.findViewById(R.id.games)).setText(getString(R.string.games, wins[i]));
             GradientDrawable bg = new GradientDrawable();

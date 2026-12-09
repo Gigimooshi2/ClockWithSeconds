@@ -4,4 +4,5 @@
     <color name="colorAccent">#E64A19</color>
     <color name="good">#2E7D32</color>
     <color name="warn">#C62828</color>
+    <color name="status">#00695C</color>
 </resources>
