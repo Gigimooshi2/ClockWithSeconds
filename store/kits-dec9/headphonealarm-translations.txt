@@ -5,6 +5,7 @@ Full description:
 Te despierta sin despertar a los demás. La alarma suena solo en tus auriculares con cable o Bluetooth, no en el altavoz del teléfono. Ideal para habitaciones compartidas, siestas en el tren, bibliotecas y turnos de noche.
 
 • Suena solo en los auriculares
+• Varias alarmas, cada una con su hora
 • Si te quitas los auriculares mientras suena, el sonido se detiene en lugar de pasar al altavoz
 • Elige qué pasa si no hay auriculares conectados: solo vibrar o sonar por el altavoz
 • Empieza suave y sube de volumen
@@ -22,6 +23,7 @@ Full description:
 Acorda você sem acordar os outros. O alarme toca só nos seus fones com fio ou Bluetooth, não no alto-falante do celular. Ideal para quartos compartilhados, cochilos no trem, bibliotecas e turnos da noite.
 
 • Toca só nos fones
+• Vários alarmes, cada um com seu horário
 • Se os fones saírem enquanto toca, o som para em vez de passar para o alto-falante
 • Escolha o que acontece sem fones conectados: só vibrar ou tocar no alto-falante
 • Começa baixo e vai aumentando
@@ -39,6 +41,7 @@ Full description:
 Weckt dich, ohne den Raum zu wecken. Der Wecker ist nur in deinen Kabel- oder Bluetooth-Kopfhörern zu hören, nicht über den Lautsprecher. Für geteilte Schlafzimmer, Nickerchen im Zug, Bibliotheken und Nachtschichten.
 
 • Klingelt nur im Kopfhörer
+• Mehrere Wecker, jeder mit eigener Uhrzeit
 • Wenn die Kopfhörer beim Klingeln getrennt werden, stoppt der Ton, statt auf den Lautsprecher zu springen
 • Wähle, was ohne Kopfhörer passiert: nur vibrieren oder über den Lautsprecher klingeln
 • Beginnt leise und wird lauter
@@ -56,6 +59,7 @@ Full description:
 Разбудит вас и никого больше. Будильник звучит только в проводных или Bluetooth-наушниках, а не через динамик. Для общих спален и общежитий, сна в поезде, библиотек и ночных смен.
 
 • Звучит только в наушниках
+• Несколько будильников, у каждого своё время
 • Если наушники отключить во время сигнала, звук сразу остановится и не перейдёт на динамик
 • Выберите, что делать без наушников: только вибрация или звонок через динамик
 • Начинает тихо и постепенно становится громче
@@ -73,6 +77,7 @@ Full description:
 מעיר אותך בלי להעיר את כל החדר. הצלצול נשמע רק באוזניות החוטיות או באוזניות ה-Bluetooth, ולא ברמקול של הטלפון. מתאים לחדרי שינה משותפים, לתנומה ברכבת, לספרייה ולמשמרות לילה.
 
 • מצלצל רק באוזניות
+• כמה שעונים מעוררים, לכל אחד שעה משלו
 • אם האוזניות מתנתקות בזמן הצלצול, הצליל נעצר מיד ולא עובר לרמקול
 • בוחרים מה קורה כשאין אוזניות מחוברות: רטט בלבד או צלצול ברמקול
 • מתחיל בשקט ומתגבר בהדרגה
@@ -90,6 +95,7 @@ Full description:
 Ti sveglia senza svegliare la stanza. La sveglia suona solo nelle cuffie con filo o Bluetooth, non dall'altoparlante. Per camere condivise, pisolini in treno, biblioteche e turni di notte.
 
 • Suona solo in cuffia
+• Più sveglie, ognuna con il suo orario
 • Se le cuffie si scollegano mentre suona, il suono si ferma subito invece di passare all'altoparlante
 • Scegli cosa succede senza cuffie: solo vibrazione o suono dall'altoparlante
 • Parte piano e aumenta di volume
@@ -107,6 +113,7 @@ Full description:
 Odayı uyandırmadan sizi uyandırır. Alarm yalnızca kablolu veya Bluetooth kulaklığınızda çalar, telefonun hoparlöründe çalmaz. Ortak yatak odaları, trende şekerleme, kütüphane ve gece vardiyaları için.
 
 • Yalnızca kulaklıkta çalar
+• Birden fazla alarm, her biri kendi saatiyle
 • Çalarken kulaklık çıkarsa ses hoparlöre geçmek yerine hemen durur
 • Kulaklık bağlı değilse ne olacağını seçin: yalnızca titreşim veya hoparlörden çalma
 • Kısık başlar, giderek yükselir
@@ -124,6 +131,7 @@ Full description:
 Membangunkan Anda tanpa membangunkan seisi kamar. Alarm hanya terdengar di headphone kabel atau Bluetooth, bukan di speaker ponsel. Cocok untuk kamar bersama, tidur sebentar di kereta, perpustakaan, dan shift malam.
 
 • Hanya berbunyi di headphone
+• Beberapa alarm, masing-masing dengan waktunya sendiri
 • Jika headphone terlepas saat berbunyi, suara langsung berhenti dan tidak pindah ke speaker
 • Pilih yang terjadi saat tidak ada headphone: getar saja atau bunyi lewat speaker
 • Mulai pelan lalu makin keras
@@ -141,6 +149,7 @@ Full description:
 يوقظك دون أن يوقظ من في الغرفة. يُسمع المنبّه في سماعاتك السلكية أو البلوتوث فقط، لا من مكبّر صوت الهاتف. مناسب لغرف النوم المشتركة، والقيلولة في القطار، والمكتبات، والمناوبات الليلية.
 
 • يرنّ في السماعات فقط
+• عدة منبّهات، لكل منبّه وقته الخاص
 • إذا انفصلت السماعات أثناء الرنين يتوقف الصوت فورًا ولا ينتقل إلى مكبّر الصوت
 • اختر ما يحدث عند عدم وجود سماعات: اهتزاز فقط أو الرنين من مكبّر الصوت
 • يبدأ بهدوء ثم يرتفع تدريجيًا
@@ -158,6 +167,7 @@ Full description:
 周りを起こさずに自分だけ起きられます。アラームは有線またはBluetoothのヘッドホンからだけ鳴り、本体スピーカーからは鳴りません。相部屋、電車での仮眠、図書館、夜勤に。
 
 • ヘッドホンからだけ鳴ります
+• 複数のアラームを設定でき、それぞれに時刻を指定
 • 鳴っている途中でヘッドホンが外れると、スピーカーに切り替わらずすぐに音が止まります
 • ヘッドホン未接続のときの動作を選択：バイブのみ、またはスピーカーで鳴らす
 • 小さな音から始まり、だんだん大きくなります
@@ -175,6 +185,7 @@ Full description:
 주변을 깨우지 않고 나만 깨워 줍니다. 알람은 유선 또는 블루투스 헤드폰에서만 울리고 휴대폰 스피커에서는 울리지 않습니다. 함께 쓰는 침실, 기차에서의 쪽잠, 도서관, 야간 근무에 좋습니다.
 
 • 헤드폰에서만 울립니다
+• 알람을 여러 개 설정하고 각각 시간을 지정
 • 울리는 중에 헤드폰이 빠지면 스피커로 넘어가지 않고 바로 멈춥니다
 • 헤드폰이 없을 때 동작 선택: 진동만 또는 스피커로 울리기
 • 작게 시작해 점점 커집니다
@@ -192,6 +203,7 @@ Full description:
 Budzi ciebie, a nie cały pokój. Budzik słychać tylko w słuchawkach przewodowych lub Bluetooth, nie z głośnika telefonu. Do wspólnych sypialni, drzemek w pociągu, bibliotek i nocnych zmian.
 
 • Dzwoni tylko w słuchawkach
+• Kilka budzików, każdy z własną godziną
 • Jeśli słuchawki rozłączą się w trakcie dzwonienia, dźwięk od razu milknie zamiast przejść na głośnik
 • Wybierz, co ma się dziać bez słuchawek: tylko wibracje albo dzwonek przez głośnik
 • Zaczyna cicho i stopniowo się rozkręca
@@ -209,6 +221,7 @@ Full description:
 Maakt jou wakker zonder de kamer te wekken. De wekker klinkt alleen in je bedrade of bluetooth-koptelefoon, niet via de speaker. Voor gedeelde slaapkamers, dutjes in de trein, bibliotheken en nachtdiensten.
 
 • Gaat alleen af in de koptelefoon
+• Meerdere wekkers, elk met een eigen tijd
 • Raakt de koptelefoon los terwijl de wekker afgaat, dan stopt het geluid meteen in plaats van naar de speaker te springen
 • Kies wat er gebeurt zonder koptelefoon: alleen trillen of afgaan via de speaker
 • Begint zacht en wordt luider
@@ -226,6 +239,7 @@ Full description:
 Te trezește fără să trezească toată camera. Alarma se aude doar în căștile cu fir sau Bluetooth, nu în difuzorul telefonului. Pentru dormitoare comune, ațipit în tren, biblioteci și ture de noapte.
 
 • Sună doar în căști
+• Mai multe alarme, fiecare cu ora ei
 • Dacă se deconectează căștile în timp ce sună, sunetul se oprește imediat în loc să treacă pe difuzor
 • Alegi ce se întâmplă fără căști: doar vibrație sau sunet în difuzor
 • Începe încet și crește treptat
@@ -243,6 +257,7 @@ Full description:
 ปลุกคุณโดยไม่ปลุกคนทั้งห้อง เสียงปลุกดังในหูฟังแบบมีสายหรือบลูทูธเท่านั้น ไม่ดังออกลำโพงมือถือ เหมาะกับห้องนอนรวม งีบบนรถไฟ ห้องสมุด และกะกลางคืน
 
 • ดังในหูฟังเท่านั้น
+• ตั้งปลุกได้หลายรายการ แต่ละรายการมีเวลาของตัวเอง
 • ถ้าหูฟังหลุดระหว่างปลุก เสียงจะหยุดทันที ไม่เด้งไปออกลำโพง
 • เลือกได้ว่าถ้าไม่มีหูฟังจะสั่นอย่างเดียวหรือดังออกลำโพง
 • เริ่มเบาแล้วค่อย ๆ ดังขึ้น
@@ -260,6 +275,7 @@ Full description:
 Розбудить вас і нікого більше. Будильник звучить лише в дротових або Bluetooth-навушниках, а не через динамік. Для спільних спалень і гуртожитків, сну в поїзді, бібліотек і нічних змін.
 
 • Звучить лише в навушниках
+• Кілька будильників, у кожного свій час
 • Якщо навушники від'єднати під час сигналу, звук одразу зупиниться й не перейде на динамік
 • Виберіть, що робити без навушників: лише вібрація або дзвінок через динамік
 • Починає тихо й поступово гучнішає
@@ -277,6 +293,7 @@ Full description:
 Đánh thức bạn mà không làm cả phòng thức giấc. Báo thức chỉ phát trong tai nghe có dây hoặc Bluetooth, không phát ra loa điện thoại. Phù hợp với phòng ngủ chung, chợp mắt trên tàu, thư viện và ca đêm.
 
 • Chỉ kêu trong tai nghe
+• Nhiều báo thức, mỗi báo thức một giờ riêng
 • Nếu tai nghe bị ngắt khi đang kêu, âm thanh dừng ngay thay vì chuyển sang loa
 • Chọn cách xử lý khi không có tai nghe: chỉ rung hoặc kêu qua loa
 • Bắt đầu nhỏ rồi to dần

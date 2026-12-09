@@ -46,6 +46,7 @@ Made for shared bedrooms and dorms, naps on the train or bus, libraries and nigh
 
 FEATURES
 • Rings in the headphones only
+• As many alarms as you need, each with its own time
 • If the headphones come off while it rings, the sound stops at once instead of jumping to the speaker
 • Choose what happens when no headphones are connected: vibrate only, or ring on the speaker
 • Starts quietly and gets louder, and you set how loud it gets
@@ -78,6 +79,14 @@ HA = {
 'uk': ("Будильник, що звучить лише в навушниках. Для спільних кімнат і поїздів.", F("Розбудить вас і нікого більше. Будильник звучить лише в дротових або Bluetooth-навушниках, а не через динамік. Для спільних спалень і гуртожитків, сну в поїзді, бібліотек і нічних змін.", ["Звучить лише в навушниках", "Якщо навушники від'єднати під час сигналу, звук одразу зупиниться й не перейде на динамік", "Виберіть, що робити без навушників: лише вібрація або дзвінок через динамік", "Починає тихо й поступово гучнішає", "Відкласти на 5 хвилин або зупинити; один раз або щодня", "Кнопка перевірки, щоб почути сигнал заздалегідь"], "Тримайте навушники підключеними й зарядженими. Якщо будильник запізнюється, дозвольте застосунку працювати у фоні в налаштуваннях батареї.")),
 'vi': ("Báo thức chỉ kêu trong tai nghe. Dành cho phòng ở chung và trên tàu xe.", F("Đánh thức bạn mà không làm cả phòng thức giấc. Báo thức chỉ phát trong tai nghe có dây hoặc Bluetooth, không phát ra loa điện thoại. Phù hợp với phòng ngủ chung, chợp mắt trên tàu, thư viện và ca đêm.", ["Chỉ kêu trong tai nghe", "Nếu tai nghe bị ngắt khi đang kêu, âm thanh dừng ngay thay vì chuyển sang loa", "Chọn cách xử lý khi không có tai nghe: chỉ rung hoặc kêu qua loa", "Bắt đầu nhỏ rồi to dần", "Báo lại sau 5 phút hoặc dừng; một lần hoặc hằng ngày", "Nút thử để nghe trước khi dùng thật"], "Hãy giữ tai nghe luôn kết nối và đủ pin. Nếu báo thức bị trễ, hãy cho phép ứng dụng chạy nền trong cài đặt pin.")),
 }
+# Version 1.1: several alarms. One more bullet after the first one, in every language.
+MULTI = {'es':"Varias alarmas, cada una con su hora",'pt':"Vários alarmes, cada um com seu horário",'de':"Mehrere Wecker, jeder mit eigener Uhrzeit",'ru':"Несколько будильников, у каждого своё время",'iw':"כמה שעונים מעוררים, לכל אחד שעה משלו",'it':"Più sveglie, ognuna con il suo orario",'tr':"Birden fazla alarm, her biri kendi saatiyle",'in':"Beberapa alarm, masing-masing dengan waktunya sendiri",'ar':"عدة منبّهات، لكل منبّه وقته الخاص",'ja':"複数のアラームを設定でき、それぞれに時刻を指定",'ko':"알람을 여러 개 설정하고 각각 시간을 지정",'pl':"Kilka budzików, każdy z własną godziną",'nl':"Meerdere wekkers, elk met een eigen tijd",'ro':"Mai multe alarme, fiecare cu ora ei",'th':"ตั้งปลุกได้หลายรายการ แต่ละรายการมีเวลาของตัวเอง",'uk':"Кілька будильників, у кожного свій час",'vi':"Nhiều báo thức, mỗi báo thức một giờ riêng"}
+def _multi(full, line):
+    parts = full.split('\n')
+    i = next(k for k, x in enumerate(parts) if x.startswith('• '))
+    return '\n'.join(parts[:i + 1] + ['• ' + line] + parts[i + 1:])
+HA = {l: (sh, _multi(fu, MULTI[l])) for l, (sh, fu) in HA.items()}
+
 if __name__ == '__main__':
     build('bingocaller', BINGO_EN, BINGO, bingocaller_ui)
     build('headphonealarm', HA_EN, HA, headphonealarm_ui)

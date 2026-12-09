@@ -84,5 +84,22 @@
    "headphonealarm": "Tools"
   },
   "notes": "Headphone Alarm: declared alarm clock for full-screen intent (opted in to pre-grant review) and USE_EXACT_ALARM. Release 1 (1.0) for all five, 178 countries."
+ },
+ "status_2026-12-09d": {
+  "live": [
+   "Headphone Alarm 1.0",
+   "Julian Date Today",
+   "Cribbage Board",
+   "Chovihar and Navkarsi Time",
+   "Pooja Bell",
+   "Camera2 API Level Checker",
+   "Tola Gram Converter"
+  ],
+  "in_review": [
+   "Headphone Alarm 1.1 (several alarms, new listing line and screenshots)",
+   "Bingo Caller",
+   "Medical ID",
+   "Widevine Checker"
+  ]
  }
 }
