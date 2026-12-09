@@ -20,15 +20,21 @@
   "widevine": "4974395332104978904",
   "tolagram": "4976214181326977169",
   "camera2": "4975359925959607877",
-  "poojabell": "4975382499322555385"
+  "poojabell": "4975382499322555385",
+  "medicalid": "4973880392326453890",
+  "headphonealarm": "4973526484886554529",
+  "juliandate": "4974711771597528212",
+  "cribbage": "4972283345376307766",
+  "chovihar": "4976215861655669933",
+  "bingocaller": "4973321602095259140"
  },
  "status_2026-12-01": "13 new apps drafted: forms, listing, graphics, store settings, 178 countries, production release with AAB (minSdk 24). Only the IARC content rating is left for each, plus Send for review.",
- "medicalid_note": "2026-12-02: Play weekly limit for creating new apps reached; create Medical ID (com.suit.medicalid, package was available) next week.",
  "admob_2026-12-07": {
   "widevine": "~1302974698 /3737566348",
   "tolagram": "~5980586308 /2041341294",
   "camera2": "~5789014617 /6911679546",
   "poojabell": "~5382975450 /5446554635"
  },
- "status_2026-12-09": "widevine, tolagram, camera2, poojabell: created on Play, full setup done (declarations, IARC, data safety, listing + translations, 178 countries, production release 1.0) and sent for review. Categories: Tools, except poojabell = Lifestyle."
+ "status_2026-12-09": "widevine, tolagram, camera2, poojabell: created on Play, full setup done (declarations, IARC, data safety, listing + translations, 178 countries, production release 1.0) and sent for review. Categories: Tools, except poojabell = Lifestyle.",
+ "status_2026-12-09b": "medicalid: full setup done and sent for review (category Medical; health declaration = Emergency and first aid services). Play entries reserved, no setup yet, apps not built: headphonealarm (com.suit.headphonealarm), juliandate (com.suit.juliandatetoday), cribbage (com.suit.cribbageboard), chovihar (com.suit.choviharnavkarsitime), bingocaller (com.suit.bingocaller). Ten apps created on Dec 9 without hitting the weekly limit. camera2 and tolagram went live the same day."
 }
