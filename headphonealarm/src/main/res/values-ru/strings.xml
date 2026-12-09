@@ -18,5 +18,8 @@
     <string name="channel">Будильник</string>
     <string name="tip">Будильник звучит как медиа, поэтому слышен только в наушниках. Держите их подключёнными и заряженными и не смахивайте это приложение.</string>
     <string name="exact_note">Будильники и напоминания отключены для этого приложения, поэтому будильник может сработать с опозданием. Нажмите, чтобы разрешить.</string>
+    <string name="add_alarm">Добавить будильник</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_confirm">Удалить этот будильник?</string>
     <string name="privacy_settings">Настройки конфиденциальности</string>
 </resources>

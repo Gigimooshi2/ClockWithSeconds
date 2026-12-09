@@ -18,5 +18,8 @@
     <string name="channel">Wekker</string>
     <string name="tip">De wekker speelt af als media en klinkt daardoor alleen in je koptelefoon. Houd die verbonden en opgeladen en veeg deze app niet weg.</string>
     <string name="exact_note">Wekkers en herinneringen staan uit voor deze app, dus de wekker kan te laat afgaan. Tik om dit toe te staan.</string>
+    <string name="add_alarm">Wekker toevoegen</string>
+    <string name="delete">Verwijderen</string>
+    <string name="delete_confirm">Deze wekker verwijderen?</string>
     <string name="privacy_settings">Privacyinstellingen</string>
 </resources>

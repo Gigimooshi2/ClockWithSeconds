@@ -52,6 +52,8 @@ public class RingService extends Service {
     private PowerManager.WakeLock wakeLock;
     private int savedVolume = -1;
     private boolean onHeadphones;
+    /** The alarm that is ringing now. */
+    private int alarmId = -1;
     private float fade;
 
     private final AudioManager.OnAudioFocusChangeListener focus = change -> { };
@@ -79,7 +81,15 @@ public class RingService extends Service {
     public int onStartCommand(Intent intent, int flags, int startId) {
         String action = intent == null ? null : intent.getAction();
         if (ACTION_RING.equals(action)) {
-            if (ringing) startForegroundCompat(); else ring();
+            int id = intent.getIntExtra(Alarms.EXTRA_ID, -1);
+            if (ringing) {
+                // A second alarm came due while one is ringing: the ring that is playing counts for both.
+                startForegroundCompat();
+                if (id != alarmId) Alarms.afterRing(this, id, false);
+            } else {
+                alarmId = id;
+                ring();
+            }
         } else {
             finish(ACTION_SNOOZE.equals(action));
         }
@@ -199,7 +209,7 @@ public class RingService extends Service {
                 audio.abandonAudioFocus(focus);
             }
             if (wakeLock != null && wakeLock.isHeld()) wakeLock.release();
-            Alarms.afterRing(this, snooze);
+            Alarms.afterRing(this, alarmId, snooze);
             sendBroadcast(new Intent(ACTION_DONE).setPackage(getPackageName()));
         }
         stopForegroundCompat();

@@ -18,5 +18,8 @@
     <string name="channel">Alarm</string>
     <string name="tip">Alarm medya sesi olarak çalar, bu yüzden yalnızca kulaklığınızdan duyulur. Kulaklığı bağlı ve şarjlı tutun, bu uygulamayı kaydırarak kapatmayın.</string>
     <string name="exact_note">Bu uygulama için alarmlar ve hatırlatıcılar kapalı, bu yüzden alarm geç çalabilir. İzin vermek için dokunun.</string>
+    <string name="add_alarm">Alarm ekle</string>
+    <string name="delete">Sil</string>
+    <string name="delete_confirm">Bu alarm silinsin mi?</string>
     <string name="privacy_settings">Gizlilik ayarları</string>
 </resources>

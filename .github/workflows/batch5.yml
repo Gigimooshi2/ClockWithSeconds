@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["juliandate/**", "cribbage/**", "bingocaller/**", "chovihar/**", "headphonealarm/**", "scripts/emu-test5.sh", ".github/workflows/batch5.yml"]
+    paths: ["juliandate/**", "cribbage/**", "bingocaller/**", "chovihar/**", ".github/workflows/batch5.yml"]
 jobs:
   bundles:
     runs-on: ubuntu-latest

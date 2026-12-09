@@ -18,5 +18,8 @@
     <string name="channel">Alarm</string>
     <string name="tip">Alarm diputar sebagai media, jadi hanya terdengar di headphone. Pastikan headphone tetap terhubung dan terisi daya, dan jangan geser tutup aplikasi ini.</string>
     <string name="exact_note">Alarm dan pengingat dinonaktifkan untuk aplikasi ini, jadi alarm bisa terlambat berbunyi. Ketuk untuk mengizinkan.</string>
+    <string name="add_alarm">Tambah alarm</string>
+    <string name="delete">Hapus</string>
+    <string name="delete_confirm">Hapus alarm ini?</string>
     <string name="privacy_settings">Setelan privasi</string>
 </resources>

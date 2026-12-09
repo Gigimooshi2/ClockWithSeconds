@@ -18,5 +18,8 @@
     <string name="channel">Alarmă</string>
     <string name="tip">Alarma este redată ca media, așa că se aude doar în căști. Ține-le conectate și încărcate și nu închide aplicația glisând-o.</string>
     <string name="exact_note">Alarmele și mementourile sunt dezactivate pentru această aplicație, așa că alarma poate suna târziu. Atinge pentru a permite.</string>
+    <string name="add_alarm">Adaugă alarmă</string>
+    <string name="delete">Șterge</string>
+    <string name="delete_confirm">Ștergi această alarmă?</string>
     <string name="privacy_settings">Setări de confidențialitate</string>
 </resources>

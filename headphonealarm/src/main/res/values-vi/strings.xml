@@ -18,5 +18,8 @@
     <string name="channel">Báo thức</string>
     <string name="tip">Báo thức phát dưới dạng âm thanh đa phương tiện nên chỉ nghe được trong tai nghe. Hãy giữ tai nghe luôn kết nối và đủ pin, và đừng vuốt tắt ứng dụng này.</string>
     <string name="exact_note">Báo thức và lời nhắc đang tắt cho ứng dụng này nên báo thức có thể kêu trễ. Chạm để cho phép.</string>
+    <string name="add_alarm">Thêm báo thức</string>
+    <string name="delete">Xóa</string>
+    <string name="delete_confirm">Xóa báo thức này?</string>
     <string name="privacy_settings">Cài đặt quyền riêng tư</string>
 </resources>

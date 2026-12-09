@@ -18,5 +18,8 @@
     <string name="channel">Budzik</string>
     <string name="tip">Budzik gra jako multimedia, więc słychać go tylko w słuchawkach. Trzymaj je podłączone i naładowane i nie zamykaj tej aplikacji przesunięciem.</string>
     <string name="exact_note">Alarmy i przypomnienia są wyłączone dla tej aplikacji, więc budzik może zadzwonić z opóźnieniem. Dotknij, aby zezwolić.</string>
+    <string name="add_alarm">Dodaj budzik</string>
+    <string name="delete">Usuń</string>
+    <string name="delete_confirm">Usunąć ten budzik?</string>
     <string name="privacy_settings">Ustawienia prywatności</string>
 </resources>

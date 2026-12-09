@@ -18,5 +18,8 @@
     <string name="channel">שעון מעורר</string>
     <string name="tip">הצלצול מתנגן כמדיה, ולכן נשמע רק באוזניות. כדאי להשאיר אותן מחוברות וטעונות, ולא לסגור את האפליקציה בהחלקה.</string>
     <string name="exact_note">\"התראות ותזכורות\" כבויות לאפליקציה הזו, ולכן השעון עלול לצלצל באיחור. נוגעים כדי לאפשר.</string>
+    <string name="add_alarm">הוספת שעון מעורר</string>
+    <string name="delete">מחיקה</string>
+    <string name="delete_confirm">למחוק את השעון המעורר הזה?</string>
     <string name="privacy_settings">הגדרות פרטיות</string>
 </resources>

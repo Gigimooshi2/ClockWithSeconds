@@ -14,7 +14,8 @@ public class AlarmReceiver extends BroadcastReceiver {
     @Override
     public void onReceive(Context context, Intent intent) {
         if (ACTION_RING.equals(intent.getAction())) {
-            ContextCompat.startForegroundService(context, new Intent(context, RingService.class).setAction(RingService.ACTION_RING));
+            ContextCompat.startForegroundService(context, new Intent(context, RingService.class).setAction(RingService.ACTION_RING)
+                    .putExtra(Alarms.EXTRA_ID, intent.getIntExtra(Alarms.EXTRA_ID, -1)));
         }
     }
 }

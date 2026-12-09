@@ -18,5 +18,8 @@
     <string name="channel">นาฬิกาปลุก</string>
     <string name="tip">เสียงปลุกเล่นเป็นเสียงสื่อ จึงดังในหูฟังเท่านั้น เชื่อมต่อหูฟังและชาร์จไว้เสมอ และอย่าปัดปิดแอปนี้</string>
     <string name="exact_note">การปลุกและการช่วยเตือนถูกปิดสำหรับแอปนี้ เสียงปลุกจึงอาจดังช้า แตะเพื่ออนุญาต</string>
+    <string name="add_alarm">เพิ่มนาฬิกาปลุก</string>
+    <string name="delete">ลบ</string>
+    <string name="delete_confirm">ลบนาฬิกาปลุกนี้ไหม</string>
     <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
 </resources>

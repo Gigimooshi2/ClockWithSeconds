@@ -1,0 +1,78 @@
+name: Headphone Alarm
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["headphonealarm/**", "scripts/emu-test5.sh", ".github/workflows/headphonealarm.yml"]
+jobs:
+  bundles:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.14.3" }
+      - run: gradle :headphonealarm:assembleDebug
+      - run: gradle :headphonealarm:bundleRelease
+      - name: Print the unsigned bundles into the log (base64)
+        run: |
+          for m in headphonealarm; do
+            f=$(ls $m/build/outputs/bundle/release/*.aab | head -1)
+            echo "=====BEGIN $m.aab $(sha256sum "$f" | cut -d' ' -f1)"
+            base64 "$f"
+            echo "=====END $m.aab"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: batch5-unsigned
+          path: |
+            juliandate/build/outputs/bundle/release/*.aab
+            cribbage/build/outputs/bundle/release/*.aab
+            bingocaller/build/outputs/bundle/release/*.aab
+            chovihar/build/outputs/bundle/release/*.aab
+            headphonealarm/build/outputs/bundle/release/*.aab
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { api: 24, target: google_apis }
+          - { api: 34, target: google_apis }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.14.3" }
+      - run: gradle :headphonealarm:assembleDebug
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: ${{ matrix.target }}
+          arch: x86_64
+          profile: pixel_2
+          disable-animations: false
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          script: ONLY=headphonealarm bash scripts/emu-test5.sh
+      - name: Print the screenshots into the log (base64)
+        if: always()
+        run: |
+          for f in shots/*.png; do
+            [ -f "$f" ] || continue
+            echo "=====BEGIN api${{ matrix.api }}_$(basename "$f") $(sha256sum "$f" | cut -d' ' -f1)"
+            base64 "$f"
+            echo "=====END api${{ matrix.api }}_$(basename "$f")"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shots-batch5-api${{ matrix.api }}
+          path: shots/

@@ -18,5 +18,8 @@
     <string name="channel">Wecker</string>
     <string name="tip">Der Wecker wird als Medienton abgespielt und ist deshalb nur im Kopfhörer zu hören. Lass die Kopfhörer verbunden und geladen und wische diese App nicht weg.</string>
     <string name="exact_note">„Wecker und Erinnerungen“ ist für diese App ausgeschaltet, daher kann der Wecker zu spät klingeln. Zum Erlauben tippen.</string>
+    <string name="add_alarm">Wecker hinzufügen</string>
+    <string name="delete">Löschen</string>
+    <string name="delete_confirm">Diesen Wecker löschen?</string>
     <string name="privacy_settings">Datenschutzeinstellungen</string>
 </resources>

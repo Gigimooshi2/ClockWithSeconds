@@ -20,13 +20,16 @@ import android.os.Handler;
 import android.os.Looper;
 import android.provider.Settings;
 import android.text.format.DateFormat;
+import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.Button;
 import android.widget.CheckBox;
+import android.widget.LinearLayout;
 import android.widget.RadioGroup;
 import android.widget.SeekBar;
 import android.widget.TextView;
 
+import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.SwitchCompat;
 import androidx.core.app.ActivityCompat;
@@ -37,17 +40,20 @@ import androidx.core.view.WindowInsetsCompat;
 
 import com.google.android.gms.ads.AdView;
 
+import java.util.ArrayList;
 import java.util.Calendar;
+import java.util.List;
 
-/** One alarm that rings in the headphones only. This screen sets its time and options. */
+/** Alarms that ring in the headphones only. This screen lists them and sets the options they share. */
 public class MainActivity extends AppCompatActivity {
 
     private static final int MENU_PRIVACY = 1;
 
     private SharedPreferences prefs;
-    private TextView timeView, status, headphones, exactNote;
-    private SwitchCompat onSwitch;
-    private Button test;
+    private TextView status, headphones, exactNote;
+    private LinearLayout rows;
+    private Button test, addAlarm;
+    private List<Alarms.Alarm> alarms = new ArrayList<>();
     private AudioManager audio;
     private MediaPlayer testPlayer;
     private AdView adView;
@@ -64,7 +70,7 @@ public class MainActivity extends AppCompatActivity {
         @Override public void onAudioDevicesRemoved(AudioDeviceInfo[] removed) { stopTest(); show(); }
     };
     private final BroadcastReceiver done = new BroadcastReceiver() {
-        @Override public void onReceive(Context context, Intent intent) { show(); }
+        @Override public void onReceive(Context context, Intent intent) { reload(); }
     };
 
     @Override
@@ -81,26 +87,16 @@ public class MainActivity extends AppCompatActivity {
 
         prefs = Alarms.prefs(this);
         audio = (AudioManager) getSystemService(AUDIO_SERVICE);
-        timeView = findViewById(R.id.time);
         status = findViewById(R.id.status);
         headphones = findViewById(R.id.headphones);
         exactNote = findViewById(R.id.exactNote);
-        onSwitch = findViewById(R.id.onSwitch);
+        rows = findViewById(R.id.alarms);
+        addAlarm = findViewById(R.id.addAlarm);
         test = findViewById(R.id.test);
-        CheckBox repeat = findViewById(R.id.repeat);
         RadioGroup fallback = findViewById(R.id.fallback);
         SeekBar volume = findViewById(R.id.volume);
 
-        timeView.setOnClickListener(v -> pickTime());
-        onSwitch.setChecked(prefs.getBoolean("enabled", false));
-        onSwitch.setOnCheckedChangeListener((b, on) -> {
-            prefs.edit().putBoolean("enabled", on).putLong("snoozeAt", 0).apply();
-            if (on) askNotifications();
-            Alarms.schedule(this);
-            show();
-        });
-        repeat.setChecked(prefs.getBoolean("repeat", false));
-        repeat.setOnCheckedChangeListener((b, on) -> prefs.edit().putBoolean("repeat", on).apply());
+        addAlarm.setOnClickListener(v -> pickTime(null));
         fallback.check(prefs.getBoolean("speakerFallback", false) ? R.id.fallbackSpeaker : R.id.fallbackVibrate);
         fallback.setOnCheckedChangeListener((g, id) -> prefs.edit().putBoolean("speakerFallback", id == R.id.fallbackSpeaker).apply());
         volume.setMax(100);
@@ -126,14 +122,75 @@ public class MainActivity extends AppCompatActivity {
         AdsConsent.start(this, adView, null);
     }
 
-    private void pickTime() {
+    /** Reads the saved alarms again and redraws their rows. */
+    private void reload() {
+        alarms = Alarms.load(this);
+        rows.removeAllViews();
+        LayoutInflater inflater = LayoutInflater.from(this);
+        for (Alarms.Alarm a : alarms) {
+            View row = inflater.inflate(R.layout.alarm_row, rows, false);
+            TextView time = row.findViewById(R.id.time);
+            SwitchCompat on = row.findViewById(R.id.onSwitch);
+            CheckBox repeat = row.findViewById(R.id.repeat);
+            View delete = row.findViewById(R.id.delete);
+            Calendar t = Calendar.getInstance();
+            t.set(Calendar.HOUR_OF_DAY, a.hour);
+            t.set(Calendar.MINUTE, a.minute);
+            time.setText(DateFormat.getTimeFormat(this).format(t.getTime()));
+            time.setAlpha(a.enabled ? 1f : 0.45f);
+            time.setOnClickListener(v -> pickTime(a));
+            on.setChecked(a.enabled);
+            on.setOnCheckedChangeListener((b, checked) -> {
+                a.enabled = checked;
+                a.snoozeAt = 0;
+                time.setAlpha(checked ? 1f : 0.45f);
+                if (checked) askNotifications();
+                commit();
+                show();
+            });
+            repeat.setChecked(a.repeat);
+            repeat.setOnCheckedChangeListener((b, checked) -> {
+                a.repeat = checked;
+                Alarms.save(this, alarms);
+            });
+            delete.setVisibility(alarms.size() > 1 ? View.VISIBLE : View.GONE);
+            delete.setOnClickListener(v -> new AlertDialog.Builder(this)
+                    .setMessage(R.string.delete_confirm)
+                    .setNegativeButton(android.R.string.cancel, null)
+                    .setPositiveButton(R.string.delete, (d, w) -> {
+                        Alarms.cancel(this, a.id);
+                        alarms.remove(a);
+                        commit();
+                        reload();
+                    })
+                    .show());
+            rows.addView(row);
+        }
+        addAlarm.setVisibility(alarms.size() < Alarms.MAX ? View.VISIBLE : View.GONE);
+        show();
+    }
+
+    private void commit() {
+        Alarms.save(this, alarms);
+        Alarms.schedule(this);
+    }
+
+    /** Sets the time of an alarm, or of a new alarm when none is given. Either way it is switched on. */
+    private void pickTime(Alarms.Alarm existing) {
         new TimePickerDialog(this, (view, hour, minute) -> {
-            prefs.edit().putInt("hour", hour).putInt("minute", minute).putBoolean("enabled", true).putLong("snoozeAt", 0).apply();
-            onSwitch.setChecked(true);
+            Alarms.Alarm a = existing;
+            if (a == null) {
+                a = Alarms.create(alarms);
+                alarms.add(a);
+            }
+            a.hour = hour;
+            a.minute = minute;
+            a.enabled = true;
+            a.snoozeAt = 0;
             askNotifications();
-            Alarms.schedule(this);
-            show();
-        }, prefs.getInt("hour", 7), prefs.getInt("minute", 0), DateFormat.is24HourFormat(this)).show();
+            commit();
+            reload();
+        }, existing == null ? 7 : existing.hour, existing == null ? 0 : existing.minute, DateFormat.is24HourFormat(this)).show();
     }
 
     private void askNotifications() {
@@ -147,13 +204,8 @@ public class MainActivity extends AppCompatActivity {
         if (RingService.ringing) {
             startActivity(new Intent(this, RingActivity.class));
         }
-        Calendar t = Calendar.getInstance();
-        t.set(Calendar.HOUR_OF_DAY, prefs.getInt("hour", 7));
-        t.set(Calendar.MINUTE, prefs.getInt("minute", 0));
-        timeView.setText(DateFormat.getTimeFormat(this).format(t.getTime()));
-        boolean enabled = prefs.getBoolean("enabled", false);
-        if (onSwitch.isChecked() != enabled) onSwitch.setChecked(enabled);
-        timeView.setAlpha(enabled ? 1f : 0.45f);
+        boolean enabled = false;
+        for (Alarms.Alarm a : alarms) enabled |= a.enabled;
         long at = Alarms.nextTrigger(this);
         if (at == 0) {
             status.setText(R.string.alarm_off);
@@ -201,6 +253,7 @@ public class MainActivity extends AppCompatActivity {
         if (adView != null) adView.resume();
         if (audio != null) audio.registerAudioDeviceCallback(devices, handler);
         ContextCompat.registerReceiver(this, done, new IntentFilter(RingService.ACTION_DONE), ContextCompat.RECEIVER_NOT_EXPORTED);
+        reload();
         handler.post(tick);
     }
 

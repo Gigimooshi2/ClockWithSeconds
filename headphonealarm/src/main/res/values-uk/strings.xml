@@ -18,5 +18,8 @@
     <string name="channel">Будильник</string>
     <string name="tip">Будильник звучить як медіа, тому його чути лише в навушниках. Тримайте їх підключеними й зарядженими та не змахуйте цей застосунок.</string>
     <string name="exact_note">Будильники й нагадування вимкнено для цього застосунку, тому будильник може задзвонити із запізненням. Натисніть, щоб дозволити.</string>
+    <string name="add_alarm">Додати будильник</string>
+    <string name="delete">Видалити</string>
+    <string name="delete_confirm">Видалити цей будильник?</string>
     <string name="privacy_settings">Налаштування конфіденційності</string>
 </resources>

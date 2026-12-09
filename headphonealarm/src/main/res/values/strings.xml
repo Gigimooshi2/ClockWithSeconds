@@ -21,5 +21,8 @@
     <string name="channel">Alarm</string>
     <string name="tip">The alarm plays as media, so it sounds in your headphones only. Keep them connected and charged, and do not swipe this app away.</string>
     <string name="exact_note">Alarms and reminders are switched off for this app, so the alarm may ring late. Tap to allow.</string>
+    <string name="add_alarm">Add alarm</string>
+    <string name="delete">Delete</string>
+    <string name="delete_confirm">Delete this alarm?</string>
     <string name="privacy_settings">Privacy settings</string>
 </resources>

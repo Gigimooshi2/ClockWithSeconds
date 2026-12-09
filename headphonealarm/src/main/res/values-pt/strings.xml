@@ -18,5 +18,8 @@
     <string name="channel">Alarme</string>
     <string name="tip">O alarme toca como mídia, por isso sai só nos seus fones. Mantenha-os conectados e carregados, e não feche este app deslizando.</string>
     <string name="exact_note">Alarmes e lembretes estão desativados para este app, então o alarme pode tocar atrasado. Toque para permitir.</string>
+    <string name="add_alarm">Adicionar alarme</string>
+    <string name="delete">Excluir</string>
+    <string name="delete_confirm">Excluir este alarme?</string>
     <string name="privacy_settings">Configurações de privacidade</string>
 </resources>

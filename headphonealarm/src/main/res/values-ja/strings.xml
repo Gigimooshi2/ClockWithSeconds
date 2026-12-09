@@ -18,5 +18,8 @@
     <string name="channel">アラーム</string>
     <string name="tip">アラームはメディア音として再生されるため、ヘッドホンからだけ聞こえます。ヘッドホンは接続して充電しておき、このアプリをスワイプで終了しないでください。</string>
     <string name="exact_note">このアプリの「アラームとリマインダー」がオフのため、アラームが遅れることがあります。タップして許可してください。</string>
+    <string name="add_alarm">アラームを追加</string>
+    <string name="delete">削除</string>
+    <string name="delete_confirm">このアラームを削除しますか？</string>
     <string name="privacy_settings">プライバシー設定</string>
 </resources>

@@ -18,5 +18,8 @@
     <string name="channel">Sveglia</string>
     <string name="tip">La sveglia viene riprodotta come contenuto multimediale, quindi si sente solo in cuffia. Tieni le cuffie collegate e cariche e non chiudere questa app scorrendola via.</string>
     <string name="exact_note">Sveglie e promemoria sono disattivati per questa app, quindi la sveglia potrebbe suonare in ritardo. Tocca per consentire.</string>
+    <string name="add_alarm">Aggiungi sveglia</string>
+    <string name="delete">Elimina</string>
+    <string name="delete_confirm">Eliminare questa sveglia?</string>
     <string name="privacy_settings">Impostazioni privacy</string>
 </resources>

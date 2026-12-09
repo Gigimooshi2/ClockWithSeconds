@@ -18,5 +18,8 @@
     <string name="channel">Alarma</string>
     <string name="tip">La alarma suena como contenido multimedia, por eso solo se oye en tus auriculares. Mantenlos conectados y con batería, y no cierres esta app deslizándola.</string>
     <string name="exact_note">Las alarmas y recordatorios están desactivados para esta app, así que la alarma puede sonar tarde. Toca para permitirlos.</string>
+    <string name="add_alarm">Añadir alarma</string>
+    <string name="delete">Eliminar</string>
+    <string name="delete_confirm">¿Eliminar esta alarma?</string>
     <string name="privacy_settings">Configuración de privacidad</string>
 </resources>
