@@ -164,7 +164,10 @@ fi
 # ---------- Headphone Alarm ----------
 if want headphonealarm; then
 M=headphonealarm; P=com.suit.headphonealarm
-run_app $M $P; shot ha_0_start
+run_app $M $P
+# an emulator system app sometimes crashes at boot and its dialog covers the screen
+if adb shell dumpsys window | grep -q "Application Error"; then tap_text "Close app"; sleep 2; fi
+shot ha_0_start
 tap_id time; sleep 2; shot ha_1_picker; tap_text "OK"; sleep 2; shot ha_2_on
 # a second alarm at another time, then a third that is deleted again
 tap_text "Add alarm"; sleep 2; tap_any "9"; sleep 1; tap_any "30"; sleep 1; tap_text "OK"; sleep 2; shot ha_2b_two
@@ -173,8 +176,8 @@ tap_text "Add alarm"; sleep 2; tap_text "OK"; sleep 2; shot ha_2c_three
 tap_text "Delete"; sleep 2; shot ha_2d_confirm; tap_key "Delete"; sleep 2; shot ha_2e_deleted
 tap_id repeat; tap_id test; sleep 1; shot ha_3_test; sleep 6
 echo "  alarm set: $(adb shell dumpsys alarm | grep -c "$P")" >> $REPORT
-# ring now (the receiver is not exported, so this needs the root shell)
-adb shell am broadcast -n $P/.AlarmReceiver -a com.suit.headphonealarm.RING --ei id 1 >/dev/null 2>&1; sleep 4; shot ha_4_ringing
+# ring alarm 2 now (alarm 1 was the one deleted above; the receiver is not exported, so this needs the root shell)
+adb shell am broadcast -n $P/.AlarmReceiver -a com.suit.headphonealarm.RING --ei id 2 >/dev/null 2>&1; sleep 4; shot ha_4_ringing
 echo "  ringing service: $(adb shell dumpsys activity services $P | grep -c RingService)" >> $REPORT
 tap_id snooze; sleep 3; shot ha_5_snoozed
 echo "  after snooze, alarms: $(adb shell dumpsys alarm | grep -c "$P")" >> $REPORT
