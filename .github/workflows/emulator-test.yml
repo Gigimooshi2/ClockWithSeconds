@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    paths-ignore: ['progress/**', 'store/**']
 jobs:
   test:
     runs-on: ubuntu-latest
