@@ -8,5 +8,6 @@
     <string name="resume">Wznów</string>
     <string name="copied">Skopiowano</string>
     <string name="no_camera">Na tym urządzeniu nie znaleziono aparatu</string>
+    <string name="flashlight">Latarka</string>
     <string name="privacy_settings">Ustawienia prywatności</string>
 </resources>

@@ -24,6 +24,7 @@ import android.view.Surface;
 import android.view.TextureView;
 import android.view.View;
 import android.widget.Button;
+import android.widget.ImageButton;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -38,6 +39,9 @@ public class MainActivity extends BaseActivity implements TextureView.SurfaceTex
     private View swatch, ask;
     private TextView hex, rgb, hsl, askText;
     private Button freeze;
+    private ImageButton torch;
+    private CaptureRequest.Builder request;
+    private boolean hasFlash, torchOn;
     private CameraDevice camera;
     private CameraCaptureSession session;
     private Size size;
@@ -67,6 +71,8 @@ public class MainActivity extends BaseActivity implements TextureView.SurfaceTex
         };
         findViewById(R.id.copy).setOnClickListener(copy);
         swatch.setOnClickListener(copy);
+        torch = findViewById(R.id.torch);
+        torch.setOnClickListener(v -> setTorch(!torchOn));
         show();
         if (savedInstanceState == null && !allowed()) requestPermissions(new String[]{Manifest.permission.CAMERA}, REQ);
     }
@@ -103,6 +109,8 @@ public class MainActivity extends BaseActivity implements TextureView.SurfaceTex
                 if (facing != null && facing == CameraCharacteristics.LENS_FACING_BACK) { pick = id; break; }
             }
             if (pick == null) { noCamera(); return; }
+            Boolean flash = cm.getCameraCharacteristics(pick).get(CameraCharacteristics.FLASH_INFO_AVAILABLE);
+            hasFlash = flash != null && flash;
             StreamConfigurationMap map = cm.getCameraCharacteristics(pick).get(CameraCharacteristics.SCALER_STREAM_CONFIGURATION_MAP);
             size = new Size(640, 480);
             if (map != null && map.getOutputSizes(SurfaceTexture.class) != null) {
@@ -133,10 +141,12 @@ public class MainActivity extends BaseActivity implements TextureView.SurfaceTex
             CaptureRequest.Builder b = camera.createCaptureRequest(CameraDevice.TEMPLATE_PREVIEW);
             b.addTarget(surface);
             b.set(CaptureRequest.CONTROL_AF_MODE, CaptureRequest.CONTROL_AF_MODE_CONTINUOUS_PICTURE);
+            b.set(CaptureRequest.FLASH_MODE, CaptureRequest.FLASH_MODE_OFF);
             camera.createCaptureSession(Collections.singletonList(surface), new CameraCaptureSession.StateCallback() {
                 @Override public void onConfigured(CameraCaptureSession s) {
-                    session = s;
+                    session = s; request = b;
                     try { s.setRepeatingRequest(b.build(), null, main); } catch (Exception ignored) { }
+                    showTorch();
                 }
                 @Override public void onConfigureFailed(CameraCaptureSession s) { noCamera(); }
             }, main);
@@ -159,7 +169,30 @@ public class MainActivity extends BaseActivity implements TextureView.SurfaceTex
     private void close() {
         try { if (session != null) session.close(); } catch (Exception ignored) { }
         try { if (camera != null) camera.close(); } catch (Exception ignored) { }
-        session = null; camera = null;
+        session = null; camera = null; request = null;
+        torchOn = false;                                            // the light goes out with the camera
+        showTorch();
+    }
+
+    // ------------------------------------------------------------------ flashlight
+
+    /** Turns the camera's light on or off while the picture keeps running. */
+    private void setTorch(boolean on) {
+        if (session == null || request == null || !hasFlash) return;
+        try {
+            request.set(CaptureRequest.FLASH_MODE, on ? CaptureRequest.FLASH_MODE_TORCH : CaptureRequest.FLASH_MODE_OFF);
+            session.setRepeatingRequest(request.build(), null, main);
+            torchOn = on;
+        } catch (Exception ignored) { }
+        showTorch();
+    }
+
+    /** The button is there only when this camera has a light and the picture is running. */
+    private void showTorch() {
+        if (torch == null) return;
+        torch.setVisibility(hasFlash && session != null ? View.VISIBLE : View.GONE);
+        torch.setSelected(torchOn);
+        torch.setColorFilter(torchOn ? Color.BLACK : Color.WHITE);
     }
 
     private void noCamera() {

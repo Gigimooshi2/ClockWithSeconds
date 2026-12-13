@@ -66,6 +66,8 @@ if want colorpicker; then
 P=com.suit.colorpickerfromcamera
 run_app colorpicker $P; sleep 5; shot col_1_live; ui_texts 10
 sleep 3; ui_texts 4
+# flashlight button: only there when the camera has a flash
+tap_any "Flashlight"; sleep 2; shot col_1b_light_on; tap_any "Flashlight"; sleep 1; shot col_1c_light_off
 tap_text "Freeze"; sleep 1; shot col_2_frozen; ui_texts 8
 tap_text "Copy HEX"; sleep 1
 dark yes; sleep 3; shot col_3_dark; dark no

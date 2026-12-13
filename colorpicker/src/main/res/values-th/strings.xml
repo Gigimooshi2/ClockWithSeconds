@@ -8,5 +8,6 @@
     <string name="resume">ทำต่อ</string>
     <string name="copied">คัดลอกแล้ว</string>
     <string name="no_camera">ไม่พบกล้องในอุปกรณ์นี้</string>
+    <string name="flashlight">ไฟฉาย</string>
     <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
 </resources>

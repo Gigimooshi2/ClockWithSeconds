@@ -8,5 +8,6 @@
     <string name="resume">Fortsetzen</string>
     <string name="copied">Kopiert</string>
     <string name="no_camera">Auf diesem Gerät wurde keine Kamera gefunden</string>
+    <string name="flashlight">Taschenlampe</string>
     <string name="privacy_settings">Datenschutzeinstellungen</string>
 </resources>

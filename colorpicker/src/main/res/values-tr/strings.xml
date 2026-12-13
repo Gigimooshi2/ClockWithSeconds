@@ -8,5 +8,6 @@
     <string name="resume">Devam et</string>
     <string name="copied">Kopyalandı</string>
     <string name="no_camera">Bu cihazda kamera bulunamadı</string>
+    <string name="flashlight">El feneri</string>
     <string name="privacy_settings">Gizlilik ayarları</string>
 </resources>

@@ -8,5 +8,6 @@
     <string name="resume">Continuă</string>
     <string name="copied">Copiat</string>
     <string name="no_camera">Nu s-a găsit nicio cameră pe acest dispozitiv</string>
+    <string name="flashlight">Lanternă</string>
     <string name="privacy_settings">Setări de confidențialitate</string>
 </resources>

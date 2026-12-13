@@ -8,5 +8,6 @@
     <string name="resume">Lanjutkan</string>
     <string name="copied">Disalin</string>
     <string name="no_camera">Tidak ada kamera di perangkat ini</string>
+    <string name="flashlight">Senter</string>
     <string name="privacy_settings">Setelan privasi</string>
 </resources>
