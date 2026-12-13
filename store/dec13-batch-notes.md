@@ -17,3 +17,11 @@ Test script: scripts/emu-test6.sh (helpers in scripts/emu-lib.sh). Logs -> /tmp/
 Still to do per app: AdMob app + banner IDs into /home/claude/tr5/common.py ADS, rebuild, sign, Play Console setup, send for review.
 Privacy policy page (sites.google.com/view/suit-apps) does not yet mention weather location, compass location or camera: needs the user's OK to edit.
 Weather data safety: approximate location also for "app functionality".
+
+AdMob (pub-3328090379611973, created Dec 13): app id / banner unit
+- weathernearme 1827524195 / 8692315442
+- invisiblechar 8745779623 / 5455457212
+- redlight 3082389402 / 9456226061
+- compasscoords 1635952507 / 8819987151
+- colorpicker 5516981054 / 3376088783
+- extradim 4203899389 / 2890817713

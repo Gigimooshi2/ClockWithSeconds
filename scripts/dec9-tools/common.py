@@ -33,7 +33,11 @@ ADS = {'widevine': ('1302974698', '3737566348'), 'tolagram': ('5980586308', '204
        'camera2': ('5789014617', '6911679546'), 'poojabell': ('5382975450', '5446554635'),
        'headphonealarm': ('4426090778', '7953117298'), 'juliandate': ('7119702728', '2921437419'),
        'cribbage': ('6182025576', '1608355744'), 'chovihar': ('8239670714', '3180457712'),
-       'bingocaller': ('4868943906', '1867376040')}
+       'bingocaller': ('4868943906', '1867376040'),
+       # created 13 Dec 2026
+       'weathernearme': ('1827524195', '8692315442'), 'invisiblechar': ('8745779623', '5455457212'),
+       'redlight': ('3082389402', '9456226061'), 'compasscoords': ('1635952507', '8819987151'),
+       'colorpicker': ('5516981054', '3376088783'), 'extradim': ('4203899389', '2890817713')}
 
 def write_all(mod, keys, en, tr, base_extra):
     """en: list of English values; tr: {lang: list}; base_extra: raw XML lines for the default file."""

@@ -31,7 +31,7 @@ public class CompassView extends View {
 
     @Override
     protected void onMeasure(int wSpec, int hSpec) {
-        int w = Math.min(MeasureSpec.getSize(wSpec), Math.round(360 * getResources().getDisplayMetrics().density));
+        int w = Math.min(MeasureSpec.getSize(wSpec), Math.round(250 * getResources().getDisplayMetrics().density));
         setMeasuredDimension(MeasureSpec.getSize(wSpec), w);
     }
 

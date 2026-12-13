@@ -42,9 +42,10 @@ fi
 if want redlight; then
 P=com.suit.redlightscreen
 run_app redlight $P; shot rl_1_controls; ui_texts 6
-adb shell input tap 540 500; sleep 2; shot rl_2_full
+adb shell input tap 540 500; sleep 2; tap_text "Got it"; sleep 2; shot rl_2_full
 adb shell input tap 540 500; sleep 2
-adb shell input swipe 900 1500 300 1500 300 2>/dev/null; sleep 1; shot rl_3_changed; ui_texts 6
+adb shell input swipe 1000 1500 500 1500 300 2>/dev/null; sleep 1; shot rl_3_changed; ui_texts 6
+adb shell input tap 540 500; sleep 2; shot rl_4_deep_red
 crashcheck $P
 fi
 
@@ -55,8 +56,8 @@ adb shell cmd location set-location-enabled true >/dev/null 2>&1
 adb emu geo fix 34.7818 32.0853 >/dev/null 2>&1
 run_app compasscoords $P; adb emu geo fix 34.7818 32.0853 >/dev/null 2>&1; sleep 8; shot cp_1_start; ui_texts 12
 adb emu sensor set magnetic-field 10:30:-40 >/dev/null 2>&1; sleep 3; shot cp_2_turned; ui_texts 4
-tap_text "Copy"; sleep 1
-dark yes; sleep 2; shot cp_3_dark; dark no
+swipe_up; shot cp_3_coordinates; tap_text "Copy"; sleep 1
+dark yes; sleep 2; shot cp_4_dark; dark no
 crashcheck $P
 fi
 
@@ -67,6 +68,7 @@ run_app colorpicker $P; sleep 5; shot col_1_live; ui_texts 10
 sleep 3; ui_texts 4
 tap_text "Freeze"; sleep 1; shot col_2_frozen; ui_texts 8
 tap_text "Copy HEX"; sleep 1
+dark yes; sleep 3; shot col_3_dark; dark no
 adb logcat -d | grep -i "colorpicker\|CameraDevice" | grep -i "exception\| E " | head -8 >> $REPORT
 crashcheck $P
 fi
@@ -74,27 +76,28 @@ fi
 # ---------- Extra Dim ----------
 if want extradim; then
 P=com.suit.extradim
-wins() { adb shell dumpsys window windows | grep -c "Window{.*$P}"; }
-apk=$(ls extradim/build/outputs/apk/debug/*.apk | head -1); echo "== extradim ($P)" >> $REPORT
-adb install -r -g "$apk" >> $REPORT 2>&1; adb logcat -c
-adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 6
-shot ed_1_no_permission; ui_texts 10
-tap_text "Dim the screen"; sleep 2; shot ed_2_asks
-adb shell appops set $P SYSTEM_ALERT_WINDOW allow; adb shell am force-stop $P
-adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5
-tap_text "Dim the screen"; sleep 3; shot ed_3_on; ui_texts 6
-echo "  windows of the app while on (expect 2: screen + dark layer): $(wins)" >> $REPORT
-adb shell input keyevent 3; sleep 3; shot ed_4_home_dimmed
-adb shell am start -a android.settings.SETTINGS >/dev/null 2>&1; sleep 4; shot ed_5_settings_dimmed
+layers() { adb shell dumpsys window windows | grep "Window{" | grep "$P" | grep -vc MainActivity; }
+run_app extradim $P
+adb shell appops set $P SYSTEM_ALERT_WINDOW allow; sleep 1
+shot ed_1_off; ui_texts 6
+tap_id onSwitch; sleep 3; shot ed_2_on
+echo "  dark layers while on (expect 1): $(layers)" >> $REPORT
+adb shell input keyevent 3; sleep 3; shot ed_3_home_dimmed
+adb shell am start -a android.settings.SETTINGS >/dev/null 2>&1; sleep 4; shot ed_4_settings_dimmed
 adb shell input tap 540 900; sleep 3; echo "  after a tap under the dark layer:" >> $REPORT; ui_texts 5
 adb shell input keyevent 3; sleep 100
-echo "  dark layer still there after 100 s in the background (expect 1): $(wins)" >> $REPORT
-echo "  service alive: $(adb shell dumpsys activity services $P | grep -c DimService)" >> $REPORT
-shot ed_6_still_dimmed
+echo "  dark layers after 100 s in the background (expect 1): $(layers)" >> $REPORT
+echo "  service alive (expect 1 or more): $(adb shell dumpsys activity services $P | grep -c DimService)" >> $REPORT
+shot ed_5_still_dimmed
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 4
-tap_text "Dim the screen"; sleep 3; shot ed_7_off
-echo "  windows after switching off (expect 1): $(wins)" >> $REPORT
-adb logcat -d | grep -i "extradim" | grep -i "exception\| E \|not allowed" | head -8 >> $REPORT
+adb shell input swipe 300 590 900 590 400; sleep 2; shot ed_6_darker; ui_texts 4
+tap_id onSwitch; sleep 3; shot ed_7_off
+echo "  dark layers after switching off (expect 0): $(layers)" >> $REPORT
+adb shell appops set $P SYSTEM_ALERT_WINDOW deny; adb shell am force-stop $P
+adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 4
+tap_id onSwitch; sleep 2; shot ed_8_needs_permission; ui_texts 8
+dark yes; sleep 2; shot ed_9_dark; dark no
+adb logcat -d | grep -i "extradim" | grep -i "exception\|not allowed" | head -8 >> $REPORT
 crashcheck $P
 fi
 
