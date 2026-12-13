@@ -43,3 +43,20 @@ Play Console flow learned Dec 13 (Hebrew UI, tab viewport 1512x799):
   ONE slot's files; they attach to that slot automatically. Then "שמור כטיוטה".
 - Signed bundles ready in /home/claude/up/aab/<module>.aab (2.3 MB, from commit with real AdMob IDs).
 - Weather Near Me listing: texts, 17 translations, icon and feature graphic are in (draft). Screenshots, the rest of setup and release still to do.
+
+STATUS Dec 13 ~18:40: Weather Near Me SENT FOR REVIEW (29 changes; category Weather; contact gigimooshi2@gmail.com; 178 countries; release 1 (1.0)).
+Remaining Play setup per app (invisiblechar, extradim, compasscoords, colorpicker), in this order of pages:
+ 1. /store-listings -> click button containing "ברירת מחדל" -> default/edit: S.texts(short, full); "שמור כטיוטה"; import translations; S.lib(0) icon, S.lib(1) feature,
+    S.lib(2) screenshots (find hidden file input after each, upload); "שמור כטיוטה"; S.next(); S.radio('אני לא רוצה') (no AI labels); S.save().
+ 2. app-content pages with S.auto(): privacy-policy, ads-declaration, testing-credentials, government-apps, finance, health, ad-id-declaration,
+    target-audience-content (then S.save() once more), trader-status (S.radio('כן, סטטוס') + save).
+ 3. content rating: app-content/content-rating-overview -> click "מענה לשאלון" -> S.rate1(); S.rate2(); S.save(); S.next(); S.save().
+ 4. data safety: app-content/data-privacy-security -> click button containing "ייבוא" -> find file input -> upload data_safety.csv -> S.ds().
+ 5. store-settings: S.cat('<Hebrew category>') ; contact: click last "עריכה", click email field (900,181 in 1548x784 frame), type email, Tab, click Save (305,762).
+ 6. tracks/production: S.countries(); click "יצירת גרסה חדשה"; find AAB file input; upload /home/claude/up/aab/<mod>.aab; set textarea notes; S.next(); S.save().
+ 7. /publishing: S.send().
+Categories: invisiblechar כלים, extradim כלים, compasscoords מפות וניווט, colorpicker אומנות ועיצוב.
+Compass needs the new precise-location declaration (may show as an error at release review).
+Asked the user (18:40) for OK to add location/camera lines to the privacy policy page.
+AI-label question on listing step 2: chose "no labels" as in earlier batches; tell the user.
+Trader status: answered "yes, business status applies" (account default); tell the user.
