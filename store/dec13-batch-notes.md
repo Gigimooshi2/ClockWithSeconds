@@ -34,3 +34,12 @@ Play app IDs (created Dec 13):
 - colorpicker 4974449539497350272
 - redlight: NOT created. Play said the weekly limit for creating new apps is reached; try again next week (package com.suit.redlightscreen was shown as available).
 Create-app form now asks for the package name too. Helper JS is in localStorage key suitH on play.google.com (S.mk(name, pkg) fills and clicks Create; the page then reloads).
+
+Play Console flow learned Dec 13 (Hebrew UI, tab viewport 1512x799):
+- Store listing editor: /app/<id>/store-listings/default/edit (first time: on /store-listings click the button whose label contains "ברירת מחדל").
+  S.texts(short, full) sets the texts; click "שמור כטיוטה". Translations: click "ייבוא קובץ", find the hidden file input, file_upload translations.txt,
+  wait ~15 s, click "ייבוא 17 תרגומים".
+  Graphics: S.lib(0) icon / S.lib(1) feature / S.lib(2) phone screenshots opens the asset side panel; find its hidden file input and file_upload
+  ONE slot's files; they attach to that slot automatically. Then "שמור כטיוטה".
+- Signed bundles ready in /home/claude/up/aab/<module>.aab (2.3 MB, from commit with real AdMob IDs).
+- Weather Near Me listing: texts, 17 translations, icon and feature graphic are in (draft). Screenshots, the rest of setup and release still to do.
