@@ -1,0 +1,254 @@
+=== Language: Spanish (Latin America) (es-419) ===
+App name: Atenuación extra
+Short description: Oscurece la pantalla más que el brillo mínimo. Para leer de noche.
+Full description:
+Atenuación extra oscurece la pantalla por debajo del brillo mínimo. Útil en la cama, en el cine o en un vuelo nocturno.
+
+• Un interruptor para atenuar toda la pantalla, en todas las apps
+• Un control para elegir cuánto
+• Recuerda tu nivel
+• Sin cuenta ni configuración
+
+Para oscurecer otras apps, pide el permiso de «mostrar sobre otras apps». Solo dibuja una capa oscura transparente: no lee tu pantalla. Android 12 y posteriores limitan la capa al 80% para que los toques sigan funcionando. Abre la app para apagar la atenuación.
+
+Hecho por SUIT: una app, una tarea, bien hecha.
+
+=== Language: Portuguese (Brazil) (pt-BR) ===
+App name: Escurecer mais
+Short description: Deixa a tela mais escura que o brilho mínimo. Para ler à noite.
+Full description:
+Escurecer mais deixa a tela abaixo do brilho mínimo. Útil na cama, no cinema ou em um voo noturno.
+
+• Um botão para escurecer a tela toda, em todos os apps
+• Um controle para escolher o quanto
+• Lembra o seu nível
+• Sem conta, sem configuração
+
+Para escurecer outros apps, pede a permissão de «sobrepor a outros apps». Ele só desenha uma camada escura transparente: não lê sua tela. O Android 12 e posteriores limitam a camada a 80% para que os toques continuem funcionando. Abra o app para desligar.
+
+Feito pela SUIT: um app, uma tarefa, bem feita.
+
+=== Language: German (de-DE) ===
+App name: Extradunkel
+Short description: Macht den Bildschirm dunkler als die niedrigste Helligkeit. Zum Lesen nachts.
+Full description:
+Extradunkel macht den Bildschirm dunkler als die niedrigste Helligkeitsstufe. Praktisch im Bett, im Kino oder auf einem Nachtflug.
+
+• Ein Schalter dunkelt den ganzen Bildschirm ab, in jeder App
+• Ein Regler für die Stärke
+• Merkt sich deine Stufe
+• Kein Konto, keine Einrichtung
+
+Um andere Apps abzudunkeln, braucht die App die Erlaubnis „Über anderen Apps einblenden“. Sie zeichnet nur eine durchsichtige dunkle Ebene und liest deinen Bildschirm nicht. Android 12 und neuer begrenzen die Ebene auf 80 %, damit Berührungen weiter funktionieren. Öffne die App, um die Abdunkelung auszuschalten.
+
+Von SUIT: eine App, eine Aufgabe, gut gemacht.
+
+=== Language: Russian (ru-RU) ===
+App name: Дополнительное затемнение
+Short description: Делает экран темнее минимальной яркости. Для чтения ночью.
+Full description:
+Приложение делает экран темнее минимальной яркости. Удобно в постели, в кино или в ночном рейсе.
+
+• Один переключатель затемняет весь экран во всех приложениях
+• Ползунок для выбора силы затемнения
+• Запоминает ваш уровень
+• Без аккаунта и настроек
+
+Чтобы затемнять другие приложения, нужно разрешение «Поверх других приложений». Приложение рисует только прозрачный тёмный слой и не читает экран. Android 12 и новее ограничивают слой до 80%, чтобы нажатия продолжали работать. Чтобы выключить затемнение, откройте приложение.
+
+Сделано SUIT: одно приложение — одна задача.
+
+=== Language: Hebrew (iw-IL) ===
+App name: עמעום נוסף
+Short description: מחשיך את המסך מעבר לבהירות המינימלית. לקריאה בלילה.
+Full description:
+האפליקציה מחשיכה את המסך מתחת לבהירות הנמוכה ביותר. שימושי במיטה, בקולנוע או בטיסת לילה.
+
+• מתג אחד שמעמעם את כל המסך, בכל אפליקציה
+• מחוון לבחירת עוצמת העמעום
+• זוכרת את הרמה שבחרתם
+• בלי חשבון ובלי הגדרות
+
+כדי להחשיך אפליקציות אחרות, האפליקציה מבקשת הרשאת "הצגה מעל אפליקציות אחרות". היא מציירת רק שכבה כהה שקופה ולא קוראת את המסך. אנדרואיד 12 ומעלה מגביל את השכבה ל-80% כדי שהנגיעות ימשיכו לעבוד. פותחים את האפליקציה כדי לכבות את העמעום.
+
+נוצר על ידי SUIT: אפליקציה אחת, משימה אחת, עשויה היטב.
+
+=== Language: Italian (it-IT) ===
+App name: Attenuazione extra
+Short description: Rende lo schermo più scuro della luminosità minima. Per leggere di notte.
+Full description:
+Attenuazione extra rende lo schermo più scuro della luminosità minima. Utile a letto, al cinema o su un volo notturno.
+
+• Un interruttore per attenuare tutto lo schermo, in ogni app
+• Un cursore per scegliere quanto
+• Ricorda il tuo livello
+• Nessun account, nessuna configurazione
+
+Per scurire le altre app chiede il permesso di «mostrarsi sopra altre app». Disegna solo uno strato scuro trasparente: non legge lo schermo. Android 12 e successivi limitano lo strato all'80% perché i tocchi continuino a funzionare. Apri l'app per spegnere l'attenuazione.
+
+Creata da SUIT: un'app, un compito, fatto bene.
+
+=== Language: Turkish (tr-TR) ===
+App name: Ekstra Karartma
+Short description: Ekranı en düşük parlaklıktan daha karanlık yapar. Gece okumak için.
+Full description:
+Ekstra Karartma, ekranı en düşük parlaklık ayarından daha karanlık yapar. Yatakta, sinemada veya gece uçuşunda işe yarar.
+
+• Tüm ekranı her uygulamada karartan tek bir anahtar
+• Ne kadar karanlık olacağını seçen kaydırıcı
+• Düzeyinizi hatırlar
+• Hesap yok, kurulum yok
+
+Diğer uygulamaları karartmak için “diğer uygulamaların üzerinde göster” iznini ister. Yalnızca saydam koyu bir katman çizer; ekranınızı okumaz. Android 12 ve sonrası, dokunmalar çalışsın diye katmanı %80 ile sınırlar. Karartmayı kapatmak için uygulamayı açın.
+
+SUIT tarafından: tek uygulama, tek iş, iyi yapılmış.
+
+=== Language: Indonesian (id) ===
+App name: Ekstra Redup
+Short description: Membuat layar lebih gelap dari kecerahan terendah. Untuk membaca di malam hari.
+Full description:
+Ekstra Redup membuat layar lebih gelap dari setelan kecerahan terendah. Berguna di tempat tidur, di bioskop, atau saat penerbangan malam.
+
+• Satu sakelar untuk meredupkan seluruh layar, di semua aplikasi
+• Penggeser untuk memilih seberapa gelap
+• Mengingat tingkat pilihan Anda
+• Tanpa akun, tanpa pengaturan
+
+Untuk menggelapkan aplikasi lain, aplikasi meminta izin “tampil di atas aplikasi lain”. Aplikasi hanya menggambar lapisan gelap tembus pandang dan tidak membaca layar Anda. Android 12 ke atas membatasi lapisan hingga 80% agar sentuhan tetap berfungsi. Buka aplikasi untuk mematikan peredupan.
+
+Dibuat oleh SUIT: satu aplikasi, satu tugas, dikerjakan dengan baik.
+
+=== Language: Arabic (ar) ===
+App name: تعتيم إضافي
+Short description: يجعل الشاشة أغمق من أدنى سطوع. للقراءة ليلاً.
+Full description:
+يجعل التطبيق الشاشة أغمق من أدنى مستوى للسطوع. مفيد في السرير أو في السينما أو في رحلة ليلية.
+
+• مفتاح واحد لتعتيم الشاشة كلها في كل التطبيقات
+• شريط لاختيار درجة التعتيم
+• يتذكر المستوى الذي اخترته
+• بلا حساب ولا إعدادات
+
+لتعتيم التطبيقات الأخرى يطلب التطبيق إذن «الظهور فوق التطبيقات الأخرى». يرسم طبقة داكنة شفافة فقط ولا يقرأ شاشتك. يحدّ أندرويد 12 وما بعده الطبقة عند 80% حتى يستمر اللمس في العمل. افتح التطبيق لإيقاف التعتيم.
+
+من SUIT: تطبيق واحد، مهمة واحدة، بإتقان.
+
+=== Language: Japanese (ja-JP) ===
+App name: さらに暗く
+Short description: 画面を最低輝度よりさらに暗く。夜の読書に。
+Full description:
+画面を最低の明るさよりさらに暗くします。ベッドの中や映画館、夜間フライトで便利です。
+
+• スイッチひとつで、どのアプリでも画面全体を暗く
+• 暗さを選べるスライダー
+• 選んだ暗さを記憶
+• アカウントも設定も不要
+
+他のアプリを暗くするために「他のアプリの上に重ねて表示」の許可が必要です。半透明の暗い層を描くだけで、画面の内容は読み取りません。Android 12以降ではタッチ操作のため暗さが80%までに制限されます。オフにするにはアプリを開いてください。
+
+SUIT製：ひとつのアプリに、ひとつの機能。
+
+=== Language: Korean (ko-KR) ===
+App name: 더 어둡게
+Short description: 화면을 최저 밝기보다 더 어둡게. 밤에 읽을 때.
+Full description:
+화면을 최저 밝기 설정보다 더 어둡게 만듭니다. 침대, 영화관, 야간 비행에서 유용합니다.
+
+• 스위치 하나로 모든 앱에서 화면 전체를 어둡게
+• 어둡기를 고르는 슬라이더
+• 선택한 단계를 기억
+• 계정도 설정도 필요 없음
+
+다른 앱을 어둡게 하려면 ‘다른 앱 위에 표시’ 권한이 필요합니다. 반투명한 어두운 층만 그리며 화면 내용을 읽지 않습니다. Android 12 이상에서는 터치가 작동하도록 어둡기가 80%로 제한됩니다. 끄려면 앱을 여세요.
+
+SUIT 제작: 앱 하나, 기능 하나, 제대로.
+
+=== Language: Polish (pl-PL) ===
+App name: Dodatkowe przyciemnienie
+Short description: Przyciemnia ekran poniżej najniższej jasności. Do czytania w nocy.
+Full description:
+Dodatkowe przyciemnienie sprawia, że ekran jest ciemniejszy niż przy najniższej jasności. Przydatne w łóżku, w kinie lub podczas nocnego lotu.
+
+• Jeden przełącznik przyciemnia cały ekran, w każdej aplikacji
+• Suwak do wyboru stopnia przyciemnienia
+• Pamięta Twój poziom
+• Bez konta i konfiguracji
+
+Aby przyciemniać inne aplikacje, potrzebna jest zgoda na „wyświetlanie nad innymi aplikacjami”. Aplikacja rysuje tylko przezroczystą ciemną warstwę i nie odczytuje ekranu. Android 12 i nowsze ograniczają warstwę do 80%, aby dotyk nadal działał. Otwórz aplikację, aby wyłączyć przyciemnienie.
+
+Od SUIT: jedna aplikacja, jedno zadanie, dobrze zrobione.
+
+=== Language: Dutch (nl-NL) ===
+App name: Extra dimmen
+Short description: Maakt je scherm donkerder dan de laagste helderheid. Voor lezen in het donker.
+Full description:
+Extra dimmen maakt je scherm donkerder dan de laagste helderheidsstand. Handig in bed, in de bioscoop of op een nachtvlucht.
+
+• Eén schakelaar dimt het hele scherm, in elke app
+• Een schuifregelaar om te kiezen hoe donker
+• Onthoudt je niveau
+• Geen account, geen instellingen
+
+Om andere apps te dimmen vraagt de app toestemming voor ‘weergeven over andere apps’. De app tekent alleen een doorzichtige donkere laag en leest je scherm niet. Android 12 en hoger beperken de laag tot 80%, zodat aanraken blijft werken. Open de app om het dimmen uit te zetten.
+
+Gemaakt door SUIT: één app, één taak, goed gedaan.
+
+=== Language: Romanian (ro) ===
+App name: Estompare suplimentară
+Short description: Face ecranul mai întunecat decât luminozitatea minimă. Pentru citit noaptea.
+Full description:
+Estompare suplimentară face ecranul mai întunecat decât cea mai mică luminozitate. Util în pat, la cinema sau într-un zbor de noapte.
+
+• Un comutator care estompează tot ecranul, în orice aplicație
+• Un cursor pentru a alege cât de întunecat
+• Ține minte nivelul tău
+• Fără cont, fără configurare
+
+Pentru a întuneca alte aplicații, cere permisiunea de «afișare peste alte aplicații». Desenează doar un strat întunecat transparent și nu citește ecranul. Android 12 și versiunile ulterioare limitează stratul la 80% ca atingerile să funcționeze. Deschide aplicația ca să oprești estomparea.
+
+Creat de SUIT: o aplicație, o sarcină, bine făcută.
+
+=== Language: Thai (th) ===
+App name: หรี่แสงเพิ่ม
+Short description: ทำให้หน้าจอมืดกว่าความสว่างต่ำสุด สำหรับอ่านตอนกลางคืน
+Full description:
+แอปทำให้หน้าจอมืดกว่าระดับความสว่างต่ำสุด เหมาะกับบนเตียง ในโรงหนัง หรือบนเที่ยวบินกลางคืน
+
+• สวิตช์เดียวหรี่ทั้งหน้าจอในทุกแอป
+• แถบเลื่อนเลือกระดับความมืด
+• จำระดับที่คุณเลือกไว้
+• ไม่ต้องมีบัญชี ไม่ต้องตั้งค่า
+
+เพื่อทำให้แอปอื่นมืดลง แอปขอสิทธิ์ “แสดงทับแอปอื่น” โดยจะวาดเพียงชั้นสีเข้มโปร่งแสงและไม่อ่านหน้าจอของคุณ Android 12 ขึ้นไปจำกัดชั้นนี้ไว้ที่ 80% เพื่อให้การแตะยังใช้งานได้ เปิดแอปเพื่อปิดการหรี่แสง
+
+สร้างโดย SUIT: หนึ่งแอป หนึ่งหน้าที่ ทำได้ดี
+
+=== Language: Ukrainian (uk) ===
+App name: Додаткове затемнення
+Short description: Робить екран темнішим за мінімальну яскравість. Для читання вночі.
+Full description:
+Застосунок робить екран темнішим за мінімальну яскравість. Зручно в ліжку, у кіно чи в нічному рейсі.
+
+• Один перемикач затемнює весь екран у всіх застосунках
+• Повзунок для вибору сили затемнення
+• Запам’ятовує ваш рівень
+• Без облікового запису й налаштувань
+
+Щоб затемнювати інші застосунки, потрібен дозвіл «Поверх інших застосунків». Застосунок малює лише прозорий темний шар і не читає екран. Android 12 і новіші обмежують шар до 80%, щоб дотики й далі працювали. Щоб вимкнути затемнення, відкрийте застосунок.
+
+Створено SUIT: один застосунок — одне завдання.
+
+=== Language: Vietnamese (vi) ===
+App name: Giảm sáng thêm
+Short description: Làm màn hình tối hơn mức sáng thấp nhất. Để đọc ban đêm.
+Full description:
+Giảm sáng thêm làm màn hình tối hơn mức độ sáng thấp nhất. Hữu ích khi nằm trên giường, trong rạp phim hoặc trên chuyến bay đêm.
+
+• Một công tắc làm tối toàn màn hình, trong mọi ứng dụng
+• Một thanh trượt để chọn mức tối
+• Ghi nhớ mức bạn chọn
+• Không tài khoản, không cài đặt
+
+Để làm tối các ứng dụng khác, ứng dụng xin quyền “hiển thị trên các ứng dụng khác”. Ứng dụng chỉ vẽ một lớp tối trong suốt và không đọc màn hình của bạn. Android 12 trở lên giới hạn lớp này ở 80% để thao tác chạm vẫn hoạt động. Mở ứng dụng để tắt.
+
+Do SUIT phát triển: một ứng dụng, một việc, làm thật tốt.

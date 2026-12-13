@@ -5,7 +5,7 @@
     <string name="magnetic_north">Hướng bắc từ</string>
     <string name="coordinates">Tọa độ</string>
     <string name="allow_location">Cho phép vị trí</string>
-    <string name="need_location">Cho phép vị trí để xem tọa độ của bạn. Tọa độ chỉ nằm trên điện thoại.</string>
+    <string name="need_location">Cho phép vị trí để xem tọa độ của bạn.</string>
     <string name="searching">Đang tìm vị trí của bạn…</string>
     <string name="accuracy">Độ chính xác: ±%1$d m</string>
     <string name="copy">Sao chép</string>

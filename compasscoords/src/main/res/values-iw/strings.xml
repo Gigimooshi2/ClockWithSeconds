@@ -5,7 +5,7 @@
     <string name="magnetic_north">צפון מגנטי</string>
     <string name="coordinates">קואורדינטות</string>
     <string name="allow_location">אישור מיקום</string>
-    <string name="need_location">מאשרים מיקום כדי לראות את הקואורדינטות. הן נשארות בטלפון.</string>
+    <string name="need_location">מאשרים מיקום כדי לראות את הקואורדינטות.</string>
     <string name="searching">מאתרים את המיקום שלך…</string>
     <string name="accuracy">דיוק: ±%1$d מ׳</string>
     <string name="copy">העתקה</string>

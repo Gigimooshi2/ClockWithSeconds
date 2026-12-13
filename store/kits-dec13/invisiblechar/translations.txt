@@ -1,0 +1,271 @@
+=== Language: Spanish (Latin America) (es-419) ===
+App name: Carácter invisible
+Short description: Copia un carácter invisible (texto en blanco) de un toque. Para nombres y chats.
+Full description:
+Carácter invisible copia un carácter en blanco al portapapeles con un toque. Pégalo donde una app no acepte un nombre o un mensaje vacío.
+
+• Un botón grande de Copiar
+• Tres tipos de espacio en blanco: carácter en blanco (U+3164), braille (U+2800) y espacio de ancho cero (U+200B)
+• Copia de 1 a 20 a la vez
+• Un cuadro de prueba que cuenta lo que pegas
+• Funciona sin conexión
+
+Cada app decide qué caracteres en blanco acepta. Si uno no funciona, prueba otro.
+
+Hecho por SUIT: una app, una tarea, bien hecha.
+
+=== Language: Portuguese (Brazil) (pt-BR) ===
+App name: Caractere invisível
+Short description: Copie um caractere invisível (texto em branco) com um toque. Para nomes e chats.
+Full description:
+Caractere invisível copia um caractere em branco para a área de transferência com um toque. Cole onde um app não aceita nome ou mensagem vazios.
+
+• Um botão grande de Copiar
+• Três tipos de espaço em branco: caractere em branco (U+3164), braille (U+2800) e espaço de largura zero (U+200B)
+• Copie de 1 a 20 de uma vez
+• Uma caixa de teste que conta o que você colou
+• Funciona offline
+
+Cada app decide quais caracteres em branco aceita. Se um não funcionar, tente outro.
+
+Feito pela SUIT: um app, uma tarefa, bem feita.
+
+=== Language: German (de-DE) ===
+App name: Unsichtbares Zeichen
+Short description: Unsichtbares Zeichen (leerer Text) mit einem Tipp kopieren. Für Namen und Chats.
+Full description:
+Unsichtbares Zeichen kopiert mit einem Tipp ein leeres Zeichen in die Zwischenablage. Füge es dort ein, wo eine App keinen leeren Namen oder keine leere Nachricht annimmt.
+
+• Eine große Kopieren-Taste
+• Drei Arten: leeres Zeichen (U+3164), Braille-Leerzeichen (U+2800) und Leerzeichen ohne Breite (U+200B)
+• 1 bis 20 auf einmal kopieren
+• Ein Testfeld, das zählt, was du eingefügt hast
+• Funktioniert offline
+
+Jede App entscheidet selbst, welche leeren Zeichen sie annimmt. Wenn eine Art nicht geht, probiere eine andere.
+
+Von SUIT: eine App, eine Aufgabe, gut gemacht.
+
+=== Language: Russian (ru-RU) ===
+App name: Невидимый символ
+Short description: Копируйте невидимый символ (пустой текст) одним нажатием. Для ников и чатов.
+Full description:
+Приложение одним нажатием копирует пустой символ в буфер обмена. Вставьте его там, где приложение не принимает пустое имя или сообщение.
+
+• Одна большая кнопка «Копировать»
+• Три вида: пустой символ (U+3164), пустой символ Брайля (U+2800) и пробел нулевой ширины (U+200B)
+• Копирование от 1 до 20 символов сразу
+• Поле для проверки, которое считает вставленное
+• Работает без интернета
+
+Каждое приложение само решает, какие пустые символы принимать. Если один вид не подошёл, попробуйте другой.
+
+Сделано SUIT: одно приложение — одна задача.
+
+=== Language: Hebrew (iw-IL) ===
+App name: תו בלתי נראה
+Short description: מעתיקים תו בלתי נראה (טקסט ריק) בנגיעה אחת. לשמות, לצ'אטים ולביו.
+Full description:
+האפליקציה מעתיקה תו ריק ללוח בנגיעה אחת. מדביקים אותו בכל מקום שבו אפליקציה לא מקבלת שם או הודעה ריקים.
+
+• כפתור העתקה אחד גדול
+• שלושה סוגים: תו ריק (U+3164), תו ברייל ריק (U+2800) ורווח ברוחב אפס (U+200B)
+• העתקה של 1 עד 20 תווים בבת אחת
+• תיבת בדיקה שסופרת את מה שהדבקתם
+• עובדת בלי אינטרנט
+
+כל אפליקציה מחליטה אילו תווים ריקים היא מקבלת. אם סוג אחד לא עובד, מנסים אחר.
+
+נוצר על ידי SUIT: אפליקציה אחת, משימה אחת, עשויה היטב.
+
+=== Language: Italian (it-IT) ===
+App name: Carattere invisibile
+Short description: Copia un carattere invisibile (testo vuoto) con un tocco. Per nomi e chat.
+Full description:
+Carattere invisibile copia un carattere vuoto negli appunti con un tocco. Incollalo dove un'app non accetta un nome o un messaggio vuoto.
+
+• Un grande pulsante Copia
+• Tre tipi: carattere vuoto (U+3164), spazio braille (U+2800) e spazio a larghezza zero (U+200B)
+• Copia da 1 a 20 alla volta
+• Un riquadro di prova che conta ciò che incolli
+• Funziona offline
+
+Ogni app decide quali caratteri vuoti accettare. Se un tipo non funziona, provane un altro.
+
+Creata da SUIT: un'app, un compito, fatto bene.
+
+=== Language: Turkish (tr-TR) ===
+App name: Görünmez Karakter
+Short description: Görünmez karakteri (boş metin) tek dokunuşla kopyalayın. Adlar ve sohbet için.
+Full description:
+Görünmez Karakter, tek dokunuşla panoya boş bir karakter kopyalar. Bir uygulamanın boş ad veya mesaj kabul etmediği yere yapıştırın.
+
+• Tek büyük Kopyala düğmesi
+• Üç tür: boş karakter (U+3164), Braille boşluğu (U+2800) ve sıfır genişlikli boşluk (U+200B)
+• Tek seferde 1 ile 20 arası kopyalama
+• Yapıştırdığınızı sayan deneme kutusu
+• Çevrimdışı çalışır
+
+Hangi boş karakterlerin kabul edileceğine her uygulama kendisi karar verir. Biri çalışmazsa diğerini deneyin.
+
+SUIT tarafından: tek uygulama, tek iş, iyi yapılmış.
+
+=== Language: Indonesian (id) ===
+App name: Karakter Tak Terlihat
+Short description: Salin karakter tak terlihat (teks kosong) sekali ketuk. Untuk nama dan chat.
+Full description:
+Karakter Tak Terlihat menyalin karakter kosong ke papan klip dengan sekali ketuk. Tempel di mana pun aplikasi menolak nama atau pesan kosong.
+
+• Satu tombol Salin yang besar
+• Tiga jenis: karakter kosong (U+3164), spasi Braille (U+2800), dan spasi lebar nol (U+200B)
+• Salin 1 sampai 20 sekaligus
+• Kotak uji yang menghitung apa yang Anda tempel
+• Berfungsi offline
+
+Setiap aplikasi menentukan karakter kosong mana yang diterima. Jika satu jenis tidak berhasil, coba yang lain.
+
+Dibuat oleh SUIT: satu aplikasi, satu tugas, dikerjakan dengan baik.
+
+=== Language: Arabic (ar) ===
+App name: حرف غير مرئي
+Short description: انسخ حرفاً غير مرئي (نصاً فارغاً) بضغطة واحدة. للأسماء والمحادثات.
+Full description:
+ينسخ التطبيق حرفاً فارغاً إلى الحافظة بضغطة واحدة. الصقه حيث يرفض أي تطبيق اسماً أو رسالة فارغة.
+
+• زر نسخ واحد كبير
+• ثلاثة أنواع: الحرف الفارغ (U+3164)، فراغ برايل (U+2800) والمسافة بعرض صفري (U+200B)
+• انسخ من 1 إلى 20 دفعة واحدة
+• مربع تجربة يعدّ ما لصقته
+• يعمل بدون إنترنت
+
+كل تطبيق يقرر أي الحروف الفارغة يقبل. إذا لم يعمل نوع، جرّب نوعاً آخر.
+
+من SUIT: تطبيق واحد، مهمة واحدة، بإتقان.
+
+=== Language: Japanese (ja-JP) ===
+App name: 見えない文字
+Short description: 見えない文字（空白テキスト）をワンタップでコピー。名前やチャットに。
+Full description:
+ワンタップで空白文字をクリップボードにコピーします。空の名前やメッセージを受け付けないアプリに貼り付けてください。
+
+• 大きなコピーボタンひとつ
+• 3種類の空白：空白文字（U+3164）、点字の空白（U+2800）、ゼロ幅スペース（U+200B）
+• 1〜20個をまとめてコピー
+• 貼り付けた文字数を数えるテスト欄
+• オフラインで動作
+
+どの空白文字を受け付けるかはアプリによって異なります。うまくいかないときは別の種類をお試しください。
+
+SUIT製：ひとつのアプリに、ひとつの機能。
+
+=== Language: Korean (ko-KR) ===
+App name: 투명 문자
+Short description: 투명 문자(공백 텍스트)를 한 번의 탭으로 복사. 닉네임과 채팅용.
+Full description:
+한 번의 탭으로 공백 문자를 클립보드에 복사합니다. 빈 이름이나 메시지를 받지 않는 앱에 붙여넣으세요.
+
+• 큰 복사 버튼 하나
+• 세 가지 종류: 공백 문자(U+3164), 점자 공백(U+2800), 폭 없는 공백(U+200B)
+• 한 번에 1~20개 복사
+• 붙여넣은 글자 수를 세어 주는 테스트 칸
+• 오프라인에서 작동
+
+어떤 공백 문자를 받는지는 앱마다 다릅니다. 한 종류가 안 되면 다른 종류를 써 보세요.
+
+SUIT 제작: 앱 하나, 기능 하나, 제대로.
+
+=== Language: Polish (pl-PL) ===
+App name: Niewidzialny znak
+Short description: Skopiuj niewidzialny znak (pusty tekst) jednym dotknięciem. Do nicków i czatów.
+Full description:
+Niewidzialny znak kopiuje pusty znak do schowka jednym dotknięciem. Wklej go tam, gdzie aplikacja nie przyjmuje pustej nazwy lub wiadomości.
+
+• Jeden duży przycisk Kopiuj
+• Trzy rodzaje: pusty znak (U+3164), pusty znak Braille’a (U+2800) i spacja o zerowej szerokości (U+200B)
+• Kopiuj od 1 do 20 naraz
+• Pole testowe, które liczy wklejone znaki
+• Działa offline
+
+Każda aplikacja sama decyduje, które puste znaki przyjmuje. Jeśli jeden rodzaj nie działa, spróbuj innego.
+
+Od SUIT: jedna aplikacja, jedno zadanie, dobrze zrobione.
+
+=== Language: Dutch (nl-NL) ===
+App name: Onzichtbaar teken
+Short description: Kopieer een onzichtbaar teken (lege tekst) met één tik. Voor namen en chats.
+Full description:
+Onzichtbaar teken kopieert met één tik een leeg teken naar het klembord. Plak het waar een app geen lege naam of leeg bericht accepteert.
+
+• Eén grote knop Kopiëren
+• Drie soorten: leeg teken (U+3164), braille-spatie (U+2800) en spatie zonder breedte (U+200B)
+• Kopieer 1 tot 20 tegelijk
+• Een testvak dat telt wat je plakt
+• Werkt offline
+
+Elke app bepaalt zelf welke lege tekens hij accepteert. Werkt één soort niet, probeer dan een andere.
+
+Gemaakt door SUIT: één app, één taak, goed gedaan.
+
+=== Language: Romanian (ro) ===
+App name: Caracter invizibil
+Short description: Copiază un caracter invizibil (text gol) dintr-o atingere. Pentru nume și chat.
+Full description:
+Caracter invizibil copiază un caracter gol în clipboard dintr-o atingere. Lipește-l acolo unde o aplicație nu acceptă un nume sau un mesaj gol.
+
+• Un singur buton mare Copiază
+• Trei tipuri: caracter gol (U+3164), spațiu Braille (U+2800) și spațiu cu lățime zero (U+200B)
+• Copiază între 1 și 20 odată
+• O casetă de test care numără ce ai lipit
+• Funcționează offline
+
+Fiecare aplicație decide ce caractere goale acceptă. Dacă un tip nu merge, încearcă altul.
+
+Creat de SUIT: o aplicație, o sarcină, bine făcută.
+
+=== Language: Thai (th) ===
+App name: อักขระล่องหน
+Short description: คัดลอกอักขระล่องหน (ข้อความว่าง) ในแตะเดียว สำหรับชื่อ แชต และไบโอ
+Full description:
+แอปคัดลอกอักขระว่างไปยังคลิปบอร์ดในแตะเดียว นำไปวางในที่ที่แอปไม่ยอมรับชื่อหรือข้อความว่าง
+
+• ปุ่มคัดลอกขนาดใหญ่ปุ่มเดียว
+• สามแบบ: อักขระว่าง (U+3164) ช่องว่างเบรลล์ (U+2800) และช่องว่างความกว้างศูนย์ (U+200B)
+• คัดลอกได้ครั้งละ 1 ถึง 20 ตัว
+• ช่องทดสอบที่นับสิ่งที่คุณวาง
+• ใช้งานได้แบบออฟไลน์
+
+แต่ละแอปกำหนดเองว่ารับอักขระว่างแบบใด หากแบบหนึ่งใช้ไม่ได้ ให้ลองแบบอื่น
+
+สร้างโดย SUIT: หนึ่งแอป หนึ่งหน้าที่ ทำได้ดี
+
+=== Language: Ukrainian (uk) ===
+App name: Невидимий символ
+Short description: Копіюйте невидимий символ (порожній текст) одним дотиком. Для ніків і чатів.
+Full description:
+Застосунок одним дотиком копіює порожній символ у буфер обміну. Вставте його там, де застосунок не приймає порожнє ім’я чи повідомлення.
+
+• Одна велика кнопка «Копіювати»
+• Три види: порожній символ (U+3164), порожній символ Брайля (U+2800) і пробіл нульової ширини (U+200B)
+• Копіювання від 1 до 20 символів одразу
+• Поле перевірки, яке рахує вставлене
+• Працює без інтернету
+
+Кожен застосунок сам вирішує, які порожні символи приймати. Якщо один вид не спрацював, спробуйте інший.
+
+Створено SUIT: один застосунок — одне завдання.
+
+=== Language: Vietnamese (vi) ===
+App name: Ký tự vô hình
+Short description: Sao chép ký tự vô hình (văn bản trống) chỉ với một chạm. Cho tên và trò chuyện.
+Full description:
+Ký tự vô hình sao chép một ký tự trống vào bộ nhớ tạm chỉ với một chạm. Dán vào nơi ứng dụng không chấp nhận tên hoặc tin nhắn trống.
+
+• Một nút Sao chép lớn
+• Ba loại: ký tự trống (U+3164), khoảng trống Braille (U+2800) và khoảng trắng không độ rộng (U+200B)
+• Sao chép từ 1 đến 20 ký tự một lần
+• Ô thử đếm những gì bạn dán
+• Hoạt động ngoại tuyến
+
+Mỗi ứng dụng tự quyết định chấp nhận ký tự trống nào. Nếu một loại không được, hãy thử loại khác.
+
+Do SUIT phát triển: một ứng dụng, một việc, làm thật tốt.

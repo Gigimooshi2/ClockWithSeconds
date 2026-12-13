@@ -5,7 +5,7 @@
     <string name="magnetic_north">자북</string>
     <string name="coordinates">좌표</string>
     <string name="allow_location">위치 허용</string>
-    <string name="need_location">좌표를 보려면 위치를 허용하세요. 좌표는 휴대폰 밖으로 나가지 않습니다.</string>
+    <string name="need_location">좌표를 보려면 위치를 허용하세요.</string>
     <string name="searching">현재 위치를 찾는 중…</string>
     <string name="accuracy">정확도: ±%1$d m</string>
     <string name="copy">복사</string>

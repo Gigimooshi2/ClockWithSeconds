@@ -1,0 +1,288 @@
+=== Language: Spanish (Latin America) (es-419) ===
+App name: Brújula con coordenadas
+Short description: Una brújula clara con tus coordenadas GPS debajo. Cópialas o compártelas.
+Full description:
+Brújula con coordenadas muestra hacia dónde miras y dónde estás exactamente, en una sola pantalla.
+
+• Brújula grande y estable con el rumbo en grados (por ejemplo, 278° W)
+• Norte verdadero cuando se conoce tu ubicación; si no, norte magnético
+• Latitud y longitud en grados decimales y en grados, minutos y segundos
+• Precisión del GPS en metros
+• Copia las coordenadas o compártelas con un enlace al mapa
+• Funciona sin internet
+
+La app no guarda ningún historial de dónde has estado y tú decides cuándo compartir tus coordenadas. Si la brújula falla, mueve el teléfono dibujando un 8.
+
+Hecho por SUIT: una app, una tarea, bien hecha.
+
+=== Language: Portuguese (Brazil) (pt-BR) ===
+App name: Bússola com coordenadas
+Short description: Uma bússola clara com suas coordenadas GPS logo abaixo. Copie ou compartilhe.
+Full description:
+Bússola com coordenadas mostra para onde você está virado e onde está exatamente, em uma só tela.
+
+• Bússola grande e estável com o rumo em graus (por exemplo, 278° W)
+• Norte verdadeiro quando sua localização é conhecida; caso contrário, norte magnético
+• Latitude e longitude em graus decimais e em graus, minutos e segundos
+• Precisão do GPS em metros
+• Copie as coordenadas ou compartilhe com um link do mapa
+• Funciona sem internet
+
+O app não guarda histórico de onde você esteve e você decide quando compartilhar suas coordenadas. Se a bússola errar, mova o celular desenhando um 8.
+
+Feito pela SUIT: um app, uma tarefa, bem feita.
+
+=== Language: German (de-DE) ===
+App name: Kompass mit Koordinaten
+Short description: Ein klarer Kompass mit deinen GPS-Koordinaten darunter. Kopieren oder teilen.
+Full description:
+Kompass mit Koordinaten zeigt auf einem Bildschirm, wohin du schaust und wo genau du bist.
+
+• Großer, ruhiger Kompass mit Richtung in Grad (zum Beispiel 278° W)
+• Geografischer Norden, wenn dein Standort bekannt ist, sonst magnetischer Norden
+• Breite und Länge in Dezimalgrad und in Grad, Minuten, Sekunden
+• GPS-Genauigkeit in Metern
+• Koordinaten kopieren oder mit Kartenlink teilen
+• Funktioniert ohne Internet
+
+Die App speichert keinen Verlauf deiner Aufenthaltsorte, und du entscheidest, wann du deine Koordinaten teilst. Zeigt der Kompass falsch, bewege das Handy in einer 8.
+
+Von SUIT: eine App, eine Aufgabe, gut gemacht.
+
+=== Language: Russian (ru-RU) ===
+App name: Компас с координатами
+Short description: Понятный компас и ваши GPS-координаты под ним. Копируйте или делитесь.
+Full description:
+Приложение на одном экране показывает, куда вы смотрите и где именно находитесь.
+
+• Большой устойчивый компас с курсом в градусах (например, 278° W)
+• Истинный север, если местоположение известно, иначе магнитный
+• Широта и долгота в десятичных градусах и в градусах, минутах, секундах
+• Точность GPS в метрах
+• Копируйте координаты или делитесь ими со ссылкой на карту
+• Работает без интернета
+
+Приложение не хранит историю ваших перемещений, и вы сами решаете, когда делиться координатами. Если компас ошибается, поводите телефоном восьмёркой.
+
+Сделано SUIT: одно приложение — одна задача.
+
+=== Language: Hebrew (iw-IL) ===
+App name: מצפן עם קואורדינטות
+Short description: מצפן ברור עם קואורדינטות ה-GPS שלכם מתחתיו. מעתיקים או משתפים.
+Full description:
+האפליקציה מציגה במסך אחד לאן אתם פונים ואיפה בדיוק אתם נמצאים.
+
+• מצפן גדול ויציב עם הכיוון במעלות (למשל ‎278° W)
+• צפון אמיתי כשהמיקום ידוע, אחרת צפון מגנטי
+• קו רוחב וקו אורך במעלות עשרוניות ובמעלות, דקות ושניות
+• דיוק ה-GPS במטרים
+• העתקת הקואורדינטות או שיתוף עם קישור למפה
+• עובדת בלי אינטרנט
+
+האפליקציה לא שומרת היסטוריה של המקומות שהייתם בהם, ואתם מחליטים מתי לשתף את הקואורדינטות. אם המצפן לא מדויק, מזיזים את הטלפון בתנועת 8.
+
+נוצר על ידי SUIT: אפליקציה אחת, משימה אחת, עשויה היטב.
+
+=== Language: Italian (it-IT) ===
+App name: Bussola con coordinate
+Short description: Una bussola chiara con le tue coordinate GPS sotto. Copiale o condividile.
+Full description:
+Bussola con coordinate mostra in una sola schermata dove stai guardando e dove ti trovi esattamente.
+
+• Bussola grande e stabile con la direzione in gradi (per esempio 278° W)
+• Nord geografico quando la posizione è nota, altrimenti nord magnetico
+• Latitudine e longitudine in gradi decimali e in gradi, minuti e secondi
+• Precisione del GPS in metri
+• Copia le coordinate o condividile con un link alla mappa
+• Funziona senza internet
+
+L'app non conserva alcuna cronologia dei luoghi in cui sei stato e decidi tu quando condividere le coordinate. Se la bussola sbaglia, muovi il telefono disegnando un 8.
+
+Creata da SUIT: un'app, un compito, fatto bene.
+
+=== Language: Turkish (tr-TR) ===
+App name: Koordinatlı Pusula
+Short description: Altında GPS koordinatlarınız olan net bir pusula. Kopyalayın veya paylaşın.
+Full description:
+Koordinatlı Pusula, hangi yöne baktığınızı ve tam olarak nerede olduğunuzu tek ekranda gösterir.
+
+• Yönü derece olarak gösteren büyük, sabit pusula (örneğin 278° W)
+• Konumunuz biliniyorsa gerçek kuzey, bilinmiyorsa manyetik kuzey
+• Enlem ve boylam; ondalık derece ve derece, dakika, saniye olarak
+• Metre cinsinden GPS doğruluğu
+• Koordinatları kopyalayın veya harita bağlantısıyla paylaşın
+• İnternetsiz çalışır
+
+Uygulama bulunduğunuz yerlerin geçmişini tutmaz; koordinatlarınızı ne zaman paylaşacağınıza siz karar verirsiniz. Pusula yanlış gösteriyorsa telefonu 8 çizer gibi hareket ettirin.
+
+SUIT tarafından: tek uygulama, tek iş, iyi yapılmış.
+
+=== Language: Indonesian (id) ===
+App name: Kompas dengan Koordinat
+Short description: Kompas yang jelas dengan koordinat GPS Anda di bawahnya. Salin atau bagikan.
+Full description:
+Kompas dengan Koordinat menunjukkan arah hadap Anda dan posisi tepat Anda dalam satu layar.
+
+• Kompas besar dan stabil dengan arah dalam derajat (misalnya 278° W)
+• Utara sejati jika lokasi diketahui, jika tidak utara magnetis
+• Lintang dan bujur dalam derajat desimal serta derajat, menit, detik
+• Akurasi GPS dalam meter
+• Salin koordinat atau bagikan dengan tautan peta
+• Berfungsi tanpa internet
+
+Aplikasi tidak menyimpan riwayat tempat yang Anda kunjungi, dan Anda yang menentukan kapan membagikan koordinat. Jika kompas meleset, gerakkan ponsel membentuk angka 8.
+
+Dibuat oleh SUIT: satu aplikasi, satu tugas, dikerjakan dengan baik.
+
+=== Language: Arabic (ar) ===
+App name: بوصلة مع الإحداثيات
+Short description: بوصلة واضحة وتحتها إحداثيات GPS الخاصة بك. انسخها أو شاركها.
+Full description:
+يعرض التطبيق في شاشة واحدة الاتجاه الذي تواجهه ومكانك بالضبط.
+
+• بوصلة كبيرة وثابتة مع الاتجاه بالدرجات (مثلاً 278° W)
+• الشمال الحقيقي عند معرفة موقعك، وإلا الشمال المغناطيسي
+• خط العرض وخط الطول بالدرجات العشرية وبالدرجات والدقائق والثواني
+• دقة GPS بالأمتار
+• انسخ الإحداثيات أو شاركها مع رابط الخريطة
+• يعمل بدون إنترنت
+
+لا يحتفظ التطبيق بأي سجل للأماكن التي زرتها، وأنت من يقرر متى تشارك إحداثياتك. إذا كانت البوصلة غير دقيقة، حرّك الهاتف على شكل الرقم 8.
+
+من SUIT: تطبيق واحد، مهمة واحدة، بإتقان.
+
+=== Language: Japanese (ja-JP) ===
+App name: 座標つきコンパス
+Short description: 見やすいコンパスと、その下にGPS座標。コピーも共有もできます。
+Full description:
+向いている方角と正確な現在地を、ひとつの画面に表示します。
+
+• 方位を度数で示す大きく安定したコンパス（例: 278° W）
+• 現在地が分かるときは真北、分からないときは磁北
+• 緯度と経度を10進表記と度分秒で表示
+• GPSの精度をメートルで表示
+• 座標をコピー、または地図リンク付きで共有
+• インターネットなしで動作
+
+アプリは移動の履歴を保存しません。座標を共有するタイミングはあなたが決めます。コンパスがずれるときは、端末を8の字に動かしてください。
+
+SUIT製：ひとつのアプリに、ひとつの機能。
+
+=== Language: Korean (ko-KR) ===
+App name: 좌표가 있는 나침반
+Short description: 보기 쉬운 나침반과 그 아래 GPS 좌표. 복사하거나 공유하세요.
+Full description:
+어느 방향을 보고 있는지, 정확히 어디에 있는지를 한 화면에 보여 줍니다.
+
+• 방위를 도 단위로 보여 주는 크고 안정적인 나침반(예: 278° W)
+• 위치를 알면 진북, 모르면 자북
+• 위도와 경도를 십진수 도와 도·분·초로 표시
+• GPS 정확도를 미터로 표시
+• 좌표를 복사하거나 지도 링크와 함께 공유
+• 인터넷 없이 작동
+
+앱은 다녀온 곳의 기록을 남기지 않으며, 좌표를 언제 공유할지는 직접 결정합니다. 나침반이 맞지 않으면 휴대폰을 8자 모양으로 움직이세요.
+
+SUIT 제작: 앱 하나, 기능 하나, 제대로.
+
+=== Language: Polish (pl-PL) ===
+App name: Kompas ze współrzędnymi
+Short description: Czytelny kompas, a pod nim Twoje współrzędne GPS. Skopiuj je lub udostępnij.
+Full description:
+Kompas ze współrzędnymi pokazuje na jednym ekranie, w którą stronę patrzysz i gdzie dokładnie jesteś.
+
+• Duży, stabilny kompas z kierunkiem w stopniach (na przykład 278° W)
+• Północ geograficzna, gdy lokalizacja jest znana, w przeciwnym razie magnetyczna
+• Szerokość i długość w stopniach dziesiętnych oraz w stopniach, minutach i sekundach
+• Dokładność GPS w metrach
+• Skopiuj współrzędne lub udostępnij je z linkiem do mapy
+• Działa bez internetu
+
+Aplikacja nie przechowuje historii miejsc, w których byłeś, a Ty decydujesz, kiedy udostępnić współrzędne. Jeśli kompas źle wskazuje, porusz telefonem po kształcie ósemki.
+
+Od SUIT: jedna aplikacja, jedno zadanie, dobrze zrobione.
+
+=== Language: Dutch (nl-NL) ===
+App name: Kompas met coördinaten
+Short description: Een duidelijk kompas met je gps-coördinaten eronder. Kopieer of deel ze.
+Full description:
+Kompas met coördinaten laat op één scherm zien welke kant je op kijkt en waar je precies bent.
+
+• Groot, rustig kompas met de richting in graden (bijvoorbeeld 278° W)
+• Ware noorden als je locatie bekend is, anders magnetisch noorden
+• Breedte en lengte in decimale graden en in graden, minuten en seconden
+• Gps-nauwkeurigheid in meters
+• Kopieer de coördinaten of deel ze met een kaartlink
+• Werkt zonder internet
+
+De app bewaart geen geschiedenis van waar je bent geweest en jij bepaalt wanneer je je coördinaten deelt. Klopt het kompas niet? Beweeg de telefoon in een 8.
+
+Gemaakt door SUIT: één app, één taak, goed gedaan.
+
+=== Language: Romanian (ro) ===
+App name: Busolă cu coordonate
+Short description: O busolă clară cu coordonatele tale GPS dedesubt. Copiază-le sau trimite-le.
+Full description:
+Busolă cu coordonate arată pe un singur ecran încotro ești îndreptat și unde te afli exact.
+
+• Busolă mare și stabilă, cu direcția în grade (de exemplu 278° W)
+• Nord geografic când locația e cunoscută, altfel nord magnetic
+• Latitudine și longitudine în grade zecimale și în grade, minute și secunde
+• Precizia GPS în metri
+• Copiază coordonatele sau distribuie-le cu un link de hartă
+• Funcționează fără internet
+
+Aplicația nu păstrează niciun istoric al locurilor în care ai fost, iar tu decizi când îți distribui coordonatele. Dacă busola greșește, mișcă telefonul în formă de 8.
+
+Creat de SUIT: o aplicație, o sarcină, bine făcută.
+
+=== Language: Thai (th) ===
+App name: เข็มทิศพร้อมพิกัด
+Short description: เข็มทิศที่ดูง่าย พร้อมพิกัด GPS ของคุณด้านล่าง คัดลอกหรือแชร์ได้
+Full description:
+แอปแสดงทิศที่คุณหันไปและตำแหน่งที่แน่นอนของคุณในหน้าจอเดียว
+
+• เข็มทิศขนาดใหญ่ นิ่ง พร้อมทิศเป็นองศา (เช่น 278° W)
+• ทิศเหนือจริงเมื่อทราบตำแหน่ง มิฉะนั้นเป็นทิศเหนือแม่เหล็ก
+• ละติจูดและลองจิจูดแบบทศนิยม และแบบองศา ลิปดา ฟิลิปดา
+• ความแม่นยำของ GPS เป็นเมตร
+• คัดลอกพิกัดหรือแชร์พร้อมลิงก์แผนที่
+• ใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต
+
+แอปไม่เก็บประวัติสถานที่ที่คุณไป และคุณเป็นผู้ตัดสินใจว่าจะแชร์พิกัดเมื่อใด หากเข็มทิศคลาดเคลื่อน ให้ขยับโทรศัพท์เป็นรูปเลข 8
+
+สร้างโดย SUIT: หนึ่งแอป หนึ่งหน้าที่ ทำได้ดี
+
+=== Language: Ukrainian (uk) ===
+App name: Компас із координатами
+Short description: Зрозумілий компас і ваші GPS-координати під ним. Копіюйте або діліться.
+Full description:
+Застосунок на одному екрані показує, куди ви дивитеся і де саме перебуваєте.
+
+• Великий стійкий компас із курсом у градусах (наприклад, 278° W)
+• Істинна північ, якщо місцезнаходження відоме, інакше магнітна
+• Широта й довгота в десяткових градусах і в градусах, мінутах, секундах
+• Точність GPS у метрах
+• Копіюйте координати або діліться ними з посиланням на карту
+• Працює без інтернету
+
+Застосунок не зберігає історію ваших переміщень, і ви самі вирішуєте, коли ділитися координатами. Якщо компас помиляється, поводіть телефоном вісімкою.
+
+Створено SUIT: один застосунок — одне завдання.
+
+=== Language: Vietnamese (vi) ===
+App name: La bàn có tọa độ
+Short description: La bàn rõ ràng với tọa độ GPS của bạn ngay bên dưới. Sao chép hoặc chia sẻ.
+Full description:
+La bàn có tọa độ cho biết bạn đang quay về hướng nào và đang ở chính xác đâu, trên một màn hình.
+
+• La bàn lớn, ổn định với hướng tính bằng độ (ví dụ 278° W)
+• Hướng bắc thật khi biết vị trí, nếu không là hướng bắc từ
+• Vĩ độ và kinh độ dạng thập phân và dạng độ, phút, giây
+• Độ chính xác GPS tính bằng mét
+• Sao chép tọa độ hoặc chia sẻ kèm liên kết bản đồ
+• Hoạt động không cần internet
+
+Ứng dụng không lưu lịch sử những nơi bạn đã đến, và bạn quyết định khi nào chia sẻ tọa độ. Nếu la bàn lệch, hãy di chuyển điện thoại theo hình số 8.
+
+Do SUIT phát triển: một ứng dụng, một việc, làm thật tốt.

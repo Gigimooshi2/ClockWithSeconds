@@ -5,7 +5,7 @@
     <string name="magnetic_north">磁北</string>
     <string name="coordinates">座標</string>
     <string name="allow_location">位置情報を許可</string>
-    <string name="need_location">座標を表示するには位置情報を許可してください。座標は端末の外に出ません。</string>
+    <string name="need_location">座標を表示するには位置情報を許可してください。</string>
     <string name="searching">現在地を確認しています…</string>
     <string name="accuracy">精度: ±%1$d m</string>
     <string name="copy">コピー</string>

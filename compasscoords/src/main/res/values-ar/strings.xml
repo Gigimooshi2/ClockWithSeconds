@@ -5,7 +5,7 @@
     <string name="magnetic_north">الشمال المغناطيسي</string>
     <string name="coordinates">الإحداثيات</string>
     <string name="allow_location">السماح بالموقع</string>
-    <string name="need_location">اسمح بالموقع لرؤية إحداثياتك. تبقى على هاتفك.</string>
+    <string name="need_location">اسمح بالموقع لرؤية إحداثياتك.</string>
     <string name="searching">جارٍ تحديد موقعك…</string>
     <string name="accuracy">الدقة: ±%1$d م</string>
     <string name="copy">نسخ</string>

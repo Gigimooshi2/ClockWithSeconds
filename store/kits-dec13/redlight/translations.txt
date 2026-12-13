@@ -1,0 +1,271 @@
+=== Language: Spanish (Latin America) (es-419) ===
+App name: Pantalla de luz roja
+Short description: Convierte la pantalla en una luz roja de noche. Cuida tu visión nocturna.
+Full description:
+Pantalla de luz roja llena la pantalla del teléfono de luz roja pura. La luz roja molesta menos a los ojos adaptados a la oscuridad: lee un mapa estelar o busca tus llaves sin perder la visión nocturna.
+
+• Luz roja a pantalla completa en cuanto abres la app
+• Control de brillo, hasta muy tenue
+• Control del nivel de rojo, de rojo vivo a rojo oscuro
+• Toca para ocultar los controles y el anuncio
+• La pantalla sigue encendida mientras la app está abierta
+
+Para astronomía, acampada, leer de noche o como luz para el cuarto del bebé.
+
+Hecho por SUIT: una app, una tarea, bien hecha.
+
+=== Language: Portuguese (Brazil) (pt-BR) ===
+App name: Tela de luz vermelha
+Short description: Transforma a tela em uma luz vermelha noturna. Preserva sua visão noturna.
+Full description:
+Tela de luz vermelha enche a tela do celular com luz vermelha pura. A luz vermelha incomoda menos os olhos acostumados ao escuro: leia uma carta celeste ou ache suas chaves sem perder a visão noturna.
+
+• Luz vermelha em tela cheia assim que você abre o app
+• Controle de brilho, até bem fraco
+• Controle do nível de vermelho, do vivo ao escuro
+• Toque para ocultar os controles e o anúncio
+• A tela fica ligada enquanto o app está aberto
+
+Para astronomia, acampamento, leitura à noite ou como luz para o quarto do bebê.
+
+Feito pela SUIT: um app, uma tarefa, bem feita.
+
+=== Language: German (de-DE) ===
+App name: Rotlicht-Bildschirm
+Short description: Macht den Bildschirm zum roten Nachtlicht. Schont deine Nachtsicht.
+Full description:
+Rotlicht-Bildschirm füllt den Handy-Bildschirm mit reinem rotem Licht. Rotes Licht stört an die Dunkelheit gewöhnte Augen weniger: Lies eine Sternkarte oder suche deine Schlüssel, ohne die Nachtsicht zu verlieren.
+
+• Rotes Licht im Vollbild, sobald du die App öffnest
+• Helligkeitsregler bis ganz dunkel
+• Regler für die Rotstufe, von hellrot bis tiefrot
+• Tippen blendet Regler und Anzeige aus
+• Der Bildschirm bleibt an, solange die App offen ist
+
+Für Astronomie, Camping, nächtliches Lesen oder als Licht im Kinderzimmer.
+
+Von SUIT: eine App, eine Aufgabe, gut gemacht.
+
+=== Language: Russian (ru-RU) ===
+App name: Красный экран
+Short description: Превращает экран в красный ночник. Бережёт ночное зрение.
+Full description:
+Приложение заливает экран телефона чистым красным светом. Красный свет меньше мешает глазам, привыкшим к темноте: читайте звёздную карту или ищите ключи, не теряя ночного зрения.
+
+• Красный свет во весь экран сразу после запуска
+• Регулятор яркости, вплоть до очень тусклого
+• Регулятор уровня красного, от яркого до тёмного
+• Нажмите, чтобы скрыть настройки и рекламу
+• Экран не гаснет, пока приложение открыто
+
+Для астрономии, походов, чтения ночью или как ночник в детской.
+
+Сделано SUIT: одно приложение — одна задача.
+
+=== Language: Hebrew (iw-IL) ===
+App name: מסך אור אדום
+Short description: הופך את המסך לאור לילה אדום. שומר על ראיית הלילה.
+Full description:
+האפליקציה ממלאת את מסך הטלפון באור אדום נקי. אור אדום מפריע פחות לעיניים שהתרגלו לחושך: אפשר לקרוא מפת כוכבים או לחפש מפתחות בלי לאבד את ראיית הלילה.
+
+• אור אדום על כל המסך מיד כשפותחים את האפליקציה
+• מחוון בהירות, עד עמום מאוד
+• מחוון עוצמת אדום, מאדום בוהק ועד אדום כהה
+• נגיעה מסתירה את הפקדים ואת המודעה
+• המסך נשאר דולק כל עוד האפליקציה פתוחה
+
+לאסטרונומיה, לקמפינג, לקריאה בלילה או כמנורת לילה בחדר התינוק.
+
+נוצר על ידי SUIT: אפליקציה אחת, משימה אחת, עשויה היטב.
+
+=== Language: Italian (it-IT) ===
+App name: Schermo a luce rossa
+Short description: Trasforma lo schermo in una luce rossa notturna. Protegge la visione notturna.
+Full description:
+Schermo a luce rossa riempie lo schermo del telefono di pura luce rossa. La luce rossa disturba meno gli occhi abituati al buio: leggi una carta stellare o cerca le chiavi senza perdere la visione notturna.
+
+• Luce rossa a tutto schermo appena apri l'app
+• Cursore della luminosità, fino a molto bassa
+• Cursore del livello di rosso, da rosso vivo a rosso scuro
+• Tocca per nascondere i comandi e l'annuncio
+• Lo schermo resta acceso finché l'app è aperta
+
+Per astronomia, campeggio, lettura notturna o come luce per la cameretta.
+
+Creata da SUIT: un'app, un compito, fatto bene.
+
+=== Language: Turkish (tr-TR) ===
+App name: Kırmızı Işık Ekranı
+Short description: Ekranınızı kırmızı gece ışığına çevirir. Gece görüşünüzü korur.
+Full description:
+Kırmızı Işık Ekranı, telefonunuzun ekranını saf kırmızı ışıkla doldurur. Kırmızı ışık karanlığa alışmış gözleri daha az rahatsız eder: gece görüşünüzü kaybetmeden yıldız haritası okuyun veya anahtarlarınızı bulun.
+
+• Uygulamayı açar açmaz tam ekran kırmızı ışık
+• Çok kısığa kadar inen parlaklık ayarı
+• Parlak kırmızıdan koyu kırmızıya kırmızı düzeyi ayarı
+• Ayarları ve reklamı gizlemek için dokunun
+• Uygulama açıkken ekran açık kalır
+
+Astronomi, kamp, gece okuma veya bebek odası ışığı için.
+
+SUIT tarafından: tek uygulama, tek iş, iyi yapılmış.
+
+=== Language: Indonesian (id) ===
+App name: Layar Lampu Merah
+Short description: Mengubah layar menjadi lampu malam merah. Menjaga penglihatan malam Anda.
+Full description:
+Layar Lampu Merah memenuhi layar ponsel dengan cahaya merah murni. Cahaya merah lebih nyaman bagi mata yang sudah terbiasa gelap: baca peta bintang atau cari kunci tanpa kehilangan penglihatan malam.
+
+• Cahaya merah layar penuh begitu aplikasi dibuka
+• Penggeser kecerahan, hingga sangat redup
+• Penggeser tingkat merah, dari merah terang ke merah tua
+• Ketuk untuk menyembunyikan kontrol dan iklan
+• Layar tetap menyala selama aplikasi terbuka
+
+Untuk astronomi, berkemah, membaca di malam hari, atau lampu kamar bayi.
+
+Dibuat oleh SUIT: satu aplikasi, satu tugas, dikerjakan dengan baik.
+
+=== Language: Arabic (ar) ===
+App name: شاشة الضوء الأحمر
+Short description: يحوّل شاشتك إلى ضوء ليلي أحمر. يحافظ على رؤيتك الليلية.
+Full description:
+يملأ التطبيق شاشة الهاتف بضوء أحمر صافٍ. الضوء الأحمر أقل إزعاجاً للعين المعتادة على الظلام: اقرأ خريطة النجوم أو ابحث عن مفاتيحك دون أن تفقد رؤيتك الليلية.
+
+• ضوء أحمر بملء الشاشة فور فتح التطبيق
+• شريط للسطوع حتى الخافت جداً
+• شريط لدرجة الأحمر من الفاتح إلى الداكن
+• اضغط لإخفاء عناصر التحكم والإعلان
+• تبقى الشاشة مضاءة ما دام التطبيق مفتوحاً
+
+لعلم الفلك والتخييم والقراءة ليلاً أو كضوء لغرفة الطفل.
+
+من SUIT: تطبيق واحد، مهمة واحدة، بإتقان.
+
+=== Language: Japanese (ja-JP) ===
+App name: 赤色ライト画面
+Short description: 画面を赤い常夜灯に。暗さに慣れた目を守ります。
+Full description:
+スマホの画面を純粋な赤い光で満たします。赤い光は暗さに慣れた目への刺激が少ないので、夜間視力を保ったまま星図を読んだり鍵を探したりできます。
+
+• アプリを開くとすぐ全画面の赤い光
+• ごく暗くまで下げられる明るさスライダー
+• 明るい赤から深い赤まで選べるスライダー
+• タップで操作パネルと広告を非表示
+• アプリを開いている間は画面が消えません
+
+天体観測、キャンプ、夜の読書、子ども部屋の明かりに。
+
+SUIT製：ひとつのアプリに、ひとつの機能。
+
+=== Language: Korean (ko-KR) ===
+App name: 빨간 조명 화면
+Short description: 화면을 빨간 야간 조명으로 바꿉니다. 어둠에 익숙해진 눈을 지켜 줍니다.
+Full description:
+휴대폰 화면을 순수한 빨간빛으로 채웁니다. 빨간빛은 어둠에 적응한 눈에 자극이 적어, 야간 시력을 잃지 않고 별자리표를 읽거나 열쇠를 찾을 수 있습니다.
+
+• 앱을 열자마자 전체 화면 빨간 조명
+• 아주 어둡게까지 내릴 수 있는 밝기 조절
+• 밝은 빨강부터 짙은 빨강까지 세기 조절
+• 탭하면 조절 메뉴와 광고가 숨겨집니다
+• 앱이 열려 있는 동안 화면이 꺼지지 않습니다
+
+천체 관측, 캠핑, 밤 독서, 아기 방 조명에 좋습니다.
+
+SUIT 제작: 앱 하나, 기능 하나, 제대로.
+
+=== Language: Polish (pl-PL) ===
+App name: Czerwony ekran
+Short description: Zmienia ekran w czerwoną lampkę nocną. Chroni wzrok przyzwyczajony do ciemności.
+Full description:
+Czerwony ekran wypełnia ekran telefonu czystym czerwonym światłem. Czerwone światło mniej razi oczy przyzwyczajone do ciemności: czytaj mapę nieba albo szukaj kluczy bez utraty widzenia nocnego.
+
+• Czerwone światło na całym ekranie od razu po otwarciu
+• Suwak jasności, aż do bardzo słabego światła
+• Suwak poziomu czerwieni, od jasnej do głębokiej
+• Dotknij, aby ukryć suwaki i reklamę
+• Ekran nie gaśnie, gdy aplikacja jest otwarta
+
+Do astronomii, na biwak, do czytania w nocy albo jako lampka w pokoju dziecka.
+
+Od SUIT: jedna aplikacja, jedno zadanie, dobrze zrobione.
+
+=== Language: Dutch (nl-NL) ===
+App name: Rood licht scherm
+Short description: Maakt van je scherm een rood nachtlampje. Spaart je nachtzicht.
+Full description:
+Rood licht scherm vult het scherm van je telefoon met puur rood licht. Rood licht stoort ogen die aan het donker gewend zijn minder: lees een sterrenkaart of zoek je sleutels zonder je nachtzicht te verliezen.
+
+• Schermvullend rood licht zodra je de app opent
+• Schuifregelaar voor helderheid, tot heel zwak
+• Schuifregelaar voor het roodniveau, van felrood tot dieprood
+• Tik om de knoppen en de advertentie te verbergen
+• Het scherm blijft aan zolang de app open is
+
+Voor sterrenkijken, kamperen, 's nachts lezen of als lampje in de babykamer.
+
+Gemaakt door SUIT: één app, één taak, goed gedaan.
+
+=== Language: Romanian (ro) ===
+App name: Ecran cu lumină roșie
+Short description: Transformă ecranul într-o lumină roșie de noapte. Protejează vederea nocturnă.
+Full description:
+Ecran cu lumină roșie umple ecranul telefonului cu lumină roșie pură. Lumina roșie deranjează mai puțin ochii obișnuiți cu întunericul: citește o hartă a cerului sau caută-ți cheile fără să-ți pierzi vederea nocturnă.
+
+• Lumină roșie pe tot ecranul imediat ce deschizi aplicația
+• Cursor de luminozitate, până la foarte slab
+• Cursor pentru nivelul de roșu, de la aprins la închis
+• Atinge pentru a ascunde comenzile și reclama
+• Ecranul rămâne aprins cât timp aplicația e deschisă
+
+Pentru astronomie, camping, citit noaptea sau ca lumină în camera copilului.
+
+Creat de SUIT: o aplicație, o sarcină, bine făcută.
+
+=== Language: Thai (th) ===
+App name: หน้าจอแสงสีแดง
+Short description: เปลี่ยนหน้าจอเป็นไฟกลางคืนสีแดง ถนอมการมองเห็นในที่มืด
+Full description:
+แอปทำให้หน้าจอโทรศัพท์เต็มไปด้วยแสงสีแดงล้วน แสงสีแดงรบกวนดวงตาที่ชินกับความมืดน้อยกว่า จึงอ่านแผนที่ดาวหรือหากุญแจได้โดยไม่เสียการมองเห็นในที่มืด
+
+• แสงสีแดงเต็มหน้าจอทันทีที่เปิดแอป
+• แถบปรับความสว่าง ลดได้จนสลัวมาก
+• แถบปรับระดับสีแดง จากแดงสดถึงแดงเข้ม
+• แตะเพื่อซ่อนตัวควบคุมและโฆษณา
+• หน้าจอเปิดค้างไว้ตลอดขณะเปิดแอป
+
+เหมาะสำหรับดูดาว ตั้งแคมป์ อ่านหนังสือตอนกลางคืน หรือเป็นไฟในห้องเด็ก
+
+สร้างโดย SUIT: หนึ่งแอป หนึ่งหน้าที่ ทำได้ดี
+
+=== Language: Ukrainian (uk) ===
+App name: Червоний екран
+Short description: Перетворює екран на червоний нічник. Береже нічний зір.
+Full description:
+Застосунок заливає екран телефона чистим червоним світлом. Червоне світло менше заважає очам, що звикли до темряви: читайте зоряну карту чи шукайте ключі, не втрачаючи нічного зору.
+
+• Червоне світло на весь екран одразу після запуску
+• Повзунок яскравості, аж до дуже тьмяного
+• Повзунок рівня червоного, від яскравого до темного
+• Торкніться, щоб сховати налаштування й рекламу
+• Екран не гасне, поки застосунок відкрито
+
+Для астрономії, походів, читання вночі або як нічник у дитячій.
+
+Створено SUIT: один застосунок — одне завдання.
+
+=== Language: Vietnamese (vi) ===
+App name: Màn hình ánh sáng đỏ
+Short description: Biến màn hình thành đèn ngủ màu đỏ. Giữ khả năng nhìn trong bóng tối.
+Full description:
+Màn hình ánh sáng đỏ phủ kín màn hình điện thoại bằng ánh sáng đỏ thuần. Ánh sáng đỏ ít làm chói mắt đã quen với bóng tối: bạn có thể đọc bản đồ sao hoặc tìm chìa khóa mà không mất khả năng nhìn ban đêm.
+
+• Ánh sáng đỏ toàn màn hình ngay khi mở ứng dụng
+• Thanh chỉnh độ sáng, xuống tới rất mờ
+• Thanh chỉnh mức đỏ, từ đỏ tươi đến đỏ sẫm
+• Chạm để ẩn các nút điều chỉnh và quảng cáo
+• Màn hình luôn bật khi ứng dụng đang mở
+
+Dùng khi ngắm sao, cắm trại, đọc sách ban đêm hoặc làm đèn phòng em bé.
+
+Do SUIT phát triển: một ứng dụng, một việc, làm thật tốt.

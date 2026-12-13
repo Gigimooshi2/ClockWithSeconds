@@ -5,7 +5,7 @@
     <string name="magnetic_north">Utara magnetis</string>
     <string name="coordinates">Koordinat</string>
     <string name="allow_location">Izinkan lokasi</string>
-    <string name="need_location">Izinkan lokasi untuk melihat koordinat Anda. Data tetap di ponsel Anda.</string>
+    <string name="need_location">Izinkan lokasi untuk melihat koordinat Anda.</string>
     <string name="searching">Mencari lokasi Anda…</string>
     <string name="accuracy">Akurasi: ±%1$d m</string>
     <string name="copy">Salin</string>

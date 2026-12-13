@@ -5,7 +5,7 @@
     <string name="magnetic_north">Магнітна північ</string>
     <string name="coordinates">Координати</string>
     <string name="allow_location">Дозволити геолокацію</string>
-    <string name="need_location">Дозвольте геолокацію, щоб бачити координати. Вони залишаються на телефоні.</string>
+    <string name="need_location">Дозвольте геолокацію, щоб бачити координати.</string>
     <string name="searching">Визначаємо ваше місцезнаходження…</string>
     <string name="accuracy">Точність: ±%1$d м</string>
     <string name="copy">Копіювати</string>

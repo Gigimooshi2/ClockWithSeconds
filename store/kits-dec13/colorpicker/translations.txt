@@ -1,0 +1,271 @@
+=== Language: Spanish (Latin America) (es-419) ===
+App name: Selector de color con cámara
+Short description: Apunta la cámara a un color y obtén su código HEX, RGB y HSL. Toca para copiar.
+Full description:
+Selector de color con cámara lee el color de aquello a lo que apuntas con el teléfono.
+
+• El color en vivo bajo el anillo del centro de la imagen
+• Código HEX y valores RGB y HSL
+• Congela la lectura cuando tengas el color que quieres
+• Copia el código HEX con un toque
+• Una muestra grande para comparar a ojo
+
+La imagen de la cámara solo se analiza en tu teléfono para leer el color. No se graba, guarda ni envía nada. El color depende de la luz y de la cámara: tómalo como una aproximación cercana.
+
+Hecho por SUIT: una app, una tarea, bien hecha.
+
+=== Language: Portuguese (Brazil) (pt-BR) ===
+App name: Seletor de cores pela câmera
+Short description: Aponte a câmera para uma cor e veja o código HEX, RGB e HSL. Toque para copiar.
+Full description:
+Seletor de cores pela câmera lê a cor de qualquer coisa para a qual você aponta o celular.
+
+• A cor ao vivo sob o anel no centro da imagem
+• Código HEX e valores RGB e HSL
+• Congele a leitura quando tiver a cor desejada
+• Copie o código HEX com um toque
+• Uma amostra grande para comparar a olho
+
+A imagem da câmera só é analisada no seu celular para ler a cor. Nada é gravado, salvo ou enviado. A cor depende da luz e da câmera: considere a leitura uma boa aproximação.
+
+Feito pela SUIT: um app, uma tarefa, bem feita.
+
+=== Language: German (de-DE) ===
+App name: Farbwähler mit Kamera
+Short description: Kamera auf eine Farbe richten und HEX, RGB und HSL ablesen. Tippen zum Kopieren.
+Full description:
+Farbwähler mit Kamera liest die Farbe von allem, worauf du dein Handy richtest.
+
+• Die Live-Farbe unter dem Ring in der Bildmitte
+• HEX-Code sowie RGB- und HSL-Werte
+• Friere die Anzeige ein, wenn du die gewünschte Farbe hast
+• HEX-Code mit einem Tipp kopieren
+• Ein großes Farbfeld zum Vergleichen mit dem Auge
+
+Das Kamerabild wird nur auf deinem Handy ausgewertet, um die Farbe zu lesen. Nichts wird aufgenommen, gespeichert oder gesendet. Farben hängen vom Licht und von der Kamera ab: Der Wert ist eine gute Annäherung, keine Labormessung.
+
+Von SUIT: eine App, eine Aufgabe, gut gemacht.
+
+=== Language: Russian (ru-RU) ===
+App name: Пипетка цвета с камеры
+Short description: Наведите камеру на цвет и получите HEX, RGB и HSL. Нажмите, чтобы скопировать.
+Full description:
+Приложение определяет цвет того, на что вы наводите телефон.
+
+• Цвет в реальном времени под кольцом в центре кадра
+• Код HEX и значения RGB и HSL
+• Заморозьте показания, когда поймали нужный цвет
+• Копируйте код HEX одним нажатием
+• Большой образец для сравнения на глаз
+
+Изображение с камеры анализируется только на телефоне, чтобы определить цвет. Ничего не записывается, не сохраняется и не отправляется. Цвет зависит от освещения и камеры: считайте результат близким приближением.
+
+Сделано SUIT: одно приложение — одна задача.
+
+=== Language: Hebrew (iw-IL) ===
+App name: בוחר צבעים מהמצלמה
+Short description: מכוונים את המצלמה לצבע ומקבלים קוד HEX,‏ RGB ו-HSL. נגיעה מעתיקה.
+Full description:
+האפליקציה קוראת את הצבע של כל דבר שמכוונים אליו את הטלפון.
+
+• הצבע בזמן אמת מתחת לטבעת שבמרכז התמונה
+• קוד HEX וערכי RGB ו-HSL
+• מקפיאים את הקריאה כשמגיעים לצבע הרצוי
+• העתקת קוד ה-HEX בנגיעה אחת
+• דוגמית גדולה להשוואה בעין
+
+תמונת המצלמה נבדקת רק בטלפון כדי לקרוא את הצבע. שום דבר לא מוקלט, לא נשמר ולא נשלח. הצבע תלוי בתאורה ובמצלמה, ולכן זו התאמה קרובה ולא מדידת מעבדה.
+
+נוצר על ידי SUIT: אפליקציה אחת, משימה אחת, עשויה היטב.
+
+=== Language: Italian (it-IT) ===
+App name: Selettore colori da fotocamera
+Short description: Punta la fotocamera su un colore e ottieni HEX, RGB e HSL. Tocca per copiare.
+Full description:
+Selettore colori da fotocamera legge il colore di ciò verso cui punti il telefono.
+
+• Il colore dal vivo sotto l'anello al centro dell'immagine
+• Codice HEX e valori RGB e HSL
+• Blocca la lettura quando hai il colore che vuoi
+• Copia il codice HEX con un tocco
+• Un campione grande per confrontare a occhio
+
+L'immagine della fotocamera viene analizzata solo sul telefono per leggere il colore. Nulla viene registrato, salvato o inviato. Il colore dipende dalla luce e dalla fotocamera: consideralo una buona approssimazione.
+
+Creata da SUIT: un'app, un compito, fatto bene.
+
+=== Language: Turkish (tr-TR) ===
+App name: Kameradan Renk Seçici
+Short description: Kamerayı bir renge tutun; HEX, RGB ve HSL kodunu alın. Kopyalamak için dokunun.
+Full description:
+Kameradan Renk Seçici, telefonunuzu tuttuğunuz şeyin rengini okur.
+
+• Görüntünün ortasındaki halkanın altındaki canlı renk
+• HEX kodu, RGB ve HSL değerleri
+• İstediğiniz rengi yakalayınca okumayı dondurun
+• HEX kodunu tek dokunuşla kopyalayın
+• Gözle karşılaştırmak için büyük renk örneği
+
+Kamera görüntüsü yalnızca rengi okumak için telefonunuzda incelenir. Hiçbir şey kaydedilmez, saklanmaz veya gönderilmez. Renk ışığa ve kameraya bağlıdır: sonucu yakın bir eşleşme olarak düşünün.
+
+SUIT tarafından: tek uygulama, tek iş, iyi yapılmış.
+
+=== Language: Indonesian (id) ===
+App name: Pemilih Warna dari Kamera
+Short description: Arahkan kamera ke warna apa pun, dapatkan kode HEX, RGB, HSL. Ketuk untuk salin.
+Full description:
+Pemilih Warna dari Kamera membaca warna benda apa pun yang Anda bidik dengan ponsel.
+
+• Warna langsung di bawah cincin di tengah gambar
+• Kode HEX serta nilai RGB dan HSL
+• Bekukan pembacaan saat warna yang diinginkan sudah dapat
+• Salin kode HEX dengan sekali ketuk
+• Contoh warna besar untuk dibandingkan dengan mata
+
+Gambar kamera hanya diperiksa di ponsel Anda untuk membaca warna. Tidak ada yang direkam, disimpan, atau dikirim. Warna bergantung pada cahaya dan kamera: anggap hasilnya sebagai perkiraan yang dekat.
+
+Dibuat oleh SUIT: satu aplikasi, satu tugas, dikerjakan dengan baik.
+
+=== Language: Arabic (ar) ===
+App name: منتقي الألوان من الكاميرا
+Short description: وجّه الكاميرا إلى أي لون واحصل على رمز HEX و RGB و HSL. اضغط للنسخ.
+Full description:
+يقرأ التطبيق لون أي شيء توجّه هاتفك نحوه.
+
+• اللون المباشر تحت الحلقة في وسط الصورة
+• رمز HEX وقيم RGB و HSL
+• ثبّت القراءة عندما تصل إلى اللون المطلوب
+• انسخ رمز HEX بضغطة واحدة
+• عيّنة كبيرة للمقارنة بالعين
+
+تُحلَّل صورة الكاميرا على هاتفك فقط لقراءة اللون. لا يُسجَّل أو يُحفظ أو يُرسل أي شيء. يعتمد اللون على الإضاءة والكاميرا، فاعتبر القراءة تقريباً قريباً.
+
+من SUIT: تطبيق واحد، مهمة واحدة، بإتقان.
+
+=== Language: Japanese (ja-JP) ===
+App name: カメラでカラーピッカー
+Short description: カメラを色に向けるだけで HEX・RGB・HSL を表示。タップでコピー。
+Full description:
+スマホを向けたものの色を読み取ります。
+
+• 映像中央のリングの下の色をリアルタイム表示
+• HEXコードとRGB・HSLの値
+• 欲しい色が出たら表示を固定
+• ワンタップでHEXコードをコピー
+• 目で見比べられる大きな色見本
+
+カメラの映像は色を読み取るために端末内で処理されるだけで、録画・保存・送信は一切しません。色は光やカメラによって変わるため、近い値の目安としてお使いください。
+
+SUIT製：ひとつのアプリに、ひとつの機能。
+
+=== Language: Korean (ko-KR) ===
+App name: 카메라 색상 추출기
+Short description: 카메라를 색에 비추면 HEX, RGB, HSL 코드를 보여 줍니다. 탭하면 복사.
+Full description:
+휴대폰이 향한 대상의 색을 읽어 줍니다.
+
+• 화면 가운데 고리 아래의 색을 실시간으로 표시
+• HEX 코드와 RGB, HSL 값
+• 원하는 색이 나오면 값 고정
+• 한 번의 탭으로 HEX 코드 복사
+• 눈으로 비교할 수 있는 큰 색상 견본
+
+카메라 영상은 색을 읽기 위해 휴대폰 안에서만 처리됩니다. 아무것도 녹화, 저장, 전송되지 않습니다. 색은 조명과 카메라에 따라 달라지므로 가까운 근삿값으로 보세요.
+
+SUIT 제작: 앱 하나, 기능 하나, 제대로.
+
+=== Language: Polish (pl-PL) ===
+App name: Próbnik kolorów z aparatu
+Short description: Skieruj aparat na kolor i poznaj kod HEX, RGB i HSL. Dotknij, aby skopiować.
+Full description:
+Próbnik kolorów z aparatu odczytuje kolor tego, na co skierujesz telefon.
+
+• Kolor na żywo pod pierścieniem na środku obrazu
+• Kod HEX oraz wartości RGB i HSL
+• Zatrzymaj odczyt, gdy masz właściwy kolor
+• Skopiuj kod HEX jednym dotknięciem
+• Duża próbka do porównania na oko
+
+Obraz z aparatu jest analizowany tylko w telefonie, aby odczytać kolor. Nic nie jest nagrywane, zapisywane ani wysyłane. Kolor zależy od światła i aparatu: traktuj wynik jako bliskie przybliżenie.
+
+Od SUIT: jedna aplikacja, jedno zadanie, dobrze zrobione.
+
+=== Language: Dutch (nl-NL) ===
+App name: Kleurkiezer met camera
+Short description: Richt de camera op een kleur en zie HEX, RGB en HSL. Tik om te kopiëren.
+Full description:
+Kleurkiezer met camera leest de kleur van alles waar je je telefoon op richt.
+
+• De live kleur onder de ring in het midden van het beeld
+• HEX-code en RGB- en HSL-waarden
+• Bevries de meting als je de gewenste kleur hebt
+• Kopieer de HEX-code met één tik
+• Een groot kleurvlak om op het oog te vergelijken
+
+Het camerabeeld wordt alleen op je telefoon bekeken om de kleur te lezen. Er wordt niets opgenomen, opgeslagen of verzonden. Kleur hangt af van het licht en je camera: zie de meting als een goede benadering.
+
+Gemaakt door SUIT: één app, één taak, goed gedaan.
+
+=== Language: Romanian (ro) ===
+App name: Selector de culori cu camera
+Short description: Îndreaptă camera spre o culoare și vezi HEX, RGB și HSL. Atinge și copiază.
+Full description:
+Selector de culori cu camera citește culoarea oricărui lucru spre care îndrepți telefonul.
+
+• Culoarea în timp real sub inelul din mijlocul imaginii
+• Cod HEX și valori RGB și HSL
+• Îngheață citirea când ai culoarea dorită
+• Copiază codul HEX dintr-o atingere
+• O mostră mare pentru comparat din ochi
+
+Imaginea camerei este analizată doar pe telefon pentru a citi culoarea. Nimic nu se înregistrează, nu se salvează și nu se trimite. Culoarea depinde de lumină și de cameră: consideră rezultatul o aproximare apropiată.
+
+Creat de SUIT: o aplicație, o sarcină, bine făcută.
+
+=== Language: Thai (th) ===
+App name: ตัวเลือกสีจากกล้อง
+Short description: เล็งกล้องไปที่สีใดก็ได้เพื่อดูรหัส HEX, RGB และ HSL แตะเพื่อคัดลอก
+Full description:
+แอปอ่านค่าสีของสิ่งที่คุณเล็งโทรศัพท์ไป
+
+• สีแบบเรียลไทม์ใต้วงแหวนกลางภาพ
+• รหัส HEX และค่า RGB กับ HSL
+• หยุดค่าไว้เมื่อได้สีที่ต้องการ
+• คัดลอกรหัส HEX ได้ในแตะเดียว
+• ตัวอย่างสีขนาดใหญ่ไว้เทียบด้วยตา
+
+ภาพจากกล้องถูกใช้ภายในโทรศัพท์ของคุณเพื่ออ่านค่าสีเท่านั้น ไม่มีการบันทึก จัดเก็บ หรือส่งออก สีขึ้นกับแสงและกล้อง จึงควรถือเป็นค่าประมาณที่ใกล้เคียง
+
+สร้างโดย SUIT: หนึ่งแอป หนึ่งหน้าที่ ทำได้ดี
+
+=== Language: Ukrainian (uk) ===
+App name: Піпетка кольору з камери
+Short description: Наведіть камеру на колір і отримайте HEX, RGB та HSL. Торкніться й скопіюйте.
+Full description:
+Застосунок визначає колір того, на що ви наводите телефон.
+
+• Колір у реальному часі під кільцем у центрі кадру
+• Код HEX і значення RGB та HSL
+• Заморозьте показник, коли знайшли потрібний колір
+• Копіюйте код HEX одним дотиком
+• Великий зразок для порівняння на око
+
+Зображення з камери аналізується лише на телефоні, щоб визначити колір. Нічого не записується, не зберігається і не надсилається. Колір залежить від освітлення й камери: сприймайте результат як близьке наближення.
+
+Створено SUIT: один застосунок — одне завдання.
+
+=== Language: Vietnamese (vi) ===
+App name: Chọn màu từ camera
+Short description: Hướng camera vào một màu để xem mã HEX, RGB và HSL. Chạm để sao chép.
+Full description:
+Chọn màu từ camera đọc màu của bất cứ thứ gì bạn hướng điện thoại vào.
+
+• Màu trực tiếp dưới vòng tròn ở giữa hình
+• Mã HEX cùng giá trị RGB và HSL
+• Giữ kết quả khi đã có màu bạn muốn
+• Sao chép mã HEX chỉ với một chạm
+• Ô màu lớn để so sánh bằng mắt
+
+Hình ảnh camera chỉ được xử lý trên điện thoại để đọc màu. Không có gì được ghi, lưu hay gửi đi. Màu phụ thuộc vào ánh sáng và camera: hãy xem kết quả là giá trị gần đúng.
+
+Do SUIT phát triển: một ứng dụng, một việc, làm thật tốt.

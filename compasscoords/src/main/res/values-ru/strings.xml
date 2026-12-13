@@ -5,7 +5,7 @@
     <string name="magnetic_north">Магнитный север</string>
     <string name="coordinates">Координаты</string>
     <string name="allow_location">Разрешить геолокацию</string>
-    <string name="need_location">Разрешите геолокацию, чтобы видеть координаты. Они остаются на телефоне.</string>
+    <string name="need_location">Разрешите геолокацию, чтобы видеть координаты.</string>
     <string name="searching">Определяем местоположение…</string>
     <string name="accuracy">Точность: ±%1$d м</string>
     <string name="copy">Копировать</string>

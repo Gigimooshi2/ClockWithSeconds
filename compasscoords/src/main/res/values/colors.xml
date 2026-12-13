@@ -3,4 +3,5 @@
     <color name="colorPrimaryDark">#004D40</color>
     <color name="colorAccent">#D32F2F</color>
     <color name="card">#E0F2F1</color>
+    <color name="bar">#00695C</color>
 </resources>

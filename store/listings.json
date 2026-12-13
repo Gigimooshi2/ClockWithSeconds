@@ -143,5 +143,35 @@
   "title": "Chovihar and Navkarsi Time",
   "short": "Today's navkarsi, porsi and chovihar (sunset) times for your city.",
   "full": "Chovihar and Navkarsi Time shows the day's pachchakhan times for your city, worked out from sunrise and sunset.\n\nTIMES SHOWN\n• Sunrise\n• Navkarsi: 48 minutes after sunrise\n• Porsi, Sadh Porsi, Purimaddh and Avaddh\n• Chovihar: sunset\n\nFEATURES\n• More than 120 cities: Mumbai, Ahmedabad, Surat, Rajkot, Pune, Jaipur, Indore, Delhi, Bengaluru, Chennai, Kolkata, Palitana, Shikharji and more, plus cities abroad such as London, Leicester, Nairobi, Dubai, New York and Toronto\n• Any other place by latitude and longitude\n• Countdown to navkarsi in the morning and to chovihar in the evening\n• Look at tomorrow or any other day\n• No location permission needed, works offline\n• In English, Hindi, Gujarati, Marathi and 17 more languages\n\nTimes are rounded to the safe side: morning times up, sunset down. They can differ by a minute or two from your panchang. When in doubt, follow your sangh.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
+ },
+ "weathernearme": {
+  "title": "Weather Near Me",
+  "short": "The weather where you are, right now. Next hours and next 7 days. No sign-up.",
+  "full": "Weather Near Me shows the weather where you are the moment you open it. No account, no setup, one screen.\n\nWHAT YOU GET\n• The temperature and the sky where you are, in large type\n• The next 24 hours, hour by hour\n• The next 7 days with highs and lows\n• Wind, humidity and rain in the next hour\n• Type any city if you want the weather somewhere else\n• °C or °F with one tap\n• Light and dark mode, 18 languages\n\nGOOD TO KNOW\nThe app asks for your approximate location only, to fetch the forecast for your area (rounded to about 1 km). If you prefer not to share it, type a city instead.\n\nWeather data: MET Norway (CC BY 4.0).\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
+ },
+ "invisiblechar": {
+  "title": "Invisible Character",
+  "short": "Copy an invisible character (blank text) in one tap. For names, chats, bios.",
+  "full": "Invisible Character copies a blank character to your clipboard in one tap. Paste it wherever an app refuses to accept an empty name or message.\n\nWHAT YOU GET\n• One big Copy button\n• Three kinds of blank: the standard blank character (Hangul filler, U+3164), the Braille blank (U+2800) and the zero-width space (U+200B)\n• Copy 1 to 20 at once\n• A test box that counts what you pasted\n• Share the blank text straight to another app\n• Works offline, in 18 languages\n\nUSED FOR\nEmpty names in games, blank messages and statuses, invisible spacing in bios and captions.\n\nGOOD TO KNOW\nEach app decides which blank characters it accepts. If one kind does not work, try another.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
+ },
+ "redlight": {
+  "title": "Red Light Screen",
+  "short": "Turns your screen into a red night light. Keeps your night vision.",
+  "full": "Red Light Screen fills your phone's screen with pure red light. Red light is easier on eyes that are used to the dark, so you can read a star chart, find your keys or check on a sleeping baby without losing your night vision.\n\nWHAT YOU GET\n• A full-screen red light the moment you open the app\n• Brightness slider, down to very dim\n• Red level slider, from bright red to deep red\n• Tap to hide the controls and the ad for a clean red screen\n• The screen stays on while the app is open\n• No permissions needed\n\nUSED FOR\nAstronomy and stargazing, camping, reading at night, a nursery light.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
+ },
+ "compasscoords": {
+  "title": "Compass with Coordinates",
+  "short": "A clear compass with your GPS coordinates below it. Copy or share them.",
+  "full": "Compass with Coordinates shows which way you are facing and exactly where you are, on one screen.\n\nWHAT YOU GET\n• A large, steady compass with the heading in degrees (for example 278° W)\n• True north when your location is known, magnetic north otherwise\n• Your latitude and longitude in decimal degrees and in degrees, minutes and seconds\n• GPS accuracy in metres\n• Copy the coordinates or share them with a map link\n• The compass and the coordinates work without internet\n\nGOOD TO KNOW\nPrecise location is what this app is for: it is used to show your coordinates and to correct the compass to true north. The app keeps no history of where you have been, and you choose when to share your coordinates. The compass needs a phone with a magnetic sensor. If it points the wrong way, move the phone in a figure 8.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
+ },
+ "colorpicker": {
+  "title": "Color Picker from Camera",
+  "short": "Point the camera at any color and get its HEX, RGB and HSL code. Tap to copy.",
+  "full": "Color Picker from Camera reads the color of whatever you point your phone at.\n\nWHAT YOU GET\n• The live color under the ring in the middle of the picture\n• HEX code, RGB and HSL values\n• Freeze the reading when you have the color you want\n• Copy the HEX code with one tap\n• A large swatch so you can compare by eye\n\nUSED FOR\nMatching paint, fabric and thread, picking colors for a design, web and app work, art and crafts.\n\nGOOD TO KNOW\nThe camera picture is only looked at on your phone to read the color. Nothing is recorded, saved or sent. Colors depend on the light and on your camera, so treat the reading as a close match, not a lab measurement.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
+ },
+ "extradim": {
+  "title": "Extra Dim",
+  "short": "Makes your screen darker than the lowest brightness. For reading at night.",
+  "full": "Extra Dim makes your screen darker than the lowest brightness setting. Useful in bed, in a cinema or on a night flight, and on phones that do not have Android's built-in Extra dim.\n\nWHAT YOU GET\n• One switch to dim the whole screen, in every app\n• A slider to choose how dark\n• Remembers your level\n• No account, no setup\n\nGOOD TO KNOW\nTo darken other apps, Extra Dim asks for the \"display over other apps\" permission. It draws a see-through dark layer and nothing else: it does not read your screen. Android 12 and later limit the layer to 80% so that touches keep working, and Android hides such layers on a few system screens, such as permission prompts. Open the app to turn dimming off.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
  }
 }

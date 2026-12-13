@@ -8,7 +8,7 @@
     <string name="magnetic_north">Magnetic north</string>
     <string name="coordinates">Coordinates</string>
     <string name="allow_location">Allow location</string>
-    <string name="need_location">Allow location to see your coordinates. They stay on your phone.</string>
+    <string name="need_location">Allow location to see your coordinates.</string>
     <string name="searching">Looking for your location…</string>
     <string name="accuracy">Accuracy: ±%1$d m</string>
     <string name="copy">Copy</string>

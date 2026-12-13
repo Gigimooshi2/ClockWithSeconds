@@ -5,7 +5,7 @@
     <string name="magnetic_north">Nord magnetico</string>
     <string name="coordinates">Coordinate</string>
     <string name="allow_location">Consenti posizione</string>
-    <string name="need_location">Consenti la posizione per vedere le tue coordinate. Restano sul telefono.</string>
+    <string name="need_location">Consenti la posizione per vedere le tue coordinate.</string>
     <string name="searching">Ricerca della posizione…</string>
     <string name="accuracy">Precisione: ±%1$d m</string>
     <string name="copy">Copia</string>

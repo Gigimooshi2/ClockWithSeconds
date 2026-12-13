@@ -1,0 +1,288 @@
+=== Language: Spanish (Latin America) (es-419) ===
+App name: El tiempo cerca de mí
+Short description: El tiempo donde estás, ahora mismo. Próximas horas y 7 días. Sin registro.
+Full description:
+El tiempo cerca de mí muestra el tiempo donde estás en cuanto abres la app. Sin cuenta, sin ajustes, una sola pantalla.
+
+• La temperatura y el cielo donde estás, en grande
+• Las próximas 24 horas, hora a hora
+• Los próximos 7 días con máximas y mínimas
+• Viento, humedad y lluvia en la próxima hora
+• Escribe cualquier ciudad si quieres otro lugar
+• °C o °F con un toque
+
+La app solo pide tu ubicación aproximada, redondeada a 1 km, para traer el pronóstico de tu zona. Datos del tiempo: MET Norway (CC BY 4.0).
+
+Hecho por SUIT: una app, una tarea, bien hecha.
+
+=== Language: Portuguese (Brazil) (pt-BR) ===
+App name: Tempo perto de mim
+Short description: O tempo onde você está, agora. Próximas horas e 7 dias. Sem cadastro.
+Full description:
+Tempo perto de mim mostra o tempo onde você está assim que abre o app. Sem conta, sem ajustes, uma tela só.
+
+• A temperatura e o céu onde você está, em letras grandes
+• As próximas 24 horas, hora a hora
+• Os próximos 7 dias com máximas e mínimas
+• Vento, umidade e chuva na próxima hora
+• Digite qualquer cidade se quiser outro lugar
+• °C ou °F com um toque
+
+O app pede apenas sua localização aproximada, arredondada para cerca de 1 km, para buscar a previsão da sua região. Dados do tempo: MET Norway (CC BY 4.0).
+
+Feito pela SUIT: um app, uma tarefa, bem feita.
+
+=== Language: German (de-DE) ===
+App name: Wetter in meiner Nähe
+Short description: Das Wetter dort, wo du bist. Nächste Stunden und 7 Tage. Ohne Anmeldung.
+Full description:
+Wetter in meiner Nähe zeigt sofort das Wetter an deinem Standort. Kein Konto, keine Einrichtung, ein Bildschirm.
+
+• Temperatur und Himmel an deinem Standort in großer Schrift
+• Die nächsten 24 Stunden, Stunde für Stunde
+• Die nächsten 7 Tage mit Höchst- und Tiefstwerten
+• Wind, Luftfeuchtigkeit und Regen in der nächsten Stunde
+• Oder gib eine beliebige Stadt ein
+• °C oder °F mit einem Tipp
+
+Die App fragt nur nach dem ungefähren Standort, gerundet auf etwa 1 km, um die Vorhersage für deine Gegend zu laden. Wetterdaten: MET Norway (CC BY 4.0).
+
+Von SUIT: eine App, eine Aufgabe, gut gemacht.
+
+=== Language: Russian (ru-RU) ===
+App name: Погода рядом со мной
+Short description: Погода там, где вы сейчас. Ближайшие часы и 7 дней. Без регистрации.
+Full description:
+Приложение сразу показывает погоду там, где вы находитесь. Без аккаунта и настроек, один экран.
+
+• Температура и небо рядом с вами крупным шрифтом
+• Ближайшие 24 часа по часам
+• Следующие 7 дней с максимумом и минимумом
+• Ветер, влажность и дождь в ближайший час
+• Можно ввести любой город
+• °C или °F одним нажатием
+
+Приложение запрашивает только примерное местоположение, округлённое до 1 км, чтобы загрузить прогноз для вашего района. Данные о погоде: MET Norway (CC BY 4.0).
+
+Сделано SUIT: одно приложение — одна задача.
+
+=== Language: Hebrew (iw-IL) ===
+App name: מזג אוויר קרוב אליי
+Short description: מזג האוויר איפה שאתם, עכשיו. השעות הקרובות ו-7 ימים. בלי הרשמה.
+Full description:
+האפליקציה מציגה את מזג האוויר במקום שבו אתם נמצאים מיד כשפותחים אותה. בלי חשבון, בלי הגדרות, מסך אחד.
+
+• הטמפרטורה והשמיים במקום שלכם, באותיות גדולות
+• 24 השעות הקרובות, שעה אחרי שעה
+• 7 הימים הקרובים עם מקסימום ומינימום
+• רוח, לחות וגשם בשעה הקרובה
+• אפשר להקליד כל עיר
+• ‎°C או ‎°F בנגיעה אחת
+
+האפליקציה מבקשת רק מיקום משוער, מעוגל לכקילומטר, כדי להביא את התחזית לאזור שלכם. נתוני מזג האוויר: MET Norway (CC BY 4.0).
+
+נוצר על ידי SUIT: אפליקציה אחת, משימה אחת, עשויה היטב.
+
+=== Language: Italian (it-IT) ===
+App name: Meteo vicino a me
+Short description: Il meteo dove sei, adesso. Prossime ore e 7 giorni. Senza registrazione.
+Full description:
+Meteo vicino a me mostra il meteo dove ti trovi appena apri l'app. Nessun account, nessuna configurazione, una sola schermata.
+
+• Temperatura e cielo dove sei, in caratteri grandi
+• Le prossime 24 ore, ora per ora
+• I prossimi 7 giorni con massime e minime
+• Vento, umidità e pioggia nella prossima ora
+• Scrivi una città se vuoi un altro luogo
+• °C o °F con un tocco
+
+L'app chiede solo la posizione approssimativa, arrotondata a circa 1 km, per scaricare le previsioni della tua zona. Dati meteo: MET Norway (CC BY 4.0).
+
+Creata da SUIT: un'app, un compito, fatto bene.
+
+=== Language: Turkish (tr-TR) ===
+App name: Yakınımdaki Hava Durumu
+Short description: Bulunduğunuz yerde hava, şu an. Sonraki saatler ve 7 gün. Kayıt yok.
+Full description:
+Yakınımdaki Hava Durumu, uygulamayı açar açmaz bulunduğunuz yerdeki havayı gösterir. Hesap yok, kurulum yok, tek ekran.
+
+• Bulunduğunuz yerde sıcaklık ve gökyüzü, büyük yazıyla
+• Önümüzdeki 24 saat, saat saat
+• Önümüzdeki 7 gün, en yüksek ve en düşük sıcaklıklarla
+• Rüzgâr, nem ve önümüzdeki saatte yağış
+• İsterseniz herhangi bir şehri yazın
+• Tek dokunuşla °C veya °F
+
+Uygulama yalnızca yaklaşık konumunuzu ister; bölgenizin tahminini almak için yaklaşık 1 km'ye yuvarlanır. Hava verileri: MET Norway (CC BY 4.0).
+
+SUIT tarafından: tek uygulama, tek iş, iyi yapılmış.
+
+=== Language: Indonesian (id) ===
+App name: Cuaca di Sekitar Saya
+Short description: Cuaca di tempat Anda, sekarang. Beberapa jam dan 7 hari ke depan. Tanpa daftar.
+Full description:
+Cuaca di Sekitar Saya menampilkan cuaca di tempat Anda begitu aplikasi dibuka. Tanpa akun, tanpa pengaturan, satu layar.
+
+• Suhu dan langit di tempat Anda, dengan huruf besar
+• 24 jam ke depan, jam demi jam
+• 7 hari ke depan dengan suhu tertinggi dan terendah
+• Angin, kelembapan, dan hujan satu jam ke depan
+• Atau ketik nama kota mana pun
+• °C atau °F dengan sekali ketuk
+
+Aplikasi hanya meminta lokasi perkiraan, dibulatkan sekitar 1 km, untuk mengambil prakiraan di daerah Anda. Data cuaca: MET Norway (CC BY 4.0).
+
+Dibuat oleh SUIT: satu aplikasi, satu tugas, dikerjakan dengan baik.
+
+=== Language: Arabic (ar) ===
+App name: الطقس بالقرب مني
+Short description: الطقس في مكانك الآن. الساعات القادمة و7 أيام. بدون تسجيل.
+Full description:
+يعرض التطبيق الطقس في مكانك فور فتحه. بلا حساب ولا إعدادات، شاشة واحدة.
+
+• درجة الحرارة وحالة السماء في مكانك بخط كبير
+• الساعات الـ24 القادمة ساعة بساعة
+• الأيام السبعة القادمة مع العظمى والصغرى
+• الرياح والرطوبة والمطر خلال الساعة القادمة
+• أو اكتب اسم أي مدينة
+• °C أو °F بضغطة واحدة
+
+يطلب التطبيق موقعك التقريبي فقط، مقرّباً إلى نحو 1 كم، لجلب توقعات منطقتك. بيانات الطقس: MET Norway (CC BY 4.0).
+
+من SUIT: تطبيق واحد، مهمة واحدة، بإتقان.
+
+=== Language: Japanese (ja-JP) ===
+App name: 近くの天気
+Short description: 今いる場所の天気をすぐ表示。今後の数時間と7日間。登録不要。
+Full description:
+アプリを開くと、今いる場所の天気がすぐに表示されます。アカウントも設定も不要、画面はひとつだけ。
+
+• 今いる場所の気温と空模様を大きな文字で表示
+• 今後24時間を1時間ごとに
+• 今後7日間の最高・最低気温
+• 風、湿度、今後1時間の雨量
+• 都市名を入力して他の場所も確認
+• ワンタップで°C / °F切り替え
+
+アプリが求めるのはおおよその位置情報だけです。約1kmに丸めて、その地域の予報の取得にのみ使います。気象データ: MET Norway (CC BY 4.0)。
+
+SUIT製：ひとつのアプリに、ひとつの機能。
+
+=== Language: Korean (ko-KR) ===
+App name: 내 주변 날씨
+Short description: 지금 있는 곳의 날씨. 앞으로 몇 시간과 7일 예보. 가입 불필요.
+Full description:
+앱을 열면 지금 있는 곳의 날씨가 바로 보입니다. 계정도 설정도 필요 없는 한 화면.
+
+• 현재 위치의 기온과 하늘 상태를 큰 글씨로
+• 앞으로 24시간, 시간별 예보
+• 앞으로 7일, 최고·최저 기온
+• 바람, 습도, 앞으로 1시간 강수량
+• 원하는 도시 이름을 입력할 수도 있습니다
+• 한 번의 탭으로 °C / °F 전환
+
+앱은 대략적인 위치만 요청하며, 약 1km 단위로 반올림해 해당 지역 예보를 가져오는 데에만 사용합니다. 날씨 데이터: MET Norway (CC BY 4.0).
+
+SUIT 제작: 앱 하나, 기능 하나, 제대로.
+
+=== Language: Polish (pl-PL) ===
+App name: Pogoda w pobliżu
+Short description: Pogoda tam, gdzie jesteś, teraz. Najbliższe godziny i 7 dni. Bez rejestracji.
+Full description:
+Pogoda w pobliżu pokazuje pogodę w Twojej okolicy od razu po otwarciu. Bez konta, bez konfiguracji, jeden ekran.
+
+• Temperatura i niebo w Twojej okolicy dużą czcionką
+• Najbliższe 24 godziny, godzina po godzinie
+• Najbliższe 7 dni z temperaturą maksymalną i minimalną
+• Wiatr, wilgotność i deszcz w najbliższej godzinie
+• Możesz też wpisać dowolne miasto
+• °C lub °F jednym dotknięciem
+
+Aplikacja prosi tylko o przybliżoną lokalizację, zaokrągloną do około 1 km, aby pobrać prognozę dla Twojej okolicy. Dane pogodowe: MET Norway (CC BY 4.0).
+
+Od SUIT: jedna aplikacja, jedno zadanie, dobrze zrobione.
+
+=== Language: Dutch (nl-NL) ===
+App name: Weer bij mij in de buurt
+Short description: Het weer waar je nu bent. Komende uren en 7 dagen. Geen account nodig.
+Full description:
+Weer bij mij in de buurt toont het weer op jouw plek zodra je de app opent. Geen account, geen instellingen, één scherm.
+
+• Temperatuur en lucht op jouw plek, in grote letters
+• De komende 24 uur, uur voor uur
+• De komende 7 dagen met maximum en minimum
+• Wind, luchtvochtigheid en regen in het komende uur
+• Of typ een willekeurige stad
+• °C of °F met één tik
+
+De app vraagt alleen je locatie bij benadering, afgerond op ongeveer 1 km, om de verwachting voor jouw omgeving op te halen. Weergegevens: MET Norway (CC BY 4.0).
+
+Gemaakt door SUIT: één app, één taak, goed gedaan.
+
+=== Language: Romanian (ro) ===
+App name: Vremea lângă mine
+Short description: Vremea acolo unde ești, acum. Următoarele ore și 7 zile. Fără cont.
+Full description:
+Vremea lângă mine arată vremea din locul în care ești imediat ce deschizi aplicația. Fără cont, fără setări, un singur ecran.
+
+• Temperatura și cerul din locul tău, cu litere mari
+• Următoarele 24 de ore, oră cu oră
+• Următoarele 7 zile cu maxime și minime
+• Vânt, umiditate și ploaie în următoarea oră
+• Sau scrie orice oraș
+• °C sau °F dintr-o atingere
+
+Aplicația cere doar locația aproximativă, rotunjită la circa 1 km, pentru a aduce prognoza zonei tale. Date meteo: MET Norway (CC BY 4.0).
+
+Creat de SUIT: o aplicație, o sarcină, bine făcută.
+
+=== Language: Thai (th) ===
+App name: สภาพอากาศใกล้ฉัน
+Short description: สภาพอากาศตรงที่คุณอยู่ ตอนนี้ ชั่วโมงถัดไปและ 7 วัน ไม่ต้องสมัคร
+Full description:
+แอปแสดงสภาพอากาศตรงที่คุณอยู่ทันทีที่เปิด ไม่ต้องมีบัญชี ไม่ต้องตั้งค่า มีหน้าจอเดียว
+
+• อุณหภูมิและท้องฟ้าตรงที่คุณอยู่ ตัวเลขขนาดใหญ่
+• 24 ชั่วโมงถัดไป รายชั่วโมง
+• 7 วันถัดไป พร้อมอุณหภูมิสูงสุดและต่ำสุด
+• ลม ความชื้น และฝนในชั่วโมงถัดไป
+• หรือพิมพ์ชื่อเมืองใดก็ได้
+• สลับ °C หรือ °F ได้ในแตะเดียว
+
+แอปขอเพียงตำแหน่งโดยประมาณ ปัดเศษราว 1 กม. เพื่อดึงพยากรณ์ของพื้นที่คุณเท่านั้น ข้อมูลสภาพอากาศ: MET Norway (CC BY 4.0)
+
+สร้างโดย SUIT: หนึ่งแอป หนึ่งหน้าที่ ทำได้ดี
+
+=== Language: Ukrainian (uk) ===
+App name: Погода поруч зі мною
+Short description: Погода там, де ви зараз. Найближчі години та 7 днів. Без реєстрації.
+Full description:
+Застосунок одразу показує погоду там, де ви перебуваєте. Без облікового запису й налаштувань, один екран.
+
+• Температура й небо поруч із вами великим шрифтом
+• Найближчі 24 години, година за годиною
+• Наступні 7 днів з максимумом і мінімумом
+• Вітер, вологість і дощ у найближчу годину
+• Можна ввести будь-яке місто
+• °C або °F одним дотиком
+
+Застосунок запитує лише приблизне місцезнаходження, округлене до 1 км, щоб завантажити прогноз для вашого району. Дані про погоду: MET Norway (CC BY 4.0).
+
+Створено SUIT: один застосунок — одне завдання.
+
+=== Language: Vietnamese (vi) ===
+App name: Thời tiết gần tôi
+Short description: Thời tiết nơi bạn đang ở, ngay lúc này. Các giờ tới và 7 ngày. Không đăng ký.
+Full description:
+Thời tiết gần tôi hiển thị thời tiết nơi bạn đang ở ngay khi mở ứng dụng. Không tài khoản, không cài đặt, chỉ một màn hình.
+
+• Nhiệt độ và bầu trời nơi bạn ở, chữ lớn
+• 24 giờ tới, theo từng giờ
+• 7 ngày tới với nhiệt độ cao nhất và thấp nhất
+• Gió, độ ẩm và mưa trong giờ tới
+• Hoặc nhập tên bất kỳ thành phố nào
+• °C hoặc °F chỉ với một chạm
+
+Ứng dụng chỉ xin vị trí gần đúng, làm tròn khoảng 1 km, để lấy dự báo cho khu vực của bạn. Dữ liệu thời tiết: MET Norway (CC BY 4.0).
+
+Do SUIT phát triển: một ứng dụng, một việc, làm thật tốt.

@@ -5,7 +5,7 @@
     <string name="magnetic_north">ทิศเหนือแม่เหล็ก</string>
     <string name="coordinates">พิกัด</string>
     <string name="allow_location">อนุญาตตำแหน่ง</string>
-    <string name="need_location">อนุญาตตำแหน่งเพื่อดูพิกัดของคุณ ข้อมูลจะอยู่ในโทรศัพท์เท่านั้น</string>
+    <string name="need_location">อนุญาตตำแหน่งเพื่อดูพิกัดของคุณ</string>
     <string name="searching">กำลังหาตำแหน่งของคุณ…</string>
     <string name="accuracy">ความแม่นยำ: ±%1$d ม.</string>
     <string name="copy">คัดลอก</string>

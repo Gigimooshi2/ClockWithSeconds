@@ -5,7 +5,7 @@
     <string name="magnetic_north">Północ magnetyczna</string>
     <string name="coordinates">Współrzędne</string>
     <string name="allow_location">Zezwól na lokalizację</string>
-    <string name="need_location">Zezwól na lokalizację, aby zobaczyć współrzędne. Zostają w telefonie.</string>
+    <string name="need_location">Zezwól na lokalizację, aby zobaczyć współrzędne.</string>
     <string name="searching">Szukam Twojej lokalizacji…</string>
     <string name="accuracy">Dokładność: ±%1$d m</string>
     <string name="copy">Kopiuj</string>

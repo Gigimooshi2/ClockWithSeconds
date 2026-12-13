@@ -5,7 +5,7 @@
     <string name="magnetic_north">Nord magnetic</string>
     <string name="coordinates">Coordonate</string>
     <string name="allow_location">Permite locația</string>
-    <string name="need_location">Permite locația pentru a-ți vedea coordonatele. Rămân pe telefon.</string>
+    <string name="need_location">Permite locația pentru a-ți vedea coordonatele.</string>
     <string name="searching">Se caută locația ta…</string>
     <string name="accuracy">Precizie: ±%1$d m</string>
     <string name="copy">Copiază</string>
