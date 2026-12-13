@@ -27,4 +27,6 @@
     <string name="c_snow">שלג</string>
     <string name="c_thunder">סופת רעמים</string>
     <string name="privacy_settings">הגדרות פרטיות</string>
+    <string name="unit_auto">אוטומטי</string>
+    <string name="unit_label">יחידת טמפרטורה</string>
 </resources>

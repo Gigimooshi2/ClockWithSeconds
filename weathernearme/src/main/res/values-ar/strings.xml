@@ -27,4 +27,6 @@
     <string name="c_snow">ثلج</string>
     <string name="c_thunder">عاصفة رعدية</string>
     <string name="privacy_settings">إعدادات الخصوصية</string>
+    <string name="unit_auto">تلقائي</string>
+    <string name="unit_label">وحدة درجة الحرارة</string>
 </resources>

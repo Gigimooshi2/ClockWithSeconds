@@ -27,4 +27,6 @@
     <string name="c_snow">Сніг</string>
     <string name="c_thunder">Гроза</string>
     <string name="privacy_settings">Налаштування конфіденційності</string>
+    <string name="unit_auto">Авто</string>
+    <string name="unit_label">Одиниця температури</string>
 </resources>

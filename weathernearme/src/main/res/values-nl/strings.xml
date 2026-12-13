@@ -27,4 +27,6 @@
     <string name="c_snow">Sneeuw</string>
     <string name="c_thunder">Onweer</string>
     <string name="privacy_settings">Privacyinstellingen</string>
+    <string name="unit_auto">Auto</string>
+    <string name="unit_label">Temperatuureenheid</string>
 </resources>

@@ -27,4 +27,6 @@
     <string name="c_snow">หิมะ</string>
     <string name="c_thunder">พายุฝนฟ้าคะนอง</string>
     <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+    <string name="unit_auto">อัตโนมัติ</string>
+    <string name="unit_label">หน่วยอุณหภูมิ</string>
 </resources>

@@ -27,4 +27,6 @@
     <string name="c_snow">Śnieg</string>
     <string name="c_thunder">Burza</string>
     <string name="privacy_settings">Ustawienia prywatności</string>
+    <string name="unit_auto">Auto</string>
+    <string name="unit_label">Jednostka temperatury</string>
 </resources>

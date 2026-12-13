@@ -27,4 +27,6 @@
     <string name="c_snow">Neve</string>
     <string name="c_thunder">Trovoada</string>
     <string name="privacy_settings">Configurações de privacidade</string>
+    <string name="unit_auto">Auto</string>
+    <string name="unit_label">Unidade de temperatura</string>
 </resources>

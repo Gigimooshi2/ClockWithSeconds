@@ -27,4 +27,6 @@
     <string name="c_snow">Schnee</string>
     <string name="c_thunder">Gewitter</string>
     <string name="privacy_settings">Datenschutzeinstellungen</string>
+    <string name="unit_auto">Auto</string>
+    <string name="unit_label">Temperatureinheit</string>
 </resources>
