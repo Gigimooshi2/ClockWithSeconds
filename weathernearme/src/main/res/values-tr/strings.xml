@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Yakınımdaki Hava Durumu</string>
+    <string name="locating">Konumunuz bulunuyor…</string>
+    <string name="use_location">Yakınımda</string>
+    <string name="type_city">Şehir yazın</string>
+    <string name="updated">Güncellendi: %1$s</string>
+    <string name="hourly">Önümüzdeki saatler</string>
+    <string name="daily">Önümüzdeki günler</string>
+    <string name="wind">Rüzgâr %1$s</string>
+    <string name="humidity">Nem %%%1$d</string>
+    <string name="rain">Önümüzdeki saatte yağış: %1$s</string>
+    <string name="no_location">Konum kapalı veya izin verilmedi. Bunun yerine bir şehir yazın.</string>
+    <string name="no_network">İnternet bağlantısı yok</string>
+    <string name="not_found">Şehir bulunamadı</string>
+    <string name="credit">Hava verileri: MET Norway (CC BY 4.0)</string>
+    <string name="c_clear">Açık</string>
+    <string name="c_fair">Az bulutlu</string>
+    <string name="c_partly">Parçalı bulutlu</string>
+    <string name="c_cloudy">Bulutlu</string>
+    <string name="c_fog">Sis</string>
+    <string name="c_lightrain">Hafif yağmur</string>
+    <string name="c_rain">Yağmur</string>
+    <string name="c_heavyrain">Şiddetli yağmur</string>
+    <string name="c_showers">Sağanak</string>
+    <string name="c_sleet">Karla karışık yağmur</string>
+    <string name="c_snow">Kar</string>
+    <string name="c_thunder">Gök gürültülü fırtına</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cuaca di Sekitar Saya</string>
+    <string name="locating">Mencari lokasi Anda…</string>
+    <string name="use_location">Di sekitar saya</string>
+    <string name="type_city">Ketik nama kota</string>
+    <string name="updated">Diperbarui %1$s</string>
+    <string name="hourly">Beberapa jam ke depan</string>
+    <string name="daily">Beberapa hari ke depan</string>
+    <string name="wind">Angin %1$s</string>
+    <string name="humidity">Kelembapan %1$d%%</string>
+    <string name="rain">Hujan dalam satu jam ke depan: %1$s</string>
+    <string name="no_location">Lokasi mati atau tidak diizinkan. Ketik nama kota saja.</string>
+    <string name="no_network">Tidak ada koneksi internet</string>
+    <string name="not_found">Kota tidak ditemukan</string>
+    <string name="credit">Data cuaca: MET Norway (CC BY 4.0)</string>
+    <string name="c_clear">Cerah</string>
+    <string name="c_fair">Cerah berawan</string>
+    <string name="c_partly">Berawan sebagian</string>
+    <string name="c_cloudy">Berawan</string>
+    <string name="c_fog">Kabut</string>
+    <string name="c_lightrain">Hujan ringan</string>
+    <string name="c_rain">Hujan</string>
+    <string name="c_heavyrain">Hujan lebat</string>
+    <string name="c_showers">Hujan lokal</string>
+    <string name="c_sleet">Hujan bercampur salju</string>
+    <string name="c_snow">Salju</string>
+    <string name="c_thunder">Badai petir</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">近くの天気</string>
+    <string name="locating">現在地を確認しています…</string>
+    <string name="use_location">現在地</string>
+    <string name="type_city">都市名を入力</string>
+    <string name="updated">更新 %1$s</string>
+    <string name="hourly">今後の数時間</string>
+    <string name="daily">今後の数日</string>
+    <string name="wind">風 %1$s</string>
+    <string name="humidity">湿度 %1$d%%</string>
+    <string name="rain">今後1時間の雨量: %1$s</string>
+    <string name="no_location">位置情報がオフか、許可されていません。都市名を入力してください。</string>
+    <string name="no_network">インターネットに接続されていません</string>
+    <string name="not_found">都市が見つかりません</string>
+    <string name="credit">気象データ: MET Norway (CC BY 4.0)</string>
+    <string name="c_clear">快晴</string>
+    <string name="c_fair">晴れ</string>
+    <string name="c_partly">晴れ時々くもり</string>
+    <string name="c_cloudy">くもり</string>
+    <string name="c_fog">霧</string>
+    <string name="c_lightrain">小雨</string>
+    <string name="c_rain">雨</string>
+    <string name="c_heavyrain">大雨</string>
+    <string name="c_showers">にわか雨</string>
+    <string name="c_sleet">みぞれ</string>
+    <string name="c_snow">雪</string>
+    <string name="c_thunder">雷雨</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

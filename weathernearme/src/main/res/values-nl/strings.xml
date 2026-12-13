@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weer bij mij in de buurt</string>
+    <string name="locating">Je locatie wordt gezocht…</string>
+    <string name="use_location">Bij mij in de buurt</string>
+    <string name="type_city">Typ een stad</string>
+    <string name="updated">Bijgewerkt %1$s</string>
+    <string name="hourly">Komende uren</string>
+    <string name="daily">Komende dagen</string>
+    <string name="wind">Wind %1$s</string>
+    <string name="humidity">Luchtvochtigheid %1$d%%</string>
+    <string name="rain">Regen in het komende uur: %1$s</string>
+    <string name="no_location">Locatie staat uit of is niet toegestaan. Typ in plaats daarvan een stad.</string>
+    <string name="no_network">Geen internetverbinding</string>
+    <string name="not_found">Stad niet gevonden</string>
+    <string name="credit">Weergegevens: MET Norway (CC BY 4.0)</string>
+    <string name="c_clear">Helder</string>
+    <string name="c_fair">Licht bewolkt</string>
+    <string name="c_partly">Half bewolkt</string>
+    <string name="c_cloudy">Bewolkt</string>
+    <string name="c_fog">Mist</string>
+    <string name="c_lightrain">Lichte regen</string>
+    <string name="c_rain">Regen</string>
+    <string name="c_heavyrain">Zware regen</string>
+    <string name="c_showers">Buien</string>
+    <string name="c_sleet">Natte sneeuw</string>
+    <string name="c_snow">Sneeuw</string>
+    <string name="c_thunder">Onweer</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

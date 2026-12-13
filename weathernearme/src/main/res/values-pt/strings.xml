@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tempo perto de mim</string>
+    <string name="locating">Procurando sua localização…</string>
+    <string name="use_location">Perto de mim</string>
+    <string name="type_city">Digite uma cidade</string>
+    <string name="updated">Atualizado %1$s</string>
+    <string name="hourly">Próximas horas</string>
+    <string name="daily">Próximos dias</string>
+    <string name="wind">Vento %1$s</string>
+    <string name="humidity">Umidade %1$d%%</string>
+    <string name="rain">Chuva na próxima hora: %1$s</string>
+    <string name="no_location">A localização está desativada ou sem permissão. Digite uma cidade.</string>
+    <string name="no_network">Sem conexão com a internet</string>
+    <string name="not_found">Cidade não encontrada</string>
+    <string name="credit">Dados do tempo: MET Norway (CC BY 4.0)</string>
+    <string name="c_clear">Céu limpo</string>
+    <string name="c_fair">Poucas nuvens</string>
+    <string name="c_partly">Parcialmente nublado</string>
+    <string name="c_cloudy">Nublado</string>
+    <string name="c_fog">Neblina</string>
+    <string name="c_lightrain">Chuva fraca</string>
+    <string name="c_rain">Chuva</string>
+    <string name="c_heavyrain">Chuva forte</string>
+    <string name="c_showers">Pancadas de chuva</string>
+    <string name="c_sleet">Chuva com neve</string>
+    <string name="c_snow">Neve</string>
+    <string name="c_thunder">Trovoada</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

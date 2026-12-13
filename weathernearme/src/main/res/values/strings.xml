@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs: Google's public test IDs until the real AdMob app exists. Replace before release. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="app_name">Weather Near Me</string>
+    <string name="locating">Finding your location…</string>
+    <string name="use_location">Near me</string>
+    <string name="type_city">Type a city</string>
+    <string name="updated">Updated %1$s</string>
+    <string name="hourly">Next hours</string>
+    <string name="daily">Next days</string>
+    <string name="wind">Wind %1$s</string>
+    <string name="humidity">Humidity %1$d%%</string>
+    <string name="rain">Rain in the next hour: %1$s</string>
+    <string name="no_location">Location is off or not allowed. Type a city instead.</string>
+    <string name="no_network">No internet connection</string>
+    <string name="not_found">City not found</string>
+    <string name="credit">Weather data: MET Norway (CC BY 4.0)</string>
+    <string name="c_clear">Clear sky</string>
+    <string name="c_fair">Mostly clear</string>
+    <string name="c_partly">Partly cloudy</string>
+    <string name="c_cloudy">Cloudy</string>
+    <string name="c_fog">Fog</string>
+    <string name="c_lightrain">Light rain</string>
+    <string name="c_rain">Rain</string>
+    <string name="c_heavyrain">Heavy rain</string>
+    <string name="c_showers">Showers</string>
+    <string name="c_sleet">Sleet</string>
+    <string name="c_snow">Snow</string>
+    <string name="c_thunder">Thunderstorm</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

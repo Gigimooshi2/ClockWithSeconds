@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Погода поруч зі мною</string>
+    <string name="locating">Визначаємо ваше місцезнаходження…</string>
+    <string name="use_location">Поруч зі мною</string>
+    <string name="type_city">Введіть місто</string>
+    <string name="updated">Оновлено %1$s</string>
+    <string name="hourly">Найближчі години</string>
+    <string name="daily">Найближчі дні</string>
+    <string name="wind">Вітер %1$s</string>
+    <string name="humidity">Вологість %1$d%%</string>
+    <string name="rain">Дощ у найближчу годину: %1$s</string>
+    <string name="no_location">Геолокацію вимкнено або не дозволено. Введіть місто.</string>
+    <string name="no_network">Немає з’єднання з інтернетом</string>
+    <string name="not_found">Місто не знайдено</string>
+    <string name="credit">Дані про погоду: MET Norway (CC BY 4.0)</string>
+    <string name="c_clear">Ясно</string>
+    <string name="c_fair">Малохмарно</string>
+    <string name="c_partly">Мінлива хмарність</string>
+    <string name="c_cloudy">Хмарно</string>
+    <string name="c_fog">Туман</string>
+    <string name="c_lightrain">Невеликий дощ</string>
+    <string name="c_rain">Дощ</string>
+    <string name="c_heavyrain">Сильний дощ</string>
+    <string name="c_showers">Зливи</string>
+    <string name="c_sleet">Мокрий сніг</string>
+    <string name="c_snow">Сніг</string>
+    <string name="c_thunder">Гроза</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

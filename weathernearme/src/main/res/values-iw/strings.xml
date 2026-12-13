@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">מזג אוויר קרוב אליי</string>
+    <string name="locating">מאתרים את המיקום שלך…</string>
+    <string name="use_location">קרוב אליי</string>
+    <string name="type_city">הקלידו עיר</string>
+    <string name="updated">עודכן %1$s</string>
+    <string name="hourly">השעות הקרובות</string>
+    <string name="daily">הימים הקרובים</string>
+    <string name="wind">רוח %1$s</string>
+    <string name="humidity">לחות %1$d%%</string>
+    <string name="rain">גשם בשעה הקרובה: %1$s</string>
+    <string name="no_location">המיקום כבוי או שאין הרשאה. אפשר להקליד עיר.</string>
+    <string name="no_network">אין חיבור לאינטרנט</string>
+    <string name="not_found">העיר לא נמצאה</string>
+    <string name="credit">נתוני מזג האוויר: MET Norway (CC BY 4.0)</string>
+    <string name="c_clear">בהיר</string>
+    <string name="c_fair">בהיר ברובו</string>
+    <string name="c_partly">מעונן חלקית</string>
+    <string name="c_cloudy">מעונן</string>
+    <string name="c_fog">ערפל</string>
+    <string name="c_lightrain">גשם קל</string>
+    <string name="c_rain">גשם</string>
+    <string name="c_heavyrain">גשם חזק</string>
+    <string name="c_showers">ממטרים</string>
+    <string name="c_sleet">שלג מעורב בגשם</string>
+    <string name="c_snow">שלג</string>
+    <string name="c_thunder">סופת רעמים</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

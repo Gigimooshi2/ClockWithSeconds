@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wetter in meiner Nähe</string>
+    <string name="locating">Standort wird gesucht…</string>
+    <string name="use_location">In meiner Nähe</string>
+    <string name="type_city">Stadt eingeben</string>
+    <string name="updated">Aktualisiert %1$s</string>
+    <string name="hourly">Nächste Stunden</string>
+    <string name="daily">Nächste Tage</string>
+    <string name="wind">Wind %1$s</string>
+    <string name="humidity">Luftfeuchtigkeit %1$d%%</string>
+    <string name="rain">Regen in der nächsten Stunde: %1$s</string>
+    <string name="no_location">Der Standort ist aus oder nicht erlaubt. Gib stattdessen eine Stadt ein.</string>
+    <string name="no_network">Keine Internetverbindung</string>
+    <string name="not_found">Stadt nicht gefunden</string>
+    <string name="credit">Wetterdaten: MET Norway (CC BY 4.0)</string>
+    <string name="c_clear">Klar</string>
+    <string name="c_fair">Heiter</string>
+    <string name="c_partly">Teils bewölkt</string>
+    <string name="c_cloudy">Bewölkt</string>
+    <string name="c_fog">Nebel</string>
+    <string name="c_lightrain">Leichter Regen</string>
+    <string name="c_rain">Regen</string>
+    <string name="c_heavyrain">Starker Regen</string>
+    <string name="c_showers">Schauer</string>
+    <string name="c_sleet">Schneeregen</string>
+    <string name="c_snow">Schnee</string>
+    <string name="c_thunder">Gewitter</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meteo vicino a me</string>
+    <string name="locating">Ricerca della posizione…</string>
+    <string name="use_location">Vicino a me</string>
+    <string name="type_city">Scrivi una città</string>
+    <string name="updated">Aggiornato %1$s</string>
+    <string name="hourly">Prossime ore</string>
+    <string name="daily">Prossimi giorni</string>
+    <string name="wind">Vento %1$s</string>
+    <string name="humidity">Umidità %1$d%%</string>
+    <string name="rain">Pioggia nella prossima ora: %1$s</string>
+    <string name="no_location">La posizione è disattivata o non consentita. Scrivi una città.</string>
+    <string name="no_network">Nessuna connessione a internet</string>
+    <string name="not_found">Città non trovata</string>
+    <string name="credit">Dati meteo: MET Norway (CC BY 4.0)</string>
+    <string name="c_clear">Sereno</string>
+    <string name="c_fair">Poco nuvoloso</string>
+    <string name="c_partly">Parzialmente nuvoloso</string>
+    <string name="c_cloudy">Nuvoloso</string>
+    <string name="c_fog">Nebbia</string>
+    <string name="c_lightrain">Pioggia debole</string>
+    <string name="c_rain">Pioggia</string>
+    <string name="c_heavyrain">Pioggia forte</string>
+    <string name="c_showers">Rovesci</string>
+    <string name="c_sleet">Nevischio</string>
+    <string name="c_snow">Neve</string>
+    <string name="c_thunder">Temporale</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

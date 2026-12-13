@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الطقس بالقرب مني</string>
+    <string name="locating">جارٍ تحديد موقعك…</string>
+    <string name="use_location">بالقرب مني</string>
+    <string name="type_city">اكتب اسم مدينة</string>
+    <string name="updated">آخر تحديث %1$s</string>
+    <string name="hourly">الساعات القادمة</string>
+    <string name="daily">الأيام القادمة</string>
+    <string name="wind">الرياح %1$s</string>
+    <string name="humidity">الرطوبة %1$d%%</string>
+    <string name="rain">المطر خلال الساعة القادمة: %1$s</string>
+    <string name="no_location">الموقع متوقف أو غير مسموح به. اكتب اسم مدينة بدلاً من ذلك.</string>
+    <string name="no_network">لا يوجد اتصال بالإنترنت</string>
+    <string name="not_found">لم يتم العثور على المدينة</string>
+    <string name="credit">بيانات الطقس: MET Norway (CC BY 4.0)</string>
+    <string name="c_clear">صافٍ</string>
+    <string name="c_fair">صافٍ غالباً</string>
+    <string name="c_partly">غائم جزئياً</string>
+    <string name="c_cloudy">غائم</string>
+    <string name="c_fog">ضباب</string>
+    <string name="c_lightrain">مطر خفيف</string>
+    <string name="c_rain">مطر</string>
+    <string name="c_heavyrain">مطر غزير</string>
+    <string name="c_showers">زخات مطر</string>
+    <string name="c_sleet">مطر متجمد</string>
+    <string name="c_snow">ثلج</string>
+    <string name="c_thunder">عاصفة رعدية</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

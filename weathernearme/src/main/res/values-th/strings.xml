@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">สภาพอากาศใกล้ฉัน</string>
+    <string name="locating">กำลังหาตำแหน่งของคุณ…</string>
+    <string name="use_location">ใกล้ฉัน</string>
+    <string name="type_city">พิมพ์ชื่อเมือง</string>
+    <string name="updated">อัปเดต %1$s</string>
+    <string name="hourly">ชั่วโมงถัดไป</string>
+    <string name="daily">วันถัดไป</string>
+    <string name="wind">ลม %1$s</string>
+    <string name="humidity">ความชื้น %1$d%%</string>
+    <string name="rain">ฝนในชั่วโมงถัดไป: %1$s</string>
+    <string name="no_location">ตำแหน่งปิดอยู่หรือไม่ได้รับอนุญาต พิมพ์ชื่อเมืองแทนได้</string>
+    <string name="no_network">ไม่มีการเชื่อมต่ออินเทอร์เน็ต</string>
+    <string name="not_found">ไม่พบเมือง</string>
+    <string name="credit">ข้อมูลสภาพอากาศ: MET Norway (CC BY 4.0)</string>
+    <string name="c_clear">ท้องฟ้าแจ่มใส</string>
+    <string name="c_fair">แจ่มใสเป็นส่วนใหญ่</string>
+    <string name="c_partly">มีเมฆบางส่วน</string>
+    <string name="c_cloudy">มีเมฆมาก</string>
+    <string name="c_fog">หมอก</string>
+    <string name="c_lightrain">ฝนเล็กน้อย</string>
+    <string name="c_rain">ฝน</string>
+    <string name="c_heavyrain">ฝนตกหนัก</string>
+    <string name="c_showers">ฝนเป็นช่วง ๆ</string>
+    <string name="c_sleet">ฝนปนหิมะ</string>
+    <string name="c_snow">หิมะ</string>
+    <string name="c_thunder">พายุฝนฟ้าคะนอง</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

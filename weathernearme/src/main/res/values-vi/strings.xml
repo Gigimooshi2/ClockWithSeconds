@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Thời tiết gần tôi</string>
+    <string name="locating">Đang tìm vị trí của bạn…</string>
+    <string name="use_location">Gần tôi</string>
+    <string name="type_city">Nhập tên thành phố</string>
+    <string name="updated">Cập nhật lúc %1$s</string>
+    <string name="hourly">Những giờ tới</string>
+    <string name="daily">Những ngày tới</string>
+    <string name="wind">Gió %1$s</string>
+    <string name="humidity">Độ ẩm %1$d%%</string>
+    <string name="rain">Mưa trong giờ tới: %1$s</string>
+    <string name="no_location">Vị trí đang tắt hoặc chưa được cho phép. Hãy nhập tên thành phố.</string>
+    <string name="no_network">Không có kết nối internet</string>
+    <string name="not_found">Không tìm thấy thành phố</string>
+    <string name="credit">Dữ liệu thời tiết: MET Norway (CC BY 4.0)</string>
+    <string name="c_clear">Trời quang</string>
+    <string name="c_fair">Ít mây</string>
+    <string name="c_partly">Có mây rải rác</string>
+    <string name="c_cloudy">Nhiều mây</string>
+    <string name="c_fog">Sương mù</string>
+    <string name="c_lightrain">Mưa nhỏ</string>
+    <string name="c_rain">Mưa</string>
+    <string name="c_heavyrain">Mưa to</string>
+    <string name="c_showers">Mưa rào</string>
+    <string name="c_sleet">Mưa tuyết</string>
+    <string name="c_snow">Tuyết</string>
+    <string name="c_thunder">Dông</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

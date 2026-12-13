@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vremea lângă mine</string>
+    <string name="locating">Se caută locația ta…</string>
+    <string name="use_location">Lângă mine</string>
+    <string name="type_city">Scrie un oraș</string>
+    <string name="updated">Actualizat %1$s</string>
+    <string name="hourly">Următoarele ore</string>
+    <string name="daily">Următoarele zile</string>
+    <string name="wind">Vânt %1$s</string>
+    <string name="humidity">Umiditate %1$d%%</string>
+    <string name="rain">Ploaie în următoarea oră: %1$s</string>
+    <string name="no_location">Locația este oprită sau nu este permisă. Scrie un oraș.</string>
+    <string name="no_network">Nu există conexiune la internet</string>
+    <string name="not_found">Orașul nu a fost găsit</string>
+    <string name="credit">Date meteo: MET Norway (CC BY 4.0)</string>
+    <string name="c_clear">Senin</string>
+    <string name="c_fair">Mai mult senin</string>
+    <string name="c_partly">Parțial noros</string>
+    <string name="c_cloudy">Noros</string>
+    <string name="c_fog">Ceață</string>
+    <string name="c_lightrain">Ploaie slabă</string>
+    <string name="c_rain">Ploaie</string>
+    <string name="c_heavyrain">Ploaie puternică</string>
+    <string name="c_showers">Averse</string>
+    <string name="c_sleet">Lapoviță</string>
+    <string name="c_snow">Ninsoare</string>
+    <string name="c_thunder">Furtună</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>
