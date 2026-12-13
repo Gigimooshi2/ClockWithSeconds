@@ -69,3 +69,10 @@ STATUS ~19:50: Extra Dim and Compass with Coordinates SENT FOR REVIEW. Compass n
 User said YES (18:45) to adding location/camera lines to the privacy policy page -> still to do (Google Sites editor in Chrome).
 User says they are getting Gmail messages -> check Chrome Gmail u/0 for what they are (IARC notices expected).
 Still to do: colorpicker (4974449539497350272); re-check weather app-content overview for a location declaration; privacy page; final checks; cleanup (remove suitH from localStorage, close tab).
+
+FINAL STATUS Dec 13 ~20:20: all five created apps sent for review. Weather Near Me + Invisible Character already live on Play; Extra Dim published per Console;
+Compass + Color Picker in review. Privacy policy page updated and published (user said yes). suitH removed from localStorage, Chrome tab closed.
+Red Light Screen waits for next week's app-creation slot: kit in /home/claude/up/redlight and store/kits-dec13/redlight, bundle /home/claude/up/aab/redlight.aab
+(rebuild from CI if the workspace is gone: batch6.yml with mods=redlight, then sign).
+Not verified on a real phone: any of the six. Known limits: Weather shows hours in the phone's time zone even for a typed far-away city;
+Extra Dim has no quick-settings tile and relies on Android keeping the overlay service alive (held for 100 s in tests).
