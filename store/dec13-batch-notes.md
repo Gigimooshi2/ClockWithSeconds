@@ -81,3 +81,13 @@ Dec 13 ~22:10, Weather Near Me 1.1 (versionCode 2), branch claude/jolly-wozniak-
 Tested on emulators (API 26 and 34, batch6.yml run 49156608121). NOT on Play yet: the cloud session that made it has no upload key and no
 Play Console. To release: merge the branch, build the bundle (batch6.yml, mods=weathernearme), sign with the upload key, upload as release 2.
 A sideload copy (package com.suit.weathernearme.beta, "Weather Near Me beta", own key) is in Gigimooshi2/test-app, apps/weather-near-me/ on the same branch name.
+
+Dec 14 ~02:15: Color Picker from Camera 1.1 (flashlight button, from branch claude/jolly-wozniak-5xp8im) and Weather Near Me 1.1
+(unit switch, from branch claude/jolly-wozniak-izuyvq) are merged into main, built and tested (batch6.yml run 49180256365, API 26 and 34, no crashes)
+and SIGNED with the upload key: /home/claude/up/aab/colorpicker-v2.aab and /home/claude/up/aab/weathernearme-v2.aab (versionCode 2 each).
+NOT on Play yet: the owner's Chrome was not reachable at night. To publish an update (owner's Chrome only):
+ /app/<id>/tracks/production -> "יצירת גרסה חדשה" -> find the AAB file input -> upload the v2 bundle -> notes "<en-US>...</en-US>" -> "הבא" -> "שמירה"
+ -> /app/<id>/publishing -> "שליחת N שינויים לבדיקה" -> confirm.
+ colorpicker id 4974449539497350272, notes: "Added a flashlight button for dark places."
+ weathernearme id 4973697824955647393, notes: "New °C / °F / Auto switch." (publish only after the owner says yes; the Wish request named Color Picker only)
+Follow-up scheduled in the session for Dec 14 09:30 local to try again.
