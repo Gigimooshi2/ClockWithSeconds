@@ -60,3 +60,6 @@ Compass needs the new precise-location declaration (may show as an error at rele
 Asked the user (18:40) for OK to add location/camera lines to the privacy policy page.
 AI-label question on listing step 2: chose "no labels" as in earlier batches; tell the user.
 Trader status: answered "yes, business status applies" (account default); tell the user.
+STATUS ~19:05: Invisible Character SENT FOR REVIEW too. Helpers now in suitH: S.fin() (finish listing), S.rel1()/S.rel2() (release), S.send().
+Order of calls per app is as listed above; refs for file inputs: import dialog ref_595, icon ref_610, feature ref_662, screenshots found fresh, CSV found fresh, AAB found fresh.
+Still to do: extradim, compasscoords, colorpicker.
