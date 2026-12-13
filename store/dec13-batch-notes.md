@@ -1,0 +1,19 @@
+# Dec 13 batch: working notes
+
+Apps (module -> package):
+- weathernearme -> com.suit.weathernearme (TOP PRIORITY; MET Norway forecast; user accepted MET terms Dec 13 17:31)
+- invisiblechar -> com.suit.invisiblecharacter
+- extradim -> com.suit.extradim (minSdk 26; overlay, no foreground service)
+- compasscoords -> com.suit.compasswithcoordinates (FINE location: Play has a new precise-location declaration, deadline Jan 27 2027)
+- colorpicker -> com.suit.colorpickerfromcamera (CAMERA)
+- redlight -> com.suit.redlightscreen
+
+Tools: /home/claude/tr6 (scaffold.py, parts.py, *_ui.py, gfx6.py, listing6.py, listing_weather.py, listing_b6.py, listing_c6.py).
+Kits: /home/claude/up/<module>/ (icon-512.png, feature.png, translations.txt, short.txt, full.txt); copies in store/kits-dec13/.
+CI: workflow batch6.yml, run with
+  gh api repos/Gigimooshi2/ClockWithSeconds/actions/workflows/batch6.yml/dispatches -X POST -f ref=main -f 'inputs[mods]=<modules>'
+Test script: scripts/emu-test6.sh (helpers in scripts/emu-lib.sh). Logs -> /tmp/ci12/extract.py <log> <outdir>.
+
+Still to do per app: AdMob app + banner IDs into /home/claude/tr5/common.py ADS, rebuild, sign, Play Console setup, send for review.
+Privacy policy page (sites.google.com/view/suit-apps) does not yet mention weather location, compass location or camera: needs the user's OK to edit.
+Weather data safety: approximate location also for "app functionality".
