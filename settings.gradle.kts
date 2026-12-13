@@ -1,15 +1,15 @@
 pluginManagement {
     repositories {
-        google(, ":weathernearme", ":invisiblechar", ":extradim", ":compasscoords", ":colorpicker", ":redlight")
-        mavenCentral(, ":weathernearme", ":invisiblechar", ":extradim", ":compasscoords", ":colorpicker", ":redlight")
-        gradlePluginPortal(, ":weathernearme", ":invisiblechar", ":extradim", ":compasscoords", ":colorpicker", ":redlight")
+        google()
+        mavenCentral()
+        gradlePluginPortal()
     }
 }
 dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS, ":weathernearme", ":invisiblechar", ":extradim", ":compasscoords", ":colorpicker", ":redlight")
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
-        google(, ":weathernearme", ":invisiblechar", ":extradim", ":compasscoords", ":colorpicker", ":redlight")
-        mavenCentral(, ":weathernearme", ":invisiblechar", ":extradim", ":compasscoords", ":colorpicker", ":redlight")
+        google()
+        mavenCentral()
     }
 }
 rootProject.name = "ClockWithSeconds"
