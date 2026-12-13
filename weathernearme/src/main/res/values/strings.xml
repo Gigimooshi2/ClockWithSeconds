@@ -30,4 +30,6 @@
     <string name="c_snow">Snow</string>
     <string name="c_thunder">Thunderstorm</string>
     <string name="privacy_settings">Privacy settings</string>
+    <string name="unit_auto">Auto</string>
+    <string name="unit_label">Temperature unit</string>
 </resources>

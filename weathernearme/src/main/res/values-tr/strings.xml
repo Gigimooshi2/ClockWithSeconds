@@ -27,4 +27,6 @@
     <string name="c_snow">Kar</string>
     <string name="c_thunder">Gök gürültülü fırtına</string>
     <string name="privacy_settings">Gizlilik ayarları</string>
+    <string name="unit_auto">Otomatik</string>
+    <string name="unit_label">Sıcaklık birimi</string>
 </resources>

@@ -27,4 +27,6 @@
     <string name="c_snow">Salju</string>
     <string name="c_thunder">Badai petir</string>
     <string name="privacy_settings">Setelan privasi</string>
+    <string name="unit_auto">Otomatis</string>
+    <string name="unit_label">Satuan suhu</string>
 </resources>

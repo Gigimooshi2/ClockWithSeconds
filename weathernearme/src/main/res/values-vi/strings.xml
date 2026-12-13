@@ -27,4 +27,6 @@
     <string name="c_snow">Tuyết</string>
     <string name="c_thunder">Dông</string>
     <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+    <string name="unit_auto">Tự động</string>
+    <string name="unit_label">Đơn vị nhiệt độ</string>
 </resources>

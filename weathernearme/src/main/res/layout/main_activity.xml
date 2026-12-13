@@ -106,14 +106,76 @@
                             android:textColor="?android:attr/textColorPrimary"
                             android:textSize="76sp" />
 
-                        <Button
+                        <TextView
                             android:id="@+id/unit"
-                            style="?android:attr/borderlessButtonStyle"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:minWidth="0dp"
-                            android:textColor="@color/colorPrimary"
-                            android:textSize="22sp" />
+                            android:layout_gravity="top"
+                            android:layout_marginStart="2dp"
+                            android:layout_marginTop="10dp"
+                            android:textColor="?android:attr/textColorSecondary"
+                            android:textSize="26sp" />
+                    </LinearLayout>
+
+                    <!-- The unit switch: both units always on show, the chosen one filled. -->
+                    <LinearLayout
+                        android:id="@+id/units"
+                        android:layout_width="wrap_content"
+                        android:layout_height="52dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="@drawable/seg_bg"
+                        android:contentDescription="@string/unit_label"
+                        android:orientation="horizontal"
+                        android:padding="4dp">
+
+                        <TextView
+                            android:id="@+id/unitC"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/seg_item"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:minWidth="72dp"
+                            android:paddingStart="16dp"
+                            android:paddingEnd="16dp"
+                            android:text="°C"
+                            android:textColor="@color/seg_text"
+                            android:textSize="19sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/unitF"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/seg_item"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:minWidth="72dp"
+                            android:paddingStart="16dp"
+                            android:paddingEnd="16dp"
+                            android:text="°F"
+                            android:textColor="@color/seg_text"
+                            android:textSize="19sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/unitAuto"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/seg_item"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:minWidth="84dp"
+                            android:paddingStart="16dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/unit_auto"
+                            android:textColor="@color/seg_text"
+                            android:textSize="19sp"
+                            android:textStyle="bold" />
                     </LinearLayout>
 
                     <TextView

@@ -20,15 +20,17 @@ import android.view.Gravity;
 import android.view.View;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputMethodManager;
-import android.widget.Button;
 import android.widget.EditText;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
 import java.text.SimpleDateFormat;
+import java.util.Arrays;
 import java.util.Date;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
+import java.util.Set;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
@@ -37,8 +39,12 @@ public class MainActivity extends BaseActivity {
 
     private static final int REQ_LOCATION = 7;
 
+    /** Places that use Fahrenheit day to day: the United States and its territories, and a few small countries. */
+    private static final Set<String> FAHRENHEIT = new HashSet<>(Arrays.asList(
+            "US", "PR", "GU", "VI", "AS", "MP", "UM", "BS", "BZ", "KY", "LR", "PW", "FM", "MH"));
+
     private TextView message, place, icon, temp, condition, details, updated;
-    private Button unit;
+    private TextView unit, unitC, unitF, unitAuto;
     private EditText city;
     private LinearLayout hours, days;
     private View content;
@@ -49,6 +55,7 @@ public class MainActivity extends BaseActivity {
     private Forecast forecast;
     private long fetchedAt;
     private boolean fahrenheit, demo, locating;
+    private String unitMode;   // "auto", "c" or "f"
     private LocationListener listener;
     private final Runnable giveUp = () -> { stopLocating(); if (forecast == null) say(getString(R.string.no_location)); };
 
@@ -63,14 +70,13 @@ public class MainActivity extends BaseActivity {
         updated = findViewById(R.id.updated); unit = findViewById(R.id.unit); city = findViewById(R.id.city);
         hours = findViewById(R.id.hours); days = findViewById(R.id.days); content = findViewById(R.id.content);
 
-        String country = Locale.getDefault().getCountry();
-        fahrenheit = prefs.contains("fahrenheit") ? prefs.getBoolean("fahrenheit", false)
-                : "US".equals(country) || "LR".equals(country) || "BS".equals(country) || "BZ".equals(country) || "KY".equals(country);
-        unit.setOnClickListener(v -> {
-            fahrenheit = !fahrenheit;
-            prefs.edit().putBoolean("fahrenheit", fahrenheit).apply();
-            show();
-        });
+        unitC = findViewById(R.id.unitC); unitF = findViewById(R.id.unitF); unitAuto = findViewById(R.id.unitAuto);
+        // The unit follows the place unless one was picked by hand. (Version 1.0 kept a yes/no under "fahrenheit".)
+        if (prefs.contains("fahrenheit")) prefs.edit().remove("fahrenheit").apply();
+        unitMode = prefs.getString("unit", "auto");
+        unitC.setOnClickListener(v -> setUnit("c"));
+        unitF.setOnClickListener(v -> setUnit("f"));
+        unitAuto.setOnClickListener(v -> setUnit("auto"));
         findViewById(R.id.useLocation).setOnClickListener(v -> {
             prefs.edit().putBoolean("manual", false).apply();
             city.setText("");
@@ -87,6 +93,49 @@ public class MainActivity extends BaseActivity {
 
         boolean debuggable = (getApplicationInfo().flags & ApplicationInfo.FLAG_DEBUGGABLE) != 0;
         demo = debuggable && getIntent().hasExtra("demo") && Demo.sample() != null;
+    }
+
+    // ------------------------------------------------------------------ °C or °F
+
+    private void setUnit(String mode) {
+        unitMode = mode;
+        prefs.edit().putString("unit", mode).apply();
+        paintUnits();
+        show();
+    }
+
+    /** Works out the unit to show and marks the chosen option of the switch. */
+    private void paintUnits() {
+        fahrenheit = "f".equals(unitMode) || (!"c".equals(unitMode) && autoFahrenheit());
+        boolean auto = !"c".equals(unitMode) && !"f".equals(unitMode);
+        unitC.setSelected("c".equals(unitMode));
+        unitF.setSelected("f".equals(unitMode));
+        unitAuto.setSelected(auto);
+        // In automatic mode the option says which unit it picked.
+        unitAuto.setText(auto ? getString(R.string.unit_auto) + " · " + (fahrenheit ? "°F" : "°C") : getString(R.string.unit_auto));
+    }
+
+    /**
+     * The automatic choice: a temperature unit set in the phone's regional preferences (Android 14 and later) comes first,
+     * then the country of the place on screen, then the country of the phone's language setting.
+     */
+    private boolean autoFahrenheit() {
+        String set = Locale.getDefault().getUnicodeLocaleType("mu");
+        if (set != null) {
+            if (set.startsWith("fahren")) return true;
+            if (set.startsWith("celsius") || set.startsWith("kelvin")) return false;
+        }
+        String country = demo ? demoCountry() : prefs.getString("country", "");
+        if (country == null || country.isEmpty()) country = Locale.getDefault().getCountry();
+        return FAHRENHEIT.contains(country.toUpperCase(Locale.US));
+    }
+
+    /** Test builds: the country comes with the launch, or from the end of a name such as "New York, US". */
+    private String demoCountry() {
+        String c = getIntent().getStringExtra("country");
+        String name = getIntent().getStringExtra("demo");
+        if (c == null && name != null && name.matches(".*, [A-Z]{2}")) c = name.substring(name.length() - 2);
+        return c;
     }
 
     @Override
@@ -188,18 +237,19 @@ public class MainActivity extends BaseActivity {
     private void found(Location l) {
         final double lat = l.getLatitude(), lon = l.getLongitude();
         // Still in the same area (about 3 km): keep the saved spot, so small GPS changes cause no new requests.
-        if (prefs.contains("lat") && Math.abs(prefs.getFloat("lat", 0) - lat) < 0.03 && Math.abs(prefs.getFloat("lon", 0) - lon) < 0.03) {
+        // (A spot saved by version 1.0 has no country yet, so it is looked up once more.)
+        if (prefs.contains("country") && prefs.contains("lat") && Math.abs(prefs.getFloat("lat", 0) - lat) < 0.03 && Math.abs(prefs.getFloat("lon", 0) - lon) < 0.03) {
             load(prefs.getFloat("lat", 0), prefs.getFloat("lon", 0));
             return;
         }
         worker.execute(() -> {
-            String name = Net.round(lat) + ", " + Net.round(lon);
+            String name = Net.round(lat) + ", " + Net.round(lon), country = null;
             try {
                 List<Address> a = new Geocoder(this, Locale.getDefault()).getFromLocation(lat, lon, 1);
-                if (a != null && !a.isEmpty()) name = nameOf(a.get(0), name);
+                if (a != null && !a.isEmpty()) { name = nameOf(a.get(0), name); country = a.get(0).getCountryCode(); }
             } catch (Exception ignored) { }
-            final String placeName = name;
-            main.post(() -> { remember(lat, lon, placeName); load(lat, lon); });
+            final String placeName = name, placeCountry = country;
+            main.post(() -> { remember(lat, lon, placeName, placeCountry); load(lat, lon); });
         });
     }
 
@@ -218,7 +268,7 @@ public class MainActivity extends BaseActivity {
             main.post(() -> {
                 if (found == null) { say(getString(R.string.not_found)); return; }
                 prefs.edit().putBoolean("manual", true).apply();
-                remember(found.getLatitude(), found.getLongitude(), nameOf(found, text));
+                remember(found.getLatitude(), found.getLongitude(), nameOf(found, text), found.getCountryCode());
                 forecast = null;
                 load(found.getLatitude(), found.getLongitude());
             });
@@ -232,9 +282,11 @@ public class MainActivity extends BaseActivity {
         return a.getCountryCode() != null && !n.contains(",") ? n + ", " + a.getCountryCode() : n;
     }
 
-    private void remember(double lat, double lon, String name) {
-        prefs.edit().putFloat("lat", (float) lat).putFloat("lon", (float) lon).putString("place", name).apply();
+    private void remember(double lat, double lon, String name, String country) {
+        prefs.edit().putFloat("lat", (float) lat).putFloat("lon", (float) lon).putString("place", name)
+                .putString("country", country == null ? "" : country).apply();
         place.setText(name);
+        show();   // the automatic unit may have changed with the country
     }
 
     // ------------------------------------------------------------------ forecast
@@ -268,6 +320,7 @@ public class MainActivity extends BaseActivity {
         if (forecast == null) return;
         long now = System.currentTimeMillis();
         Forecast.Point cur = forecast.current(now);
+        paintUnits();
         content.setVisibility(View.VISIBLE);
         if (message.getText().toString().equals(getString(R.string.locating))) message.setVisibility(View.GONE);
         icon.setText(Forecast.emoji(cur.symbol));

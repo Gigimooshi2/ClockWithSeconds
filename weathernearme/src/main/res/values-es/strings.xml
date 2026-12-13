@@ -27,4 +27,6 @@
     <string name="c_snow">Nieve</string>
     <string name="c_thunder">Tormenta</string>
     <string name="privacy_settings">Configuración de privacidad</string>
+    <string name="unit_auto">Auto</string>
+    <string name="unit_label">Unidad de temperatura</string>
 </resources>

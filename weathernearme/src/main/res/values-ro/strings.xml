@@ -27,4 +27,6 @@
     <string name="c_snow">Ninsoare</string>
     <string name="c_thunder">Furtună</string>
     <string name="privacy_settings">Setări de confidențialitate</string>
+    <string name="unit_auto">Auto</string>
+    <string name="unit_label">Unitate de temperatură</string>
 </resources>

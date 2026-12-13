@@ -16,7 +16,7 @@ import java.util.Locale;
  */
 final class Net {
 
-    private static final String UA = "WeatherNearMe/1.0 (com.suit.weathernearme; https://sites.google.com/view/suit-apps)";
+    private static final String UA = "WeatherNearMe/1.1 (com.suit.weathernearme; https://sites.google.com/view/suit-apps)";
     private static final String URL_FMT = "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=%s&lon=%s";
 
     static final class Result {

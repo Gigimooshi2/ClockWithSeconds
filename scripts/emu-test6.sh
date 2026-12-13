@@ -9,7 +9,12 @@ run_app weathernearme $P; adb shell am force-stop $P
 start_demo $P --es demo "New\ York,\ US"; sleep 2; shot wx_1_demo; ui_texts 12
 swipe_up; shot wx_2_days
 adb shell input swipe 540 600 540 1500 300; sleep 1
-tap_text "°F" || true; tap_text "°C" || true; sleep 1; shot wx_3_other_unit; ui_texts 6
+# the unit switch: New York starts in °F by itself; a tap overrides, Auto goes back; the choice survives a restart
+tap_id unitC; sleep 1; shot wx_3_other_unit; ui_texts 12
+adb shell am force-stop $P; start_demo $P --es demo "New\ York,\ US"; sleep 2; shot wx_3b_kept_after_restart; ui_texts 12
+tap_id unitF; sleep 1; shot wx_3c_f; ui_texts 12
+tap_id unitAuto; sleep 1; shot wx_3d_auto_us; ui_texts 12
+adb shell am force-stop $P; start_demo $P --es demo "Paris,\ FR"; sleep 2; shot wx_3e_auto_fr; ui_texts 12
 dark yes; start_demo $P --es demo "New\ York,\ US"; shot wx_4_dark; dark no
 adb shell am force-stop $P
 # the real thing: a location fix and the live forecast

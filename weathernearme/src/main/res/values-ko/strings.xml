@@ -27,4 +27,6 @@
     <string name="c_snow">눈</string>
     <string name="c_thunder">뇌우</string>
     <string name="privacy_settings">개인정보 설정</string>
+    <string name="unit_auto">자동</string>
+    <string name="unit_label">온도 단위</string>
 </resources>

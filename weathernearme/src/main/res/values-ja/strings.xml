@@ -27,4 +27,6 @@
     <string name="c_snow">雪</string>
     <string name="c_thunder">雷雨</string>
     <string name="privacy_settings">プライバシー設定</string>
+    <string name="unit_auto">自動</string>
+    <string name="unit_label">温度の単位</string>
 </resources>
