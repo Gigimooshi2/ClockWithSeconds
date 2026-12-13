@@ -63,3 +63,9 @@ Trader status: answered "yes, business status applies" (account default); tell t
 STATUS ~19:05: Invisible Character SENT FOR REVIEW too. Helpers now in suitH: S.fin() (finish listing), S.rel1()/S.rel2() (release), S.send().
 Order of calls per app is as listed above; refs for file inputs: import dialog ref_595, icon ref_610, feature ref_662, screenshots found fresh, CSV found fresh, AAB found fresh.
 Still to do: extradim, compasscoords, colorpicker.
+STATUS ~19:25: Extra Dim SENT FOR REVIEW (check the result line of S.send in the session; if unsure, open /publishing for the app). Still to do: compasscoords, colorpicker.
+STATUS ~19:50: Extra Dim and Compass with Coordinates SENT FOR REVIEW. Compass needed the location declaration
+(app-content/background-location-permissions): ticked "ניווט" and "שיתוף מיקום באופן חד-פעמי", wrote the reason text, saved; no video was demanded.
+User said YES (18:45) to adding location/camera lines to the privacy policy page -> still to do (Google Sites editor in Chrome).
+User says they are getting Gmail messages -> check Chrome Gmail u/0 for what they are (IARC notices expected).
+Still to do: colorpicker (4974449539497350272); re-check weather app-content overview for a location declaration; privacy page; final checks; cleanup (remove suitH from localStorage, close tab).
