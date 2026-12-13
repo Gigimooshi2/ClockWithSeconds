@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pantalla de luz roja</string>
+    <string name="brightness">Brillo: %1$d%%</string>
+    <string name="intensity">Nivel de rojo: %1$d%%</string>
+    <string name="hint_tap">Toca la zona roja para ocultar estos controles. Toca otra vez para mostrarlos.</string>
+    <string name="privacy_settings">Configuración de privacidad</string>
+</resources>

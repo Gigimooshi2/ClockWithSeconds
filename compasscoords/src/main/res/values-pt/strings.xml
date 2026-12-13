@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bússola com coordenadas</string>
+    <string name="true_north">Norte verdadeiro</string>
+    <string name="magnetic_north">Norte magnético</string>
+    <string name="coordinates">Coordenadas</string>
+    <string name="allow_location">Permitir localização</string>
+    <string name="need_location">Permita a localização para ver suas coordenadas. Elas ficam no seu celular.</string>
+    <string name="searching">Procurando sua localização…</string>
+    <string name="accuracy">Precisão: ±%1$d m</string>
+    <string name="copy">Copiar</string>
+    <string name="share">Compartilhar</string>
+    <string name="copied">Copiado</string>
+    <string name="no_sensor">Este celular não tem sensor de bússola</string>
+    <string name="calibrate">Se a bússola estiver errada, mova o celular desenhando um 8.</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

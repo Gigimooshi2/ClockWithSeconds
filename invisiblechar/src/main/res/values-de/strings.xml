@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unsichtbares Zeichen</string>
+    <string name="intro">Kopiere ein leeres Zeichen für einen leeren Namen, eine leere Nachricht oder Bio.</string>
+    <string name="opt_filler">Leeres Zeichen (funktioniert in den meisten Apps und Spielen)</string>
+    <string name="opt_braille">Braille-Leerzeichen</string>
+    <string name="opt_zero">Leerzeichen ohne Breite (braucht keinen Platz)</string>
+    <string name="how_many">Anzahl: %1$d</string>
+    <string name="copy">Kopieren</string>
+    <string name="share">Teilen</string>
+    <string name="copied">Kopiert</string>
+    <string name="test_hint">Zum Testen hier einfügen</string>
+    <string name="test_count">Zeichen im Feld: %1$d</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

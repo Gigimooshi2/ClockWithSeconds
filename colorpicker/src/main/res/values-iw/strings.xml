@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">בוחר צבעים מהמצלמה</string>
+    <string name="allow_camera">מאשרים את המצלמה כדי לזהות צבעים. התמונה נשארת בטלפון ושום דבר לא נשמר.</string>
+    <string name="allow_button">אישור מצלמה</string>
+    <string name="copy_hex">העתקת HEX</string>
+    <string name="freeze">הקפאה</string>
+    <string name="resume">המשך</string>
+    <string name="copied">הועתק</string>
+    <string name="no_camera">לא נמצאה מצלמה במכשיר הזה</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

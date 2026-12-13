@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Компас із координатами</string>
+    <string name="true_north">Істинна північ</string>
+    <string name="magnetic_north">Магнітна північ</string>
+    <string name="coordinates">Координати</string>
+    <string name="allow_location">Дозволити геолокацію</string>
+    <string name="need_location">Дозвольте геолокацію, щоб бачити координати. Вони залишаються на телефоні.</string>
+    <string name="searching">Визначаємо ваше місцезнаходження…</string>
+    <string name="accuracy">Точність: ±%1$d м</string>
+    <string name="copy">Копіювати</string>
+    <string name="share">Поділитися</string>
+    <string name="copied">Скопійовано</string>
+    <string name="no_sensor">У цьому телефоні немає датчика компаса</string>
+    <string name="calibrate">Якщо компас помиляється, поводіть телефоном вісімкою.</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

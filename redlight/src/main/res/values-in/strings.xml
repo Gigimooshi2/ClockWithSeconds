@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Layar Lampu Merah</string>
+    <string name="brightness">Kecerahan: %1$d%%</string>
+    <string name="intensity">Tingkat merah: %1$d%%</string>
+    <string name="hint_tap">Ketuk area merah untuk menyembunyikan kontrol ini. Ketuk lagi untuk menampilkannya.</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

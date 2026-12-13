@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Caractere invisível</string>
+    <string name="intro">Copie um caractere em branco para um nome, mensagem ou bio vazios.</string>
+    <string name="opt_filler">Caractere em branco (funciona na maioria dos apps e jogos)</string>
+    <string name="opt_braille">Espaço em braille</string>
+    <string name="opt_zero">Espaço de largura zero (não ocupa lugar)</string>
+    <string name="how_many">Quantidade: %1$d</string>
+    <string name="copy">Copiar</string>
+    <string name="share">Compartilhar</string>
+    <string name="copied">Copiado</string>
+    <string name="test_hint">Cole aqui para testar</string>
+    <string name="test_count">Caracteres na caixa: %1$d</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

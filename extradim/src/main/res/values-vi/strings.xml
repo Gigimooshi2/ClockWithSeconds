@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Giảm sáng thêm</string>
+    <string name="switch_label">Làm tối màn hình</string>
+    <string name="level">Mức tối: %1$d%%</string>
+    <string name="need_permission">Ứng dụng cần quyền hiển thị trên các ứng dụng khác. Đó là cách làm tối toàn bộ màn hình.</string>
+    <string name="allow">Cho phép</string>
+    <string name="note">Màn hình vẫn tối khi bạn dùng ứng dụng khác. Mở Giảm sáng thêm để tắt.</string>
+    <string name="limit_note">Android giới hạn mức tối ở 80% để thao tác chạm vẫn hoạt động.</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

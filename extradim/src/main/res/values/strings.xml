@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs: Google's public test IDs until the real AdMob app exists. Replace before release. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="app_name">Extra Dim</string>
+    <string name="switch_label">Dim the screen</string>
+    <string name="level">Dimming: %1$d%%</string>
+    <string name="need_permission">Extra Dim needs permission to display over other apps. That is how it darkens the whole screen.</string>
+    <string name="allow">Allow</string>
+    <string name="note">The screen stays dimmed while you use other apps. Open Extra Dim to turn it off.</string>
+    <string name="limit_note">Android limits dimming to 80% so that touches keep working.</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

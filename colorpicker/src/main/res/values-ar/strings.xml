@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">منتقي الألوان من الكاميرا</string>
+    <string name="allow_camera">اسمح بالكاميرا لقراءة الألوان. تبقى الصورة على هاتفك ولا يُحفظ أي شيء.</string>
+    <string name="allow_button">السماح بالكاميرا</string>
+    <string name="copy_hex">نسخ HEX</string>
+    <string name="freeze">تثبيت</string>
+    <string name="resume">متابعة</string>
+    <string name="copied">تم النسخ</string>
+    <string name="no_camera">لم يتم العثور على كاميرا في هذا الجهاز</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

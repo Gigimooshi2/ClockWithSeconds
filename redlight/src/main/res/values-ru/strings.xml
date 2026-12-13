@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Красный экран</string>
+    <string name="brightness">Яркость: %1$d%%</string>
+    <string name="intensity">Уровень красного: %1$d%%</string>
+    <string name="hint_tap">Нажмите на красную область, чтобы скрыть настройки. Нажмите ещё раз, чтобы вернуть их.</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

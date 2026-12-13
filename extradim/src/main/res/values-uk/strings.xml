@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Додаткове затемнення</string>
+    <string name="switch_label">Затемнити екран</string>
+    <string name="level">Затемнення: %1$d%%</string>
+    <string name="need_permission">Застосунку потрібен дозвіл показуватися поверх інших застосунків. Так він затемнює весь екран.</string>
+    <string name="allow">Дозволити</string>
+    <string name="note">Екран залишається затемненим, поки ви користуєтеся іншими застосунками. Щоб вимкнути, відкрийте цей застосунок.</string>
+    <string name="limit_note">Android обмежує затемнення до 80%, щоб дотики й далі працювали.</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

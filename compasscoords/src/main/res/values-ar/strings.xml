@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">بوصلة مع الإحداثيات</string>
+    <string name="true_north">الشمال الحقيقي</string>
+    <string name="magnetic_north">الشمال المغناطيسي</string>
+    <string name="coordinates">الإحداثيات</string>
+    <string name="allow_location">السماح بالموقع</string>
+    <string name="need_location">اسمح بالموقع لرؤية إحداثياتك. تبقى على هاتفك.</string>
+    <string name="searching">جارٍ تحديد موقعك…</string>
+    <string name="accuracy">الدقة: ±%1$d م</string>
+    <string name="copy">نسخ</string>
+    <string name="share">مشاركة</string>
+    <string name="copied">تم النسخ</string>
+    <string name="no_sensor">هذا الهاتف لا يحتوي على مستشعر بوصلة</string>
+    <string name="calibrate">إذا كانت البوصلة غير دقيقة، حرّك الهاتف على شكل الرقم 8.</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

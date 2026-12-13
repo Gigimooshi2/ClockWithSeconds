@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ekstra Redup</string>
+    <string name="switch_label">Redupkan layar</string>
+    <string name="level">Peredupan: %1$d%%</string>
+    <string name="need_permission">Ekstra Redup perlu izin untuk tampil di atas aplikasi lain. Begitulah cara menggelapkan seluruh layar.</string>
+    <string name="allow">Izinkan</string>
+    <string name="note">Layar tetap redup saat Anda memakai aplikasi lain. Buka Ekstra Redup untuk mematikannya.</string>
+    <string name="limit_note">Android membatasi peredupan hingga 80% agar sentuhan tetap berfungsi.</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

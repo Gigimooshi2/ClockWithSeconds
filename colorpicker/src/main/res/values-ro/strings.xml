@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Selector de culori cu camera</string>
+    <string name="allow_camera">Permite camera pentru a citi culorile. Imaginea rămâne pe telefon și nu se salvează nimic.</string>
+    <string name="allow_button">Permite camera</string>
+    <string name="copy_hex">Copiază HEX</string>
+    <string name="freeze">Îngheață</string>
+    <string name="resume">Continuă</string>
+    <string name="copied">Copiat</string>
+    <string name="no_camera">Nu s-a găsit nicio cameră pe acest dispozitiv</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

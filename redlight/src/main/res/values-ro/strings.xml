@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ecran cu lumină roșie</string>
+    <string name="brightness">Luminozitate: %1$d%%</string>
+    <string name="intensity">Nivel de roșu: %1$d%%</string>
+    <string name="hint_tap">Atinge zona roșie pentru a ascunde aceste comenzi. Atinge din nou pentru a le afișa.</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

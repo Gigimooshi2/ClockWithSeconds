@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Estompare suplimentară</string>
+    <string name="switch_label">Estompează ecranul</string>
+    <string name="level">Estompare: %1$d%%</string>
+    <string name="need_permission">Aplicația are nevoie de permisiunea de a se afișa peste alte aplicații. Așa întunecă tot ecranul.</string>
+    <string name="allow">Permite</string>
+    <string name="note">Ecranul rămâne estompat cât folosești alte aplicații. Deschide Estompare suplimentară ca să o oprești.</string>
+    <string name="limit_note">Android limitează estomparea la 80% pentru ca atingerile să funcționeze în continuare.</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

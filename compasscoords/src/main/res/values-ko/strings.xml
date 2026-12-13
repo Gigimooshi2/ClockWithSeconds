@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">좌표가 있는 나침반</string>
+    <string name="true_north">진북</string>
+    <string name="magnetic_north">자북</string>
+    <string name="coordinates">좌표</string>
+    <string name="allow_location">위치 허용</string>
+    <string name="need_location">좌표를 보려면 위치를 허용하세요. 좌표는 휴대폰 밖으로 나가지 않습니다.</string>
+    <string name="searching">현재 위치를 찾는 중…</string>
+    <string name="accuracy">정확도: ±%1$d m</string>
+    <string name="copy">복사</string>
+    <string name="share">공유</string>
+    <string name="copied">복사됨</string>
+    <string name="no_sensor">이 휴대폰에는 나침반 센서가 없습니다</string>
+    <string name="calibrate">나침반이 맞지 않으면 휴대폰을 8자 모양으로 움직이세요.</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

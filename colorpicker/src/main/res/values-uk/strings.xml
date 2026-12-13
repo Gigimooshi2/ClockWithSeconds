@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Піпетка кольору з камери</string>
+    <string name="allow_camera">Дозвольте камеру, щоб визначати кольори. Зображення залишається на телефоні й не зберігається.</string>
+    <string name="allow_button">Дозволити камеру</string>
+    <string name="copy_hex">Копіювати HEX</string>
+    <string name="freeze">Заморозити</string>
+    <string name="resume">Продовжити</string>
+    <string name="copied">Скопійовано</string>
+    <string name="no_camera">На цьому пристрої камеру не знайдено</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

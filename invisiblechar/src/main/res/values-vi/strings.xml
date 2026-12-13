@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ký tự vô hình</string>
+    <string name="intro">Sao chép ký tự trống cho tên, tin nhắn hoặc tiểu sử trống.</string>
+    <string name="opt_filler">Ký tự trống (dùng được trong hầu hết ứng dụng và trò chơi)</string>
+    <string name="opt_braille">Khoảng trống Braille</string>
+    <string name="opt_zero">Khoảng trắng không độ rộng (không chiếm chỗ)</string>
+    <string name="how_many">Số lượng: %1$d</string>
+    <string name="copy">Sao chép</string>
+    <string name="share">Chia sẻ</string>
+    <string name="copied">Đã sao chép</string>
+    <string name="test_hint">Dán vào đây để thử</string>
+    <string name="test_count">Số ký tự trong ô: %1$d</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

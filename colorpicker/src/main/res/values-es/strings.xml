@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Selector de color con cámara</string>
+    <string name="allow_camera">Permite la cámara para leer colores. La imagen no sale de tu teléfono y no se guarda nada.</string>
+    <string name="allow_button">Permitir cámara</string>
+    <string name="copy_hex">Copiar HEX</string>
+    <string name="freeze">Congelar</string>
+    <string name="resume">Reanudar</string>
+    <string name="copied">Copiado</string>
+    <string name="no_camera">No se encontró ninguna cámara en este dispositivo</string>
+    <string name="privacy_settings">Configuración de privacidad</string>
+</resources>

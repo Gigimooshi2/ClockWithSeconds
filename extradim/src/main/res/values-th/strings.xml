@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">หรี่แสงเพิ่ม</string>
+    <string name="switch_label">หรี่แสงหน้าจอ</string>
+    <string name="level">ระดับการหรี่: %1$d%%</string>
+    <string name="need_permission">แอปต้องได้รับอนุญาตให้แสดงทับแอปอื่น เพื่อทำให้ทั้งหน้าจอมืดลง</string>
+    <string name="allow">อนุญาต</string>
+    <string name="note">หน้าจอจะหรี่อยู่ตลอดขณะใช้แอปอื่น เปิดแอปนี้เพื่อปิดการหรี่</string>
+    <string name="limit_note">Android จำกัดการหรี่ไว้ที่ 80% เพื่อให้การแตะยังใช้งานได้</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

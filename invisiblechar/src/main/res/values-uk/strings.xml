@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Невидимий символ</string>
+    <string name="intro">Скопіюйте порожній символ для порожнього імені, повідомлення чи опису.</string>
+    <string name="opt_filler">Порожній символ (працює в більшості застосунків та ігор)</string>
+    <string name="opt_braille">Порожній символ Брайля</string>
+    <string name="opt_zero">Пробіл нульової ширини (не займає місця)</string>
+    <string name="how_many">Кількість: %1$d</string>
+    <string name="copy">Копіювати</string>
+    <string name="share">Поділитися</string>
+    <string name="copied">Скопійовано</string>
+    <string name="test_hint">Вставте сюди для перевірки</string>
+    <string name="test_count">Символів у полі: %1$d</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

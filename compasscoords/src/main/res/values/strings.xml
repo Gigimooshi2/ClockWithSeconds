@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs: Google's public test IDs until the real AdMob app exists. Replace before release. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="app_name">Compass with Coordinates</string>
+    <string name="true_north">True north</string>
+    <string name="magnetic_north">Magnetic north</string>
+    <string name="coordinates">Coordinates</string>
+    <string name="allow_location">Allow location</string>
+    <string name="need_location">Allow location to see your coordinates. They stay on your phone.</string>
+    <string name="searching">Looking for your location…</string>
+    <string name="accuracy">Accuracy: ±%1$d m</string>
+    <string name="copy">Copy</string>
+    <string name="share">Share</string>
+    <string name="copied">Copied</string>
+    <string name="no_sensor">This phone has no compass sensor</string>
+    <string name="calibrate">If the compass is off, move the phone in a figure 8.</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Escurecer mais</string>
+    <string name="switch_label">Escurecer a tela</string>
+    <string name="level">Escurecimento: %1$d%%</string>
+    <string name="need_permission">Escurecer mais precisa de permissão para aparecer sobre outros apps. É assim que escurece a tela toda.</string>
+    <string name="allow">Permitir</string>
+    <string name="note">A tela continua escurecida enquanto você usa outros apps. Abra Escurecer mais para desligar.</string>
+    <string name="limit_note">O Android limita o escurecimento a 80% para que os toques continuem funcionando.</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

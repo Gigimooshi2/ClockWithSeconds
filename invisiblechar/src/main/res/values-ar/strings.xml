@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حرف غير مرئي</string>
+    <string name="intro">انسخ حرفاً فارغاً لاسم أو رسالة أو نبذة فارغة.</string>
+    <string name="opt_filler">حرف فارغ (يعمل في معظم التطبيقات والألعاب)</string>
+    <string name="opt_braille">فراغ برايل</string>
+    <string name="opt_zero">مسافة بعرض صفري (لا تأخذ مكاناً)</string>
+    <string name="how_many">العدد: %1$d</string>
+    <string name="copy">نسخ</string>
+    <string name="share">مشاركة</string>
+    <string name="copied">تم النسخ</string>
+    <string name="test_hint">الصق هنا للتجربة</string>
+    <string name="test_count">عدد الحروف في المربع: %1$d</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

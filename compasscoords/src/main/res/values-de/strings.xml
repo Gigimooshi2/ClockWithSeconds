@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kompass mit Koordinaten</string>
+    <string name="true_north">Geografischer Norden</string>
+    <string name="magnetic_north">Magnetischer Norden</string>
+    <string name="coordinates">Koordinaten</string>
+    <string name="allow_location">Standort erlauben</string>
+    <string name="need_location">Erlaube den Standort, um deine Koordinaten zu sehen. Sie bleiben auf deinem Handy.</string>
+    <string name="searching">Standort wird gesucht…</string>
+    <string name="accuracy">Genauigkeit: ±%1$d m</string>
+    <string name="copy">Kopieren</string>
+    <string name="share">Teilen</string>
+    <string name="copied">Kopiert</string>
+    <string name="no_sensor">Dieses Handy hat keinen Kompass-Sensor</string>
+    <string name="calibrate">Wenn der Kompass falsch zeigt, bewege das Handy in einer 8.</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

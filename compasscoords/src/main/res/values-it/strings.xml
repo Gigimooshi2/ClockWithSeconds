@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bussola con coordinate</string>
+    <string name="true_north">Nord geografico</string>
+    <string name="magnetic_north">Nord magnetico</string>
+    <string name="coordinates">Coordinate</string>
+    <string name="allow_location">Consenti posizione</string>
+    <string name="need_location">Consenti la posizione per vedere le tue coordinate. Restano sul telefono.</string>
+    <string name="searching">Ricerca della posizione…</string>
+    <string name="accuracy">Precisione: ±%1$d m</string>
+    <string name="copy">Copia</string>
+    <string name="share">Condividi</string>
+    <string name="copied">Copiato</string>
+    <string name="no_sensor">Questo telefono non ha il sensore della bussola</string>
+    <string name="calibrate">Se la bussola sbaglia, muovi il telefono disegnando un 8.</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

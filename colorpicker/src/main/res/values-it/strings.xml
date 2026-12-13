@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Selettore colori da fotocamera</string>
+    <string name="allow_camera">Consenti la fotocamera per leggere i colori. L\'immagine resta sul telefono e non viene salvato nulla.</string>
+    <string name="allow_button">Consenti fotocamera</string>
+    <string name="copy_hex">Copia HEX</string>
+    <string name="freeze">Blocca</string>
+    <string name="resume">Riprendi</string>
+    <string name="copied">Copiato</string>
+    <string name="no_camera">Nessuna fotocamera trovata su questo dispositivo</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

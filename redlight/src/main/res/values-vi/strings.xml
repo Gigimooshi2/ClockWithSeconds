@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Màn hình ánh sáng đỏ</string>
+    <string name="brightness">Độ sáng: %1$d%%</string>
+    <string name="intensity">Mức đỏ: %1$d%%</string>
+    <string name="hint_tap">Chạm vào vùng màu đỏ để ẩn các nút điều chỉnh. Chạm lần nữa để hiện lại.</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

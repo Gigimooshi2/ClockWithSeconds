@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">หน้าจอแสงสีแดง</string>
+    <string name="brightness">ความสว่าง: %1$d%%</string>
+    <string name="intensity">ระดับสีแดง: %1$d%%</string>
+    <string name="hint_tap">แตะพื้นที่สีแดงเพื่อซ่อนตัวควบคุม แตะอีกครั้งเพื่อแสดง</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

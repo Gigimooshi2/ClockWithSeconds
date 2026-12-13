@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Schermo a luce rossa</string>
+    <string name="brightness">Luminosità: %1$d%%</string>
+    <string name="intensity">Livello di rosso: %1$d%%</string>
+    <string name="hint_tap">Tocca l\'area rossa per nascondere questi comandi. Tocca di nuovo per mostrarli.</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

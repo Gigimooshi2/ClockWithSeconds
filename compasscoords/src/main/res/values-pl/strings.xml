@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kompas ze współrzędnymi</string>
+    <string name="true_north">Północ geograficzna</string>
+    <string name="magnetic_north">Północ magnetyczna</string>
+    <string name="coordinates">Współrzędne</string>
+    <string name="allow_location">Zezwól na lokalizację</string>
+    <string name="need_location">Zezwól na lokalizację, aby zobaczyć współrzędne. Zostają w telefonie.</string>
+    <string name="searching">Szukam Twojej lokalizacji…</string>
+    <string name="accuracy">Dokładność: ±%1$d m</string>
+    <string name="copy">Kopiuj</string>
+    <string name="share">Udostępnij</string>
+    <string name="copied">Skopiowano</string>
+    <string name="no_sensor">Ten telefon nie ma czujnika kompasu</string>
+    <string name="calibrate">Jeśli kompas źle wskazuje, porusz telefonem po kształcie ósemki.</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

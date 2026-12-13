@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Caracter invizibil</string>
+    <string name="intro">Copiază un caracter gol pentru un nume, un mesaj sau o descriere goală.</string>
+    <string name="opt_filler">Caracter gol (merge în majoritatea aplicațiilor și jocurilor)</string>
+    <string name="opt_braille">Spațiu Braille</string>
+    <string name="opt_zero">Spațiu cu lățime zero (nu ocupă loc)</string>
+    <string name="how_many">Câte: %1$d</string>
+    <string name="copy">Copiază</string>
+    <string name="share">Distribuie</string>
+    <string name="copied">Copiat</string>
+    <string name="test_hint">Lipește aici pentru test</string>
+    <string name="test_count">Caractere în casetă: %1$d</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

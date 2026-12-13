@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dodatkowe przyciemnienie</string>
+    <string name="switch_label">Przyciemnij ekran</string>
+    <string name="level">Przyciemnienie: %1$d%%</string>
+    <string name="need_permission">Aplikacja potrzebuje zgody na wyświetlanie nad innymi aplikacjami. W ten sposób przyciemnia cały ekran.</string>
+    <string name="allow">Zezwól</string>
+    <string name="note">Ekran pozostaje przyciemniony, gdy używasz innych aplikacji. Otwórz Dodatkowe przyciemnienie, aby je wyłączyć.</string>
+    <string name="limit_note">Android ogranicza przyciemnienie do 80%, aby dotyk nadal działał.</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

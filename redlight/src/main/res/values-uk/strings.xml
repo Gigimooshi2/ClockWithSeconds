@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Червоний екран</string>
+    <string name="brightness">Яскравість: %1$d%%</string>
+    <string name="intensity">Рівень червоного: %1$d%%</string>
+    <string name="hint_tap">Торкніться червоної області, щоб сховати налаштування. Торкніться ще раз, щоб повернути їх.</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Brújula con coordenadas</string>
+    <string name="true_north">Norte verdadero</string>
+    <string name="magnetic_north">Norte magnético</string>
+    <string name="coordinates">Coordenadas</string>
+    <string name="allow_location">Permitir ubicación</string>
+    <string name="need_location">Permite la ubicación para ver tus coordenadas. No salen de tu teléfono.</string>
+    <string name="searching">Buscando tu ubicación…</string>
+    <string name="accuracy">Precisión: ±%1$d m</string>
+    <string name="copy">Copiar</string>
+    <string name="share">Compartir</string>
+    <string name="copied">Copiado</string>
+    <string name="no_sensor">Este teléfono no tiene sensor de brújula</string>
+    <string name="calibrate">Si la brújula falla, mueve el teléfono dibujando un 8.</string>
+    <string name="privacy_settings">Configuración de privacidad</string>
+</resources>

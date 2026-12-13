@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kompas met coördinaten</string>
+    <string name="true_north">Ware noorden</string>
+    <string name="magnetic_north">Magnetisch noorden</string>
+    <string name="coordinates">Coördinaten</string>
+    <string name="allow_location">Locatie toestaan</string>
+    <string name="need_location">Sta locatie toe om je coördinaten te zien. Ze blijven op je telefoon.</string>
+    <string name="searching">Je locatie wordt gezocht…</string>
+    <string name="accuracy">Nauwkeurigheid: ±%1$d m</string>
+    <string name="copy">Kopiëren</string>
+    <string name="share">Delen</string>
+    <string name="copied">Gekopieerd</string>
+    <string name="no_sensor">Deze telefoon heeft geen kompassensor</string>
+    <string name="calibrate">Klopt het kompas niet? Beweeg de telefoon in een 8.</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

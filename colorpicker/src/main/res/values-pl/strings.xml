@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Próbnik kolorów z aparatu</string>
+    <string name="allow_camera">Zezwól na aparat, aby odczytywać kolory. Obraz zostaje w telefonie i nic nie jest zapisywane.</string>
+    <string name="allow_button">Zezwól na aparat</string>
+    <string name="copy_hex">Kopiuj HEX</string>
+    <string name="freeze">Zatrzymaj</string>
+    <string name="resume">Wznów</string>
+    <string name="copied">Skopiowano</string>
+    <string name="no_camera">Na tym urządzeniu nie znaleziono aparatu</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

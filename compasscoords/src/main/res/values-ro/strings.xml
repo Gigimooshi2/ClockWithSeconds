@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Busolă cu coordonate</string>
+    <string name="true_north">Nord geografic</string>
+    <string name="magnetic_north">Nord magnetic</string>
+    <string name="coordinates">Coordonate</string>
+    <string name="allow_location">Permite locația</string>
+    <string name="need_location">Permite locația pentru a-ți vedea coordonatele. Rămân pe telefon.</string>
+    <string name="searching">Se caută locația ta…</string>
+    <string name="accuracy">Precizie: ±%1$d m</string>
+    <string name="copy">Copiază</string>
+    <string name="share">Distribuie</string>
+    <string name="copied">Copiat</string>
+    <string name="no_sensor">Acest telefon nu are senzor de busolă</string>
+    <string name="calibrate">Dacă busola greșește, mișcă telefonul în formă de 8.</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

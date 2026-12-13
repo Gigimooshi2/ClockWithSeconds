@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">شاشة الضوء الأحمر</string>
+    <string name="brightness">السطوع: %1$d%%</string>
+    <string name="intensity">درجة الأحمر: %1$d%%</string>
+    <string name="hint_tap">اضغط على المنطقة الحمراء لإخفاء عناصر التحكم. اضغط مرة أخرى لإظهارها.</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

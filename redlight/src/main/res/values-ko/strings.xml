@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">빨간 조명 화면</string>
+    <string name="brightness">밝기: %1$d%%</string>
+    <string name="intensity">빨강 세기: %1$d%%</string>
+    <string name="hint_tap">빨간 영역을 탭하면 조절 메뉴가 숨겨집니다. 다시 탭하면 나타납니다.</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

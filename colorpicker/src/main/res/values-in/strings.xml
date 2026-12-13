@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pemilih Warna dari Kamera</string>
+    <string name="allow_camera">Izinkan kamera untuk membaca warna. Gambar tetap di ponsel Anda dan tidak ada yang disimpan.</string>
+    <string name="allow_button">Izinkan kamera</string>
+    <string name="copy_hex">Salin HEX</string>
+    <string name="freeze">Bekukan</string>
+    <string name="resume">Lanjutkan</string>
+    <string name="copied">Disalin</string>
+    <string name="no_camera">Tidak ada kamera di perangkat ini</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

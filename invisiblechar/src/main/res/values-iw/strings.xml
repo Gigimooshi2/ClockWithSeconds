@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">תו בלתי נראה</string>
+    <string name="intro">מעתיקים תו ריק לשם, להודעה או לביו ריקים.</string>
+    <string name="opt_filler">תו ריק (עובד ברוב האפליקציות והמשחקים)</string>
+    <string name="opt_braille">תו ברייל ריק</string>
+    <string name="opt_zero">רווח ברוחב אפס (לא תופס מקום)</string>
+    <string name="how_many">כמות: %1$d</string>
+    <string name="copy">העתקה</string>
+    <string name="share">שיתוף</string>
+    <string name="copied">הועתק</string>
+    <string name="test_hint">מדביקים כאן כדי לבדוק</string>
+    <string name="test_count">תווים בתיבה: %1$d</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

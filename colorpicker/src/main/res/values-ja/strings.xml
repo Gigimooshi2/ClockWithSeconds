@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">カメラでカラーピッカー</string>
+    <string name="allow_camera">色を読み取るにはカメラを許可してください。映像は端末の外に出ず、保存もされません。</string>
+    <string name="allow_button">カメラを許可</string>
+    <string name="copy_hex">HEXをコピー</string>
+    <string name="freeze">固定</string>
+    <string name="resume">再開</string>
+    <string name="copied">コピーしました</string>
+    <string name="no_camera">この端末にカメラが見つかりません</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Seletor de cores pela câmera</string>
+    <string name="allow_camera">Permita a câmera para ler cores. A imagem fica no seu celular e nada é salvo.</string>
+    <string name="allow_button">Permitir câmera</string>
+    <string name="copy_hex">Copiar HEX</string>
+    <string name="freeze">Congelar</string>
+    <string name="resume">Retomar</string>
+    <string name="copied">Copiado</string>
+    <string name="no_camera">Nenhuma câmera foi encontrada neste aparelho</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

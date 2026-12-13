@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Компас с координатами</string>
+    <string name="true_north">Истинный север</string>
+    <string name="magnetic_north">Магнитный север</string>
+    <string name="coordinates">Координаты</string>
+    <string name="allow_location">Разрешить геолокацию</string>
+    <string name="need_location">Разрешите геолокацию, чтобы видеть координаты. Они остаются на телефоне.</string>
+    <string name="searching">Определяем местоположение…</string>
+    <string name="accuracy">Точность: ±%1$d м</string>
+    <string name="copy">Копировать</string>
+    <string name="share">Поделиться</string>
+    <string name="copied">Скопировано</string>
+    <string name="no_sensor">В этом телефоне нет датчика компаса</string>
+    <string name="calibrate">Если компас ошибается, поводите телефоном восьмёркой.</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

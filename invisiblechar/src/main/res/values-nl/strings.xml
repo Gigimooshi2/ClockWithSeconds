@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Onzichtbaar teken</string>
+    <string name="intro">Kopieer een leeg teken voor een lege naam, een leeg bericht of een lege bio.</string>
+    <string name="opt_filler">Leeg teken (werkt in de meeste apps en games)</string>
+    <string name="opt_braille">Braille-spatie</string>
+    <string name="opt_zero">Spatie zonder breedte (neemt geen ruimte in)</string>
+    <string name="how_many">Aantal: %1$d</string>
+    <string name="copy">Kopiëren</string>
+    <string name="share">Delen</string>
+    <string name="copied">Gekopieerd</string>
+    <string name="test_hint">Plak hier om te testen</string>
+    <string name="test_count">Tekens in het vak: %1$d</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

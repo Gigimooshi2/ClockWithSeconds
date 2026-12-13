@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Attenuazione extra</string>
+    <string name="switch_label">Attenua lo schermo</string>
+    <string name="level">Attenuazione: %1$d%%</string>
+    <string name="need_permission">Attenuazione extra ha bisogno del permesso di mostrarsi sopra le altre app. Così scurisce tutto lo schermo.</string>
+    <string name="allow">Consenti</string>
+    <string name="note">Lo schermo resta attenuato mentre usi altre app. Apri Attenuazione extra per spegnerla.</string>
+    <string name="limit_note">Android limita l\'attenuazione all\'80% perché i tocchi continuino a funzionare.</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

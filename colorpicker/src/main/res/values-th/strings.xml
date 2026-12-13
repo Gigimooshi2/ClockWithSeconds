@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ตัวเลือกสีจากกล้อง</string>
+    <string name="allow_camera">อนุญาตกล้องเพื่ออ่านค่าสี ภาพจะอยู่ในโทรศัพท์ของคุณและไม่มีการบันทึกใด ๆ</string>
+    <string name="allow_button">อนุญาตกล้อง</string>
+    <string name="copy_hex">คัดลอก HEX</string>
+    <string name="freeze">หยุดภาพ</string>
+    <string name="resume">ทำต่อ</string>
+    <string name="copied">คัดลอกแล้ว</string>
+    <string name="no_camera">ไม่พบกล้องในอุปกรณ์นี้</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

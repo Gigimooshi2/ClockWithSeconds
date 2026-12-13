@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">見えない文字</string>
+    <string name="intro">空の名前、メッセージ、プロフィール用に空白文字をコピーします。</string>
+    <string name="opt_filler">空白文字（ほとんどのアプリやゲームで使えます）</string>
+    <string name="opt_braille">点字の空白</string>
+    <string name="opt_zero">ゼロ幅スペース（幅なし）</string>
+    <string name="how_many">個数: %1$d</string>
+    <string name="copy">コピー</string>
+    <string name="share">共有</string>
+    <string name="copied">コピーしました</string>
+    <string name="test_hint">ここに貼り付けて確認</string>
+    <string name="test_count">入力欄の文字数: %1$d</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

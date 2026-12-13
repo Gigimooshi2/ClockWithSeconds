@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karakter Tak Terlihat</string>
+    <string name="intro">Salin karakter kosong untuk nama, pesan, atau bio kosong.</string>
+    <string name="opt_filler">Karakter kosong (berfungsi di sebagian besar aplikasi dan game)</string>
+    <string name="opt_braille">Spasi Braille</string>
+    <string name="opt_zero">Spasi lebar nol (tidak memakan tempat)</string>
+    <string name="how_many">Jumlah: %1$d</string>
+    <string name="copy">Salin</string>
+    <string name="share">Bagikan</string>
+    <string name="copied">Disalin</string>
+    <string name="test_hint">Tempel di sini untuk mencoba</string>
+    <string name="test_count">Karakter di kotak: %1$d</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

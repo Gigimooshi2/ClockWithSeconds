@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Extra dimmen</string>
+    <string name="switch_label">Scherm dimmen</string>
+    <string name="level">Dimmen: %1$d%%</string>
+    <string name="need_permission">Extra dimmen heeft toestemming nodig om over andere apps te worden weergegeven. Zo wordt het hele scherm donkerder.</string>
+    <string name="allow">Toestaan</string>
+    <string name="note">Het scherm blijft gedimd terwijl je andere apps gebruikt. Open Extra dimmen om het uit te zetten.</string>
+    <string name="limit_note">Android beperkt het dimmen tot 80%, zodat aanraken blijft werken.</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">더 어둡게</string>
+    <string name="switch_label">화면 어둡게 하기</string>
+    <string name="level">어둡기: %1$d%%</string>
+    <string name="need_permission">화면 전체를 어둡게 하려면 다른 앱 위에 표시 권한이 필요합니다.</string>
+    <string name="allow">허용</string>
+    <string name="note">다른 앱을 쓰는 동안에도 화면은 어둡게 유지됩니다. 끄려면 이 앱을 여세요.</string>
+    <string name="limit_note">터치가 계속 작동하도록 Android는 어둡기를 80%로 제한합니다.</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

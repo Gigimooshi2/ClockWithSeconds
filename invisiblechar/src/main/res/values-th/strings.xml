@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">อักขระล่องหน</string>
+    <string name="intro">คัดลอกอักขระว่างสำหรับชื่อ ข้อความ หรือไบโอที่ว่างเปล่า</string>
+    <string name="opt_filler">อักขระว่าง (ใช้ได้กับแอปและเกมส่วนใหญ่)</string>
+    <string name="opt_braille">ช่องว่างอักษรเบรลล์</string>
+    <string name="opt_zero">ช่องว่างความกว้างศูนย์ (ไม่กินพื้นที่)</string>
+    <string name="how_many">จำนวน: %1$d</string>
+    <string name="copy">คัดลอก</string>
+    <string name="share">แชร์</string>
+    <string name="copied">คัดลอกแล้ว</string>
+    <string name="test_hint">วางที่นี่เพื่อทดสอบ</string>
+    <string name="test_count">จำนวนอักขระในช่อง: %1$d</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">เข็มทิศพร้อมพิกัด</string>
+    <string name="true_north">ทิศเหนือจริง</string>
+    <string name="magnetic_north">ทิศเหนือแม่เหล็ก</string>
+    <string name="coordinates">พิกัด</string>
+    <string name="allow_location">อนุญาตตำแหน่ง</string>
+    <string name="need_location">อนุญาตตำแหน่งเพื่อดูพิกัดของคุณ ข้อมูลจะอยู่ในโทรศัพท์เท่านั้น</string>
+    <string name="searching">กำลังหาตำแหน่งของคุณ…</string>
+    <string name="accuracy">ความแม่นยำ: ±%1$d ม.</string>
+    <string name="copy">คัดลอก</string>
+    <string name="share">แชร์</string>
+    <string name="copied">คัดลอกแล้ว</string>
+    <string name="no_sensor">โทรศัพท์เครื่องนี้ไม่มีเซ็นเซอร์เข็มทิศ</string>
+    <string name="calibrate">หากเข็มทิศคลาดเคลื่อน ให้ขยับโทรศัพท์เป็นรูปเลข 8</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

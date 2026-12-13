@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kameradan Renk Seçici</string>
+    <string name="allow_camera">Renkleri okumak için kameraya izin verin. Görüntü telefonunuzda kalır, hiçbir şey kaydedilmez.</string>
+    <string name="allow_button">Kameraya izin ver</string>
+    <string name="copy_hex">HEX kopyala</string>
+    <string name="freeze">Dondur</string>
+    <string name="resume">Devam et</string>
+    <string name="copied">Kopyalandı</string>
+    <string name="no_camera">Bu cihazda kamera bulunamadı</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

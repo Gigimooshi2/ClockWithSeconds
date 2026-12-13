@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">さらに暗く</string>
+    <string name="switch_label">画面を暗くする</string>
+    <string name="level">暗さ: %1$d%%</string>
+    <string name="need_permission">画面全体を暗くするには、他のアプリの上に重ねて表示する許可が必要です。</string>
+    <string name="allow">許可</string>
+    <string name="note">他のアプリを使っている間も画面は暗いままです。オフにするにはこのアプリを開いてください。</string>
+    <string name="limit_note">タッチ操作が使えるように、Androidは暗さを80%までに制限しています。</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">카메라 색상 추출기</string>
+    <string name="allow_camera">색을 읽으려면 카메라를 허용하세요. 영상은 휴대폰에만 있고 아무것도 저장되지 않습니다.</string>
+    <string name="allow_button">카메라 허용</string>
+    <string name="copy_hex">HEX 복사</string>
+    <string name="freeze">고정</string>
+    <string name="resume">다시 시작</string>
+    <string name="copied">복사됨</string>
+    <string name="no_camera">이 기기에서 카메라를 찾을 수 없습니다</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

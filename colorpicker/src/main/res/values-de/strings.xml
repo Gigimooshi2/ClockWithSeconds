@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Farbwähler mit Kamera</string>
+    <string name="allow_camera">Erlaube die Kamera, um Farben zu lesen. Das Bild bleibt auf deinem Handy, nichts wird gespeichert.</string>
+    <string name="allow_button">Kamera erlauben</string>
+    <string name="copy_hex">HEX kopieren</string>
+    <string name="freeze">Einfrieren</string>
+    <string name="resume">Fortsetzen</string>
+    <string name="copied">Kopiert</string>
+    <string name="no_camera">Auf diesem Gerät wurde keine Kamera gefunden</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

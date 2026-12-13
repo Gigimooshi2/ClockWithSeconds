@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs: Google's public test IDs until the real AdMob app exists. Replace before release. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="app_name">Color Picker from Camera</string>
+    <string name="allow_camera">Allow the camera to read colors. The picture stays on your phone and nothing is saved.</string>
+    <string name="allow_button">Allow camera</string>
+    <string name="copy_hex">Copy HEX</string>
+    <string name="freeze">Freeze</string>
+    <string name="resume">Resume</string>
+    <string name="copied">Copied</string>
+    <string name="no_camera">No camera was found on this device</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

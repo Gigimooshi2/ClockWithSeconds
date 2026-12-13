@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Atenuación extra</string>
+    <string name="switch_label">Atenuar la pantalla</string>
+    <string name="level">Atenuación: %1$d%%</string>
+    <string name="need_permission">Atenuación extra necesita permiso para mostrarse sobre otras apps. Así oscurece toda la pantalla.</string>
+    <string name="allow">Permitir</string>
+    <string name="note">La pantalla sigue atenuada mientras usas otras apps. Abre Atenuación extra para apagarla.</string>
+    <string name="limit_note">Android limita la atenuación al 80% para que los toques sigan funcionando.</string>
+    <string name="privacy_settings">Configuración de privacidad</string>
+</resources>

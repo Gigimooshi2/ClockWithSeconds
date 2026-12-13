@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kompas dengan Koordinat</string>
+    <string name="true_north">Utara sejati</string>
+    <string name="magnetic_north">Utara magnetis</string>
+    <string name="coordinates">Koordinat</string>
+    <string name="allow_location">Izinkan lokasi</string>
+    <string name="need_location">Izinkan lokasi untuk melihat koordinat Anda. Data tetap di ponsel Anda.</string>
+    <string name="searching">Mencari lokasi Anda…</string>
+    <string name="accuracy">Akurasi: ±%1$d m</string>
+    <string name="copy">Salin</string>
+    <string name="share">Bagikan</string>
+    <string name="copied">Disalin</string>
+    <string name="no_sensor">Ponsel ini tidak memiliki sensor kompas</string>
+    <string name="calibrate">Jika kompas meleset, gerakkan ponsel membentuk angka 8.</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

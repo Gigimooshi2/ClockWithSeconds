@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Пипетка цвета с камеры</string>
+    <string name="allow_camera">Разрешите камеру, чтобы определять цвета. Изображение остаётся на телефоне и не сохраняется.</string>
+    <string name="allow_button">Разрешить камеру</string>
+    <string name="copy_hex">Копировать HEX</string>
+    <string name="freeze">Заморозить</string>
+    <string name="resume">Продолжить</string>
+    <string name="copied">Скопировано</string>
+    <string name="no_camera">На этом устройстве камера не найдена</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

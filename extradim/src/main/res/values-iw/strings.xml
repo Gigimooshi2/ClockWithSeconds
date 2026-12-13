@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">עמעום נוסף</string>
+    <string name="switch_label">עמעום המסך</string>
+    <string name="level">עמעום: %1$d%%</string>
+    <string name="need_permission">האפליקציה צריכה הרשאה להופיע מעל אפליקציות אחרות. כך היא מחשיכה את כל המסך.</string>
+    <string name="allow">אישור</string>
+    <string name="note">המסך נשאר מעומעם גם באפליקציות אחרות. כדי לכבות, פותחים את עמעום נוסף.</string>
+    <string name="limit_note">אנדרואיד מגביל את העמעום ל-80% כדי שהנגיעות ימשיכו לעבוד.</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

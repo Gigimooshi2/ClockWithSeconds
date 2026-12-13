@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">La bàn có tọa độ</string>
+    <string name="true_north">Hướng bắc thật</string>
+    <string name="magnetic_north">Hướng bắc từ</string>
+    <string name="coordinates">Tọa độ</string>
+    <string name="allow_location">Cho phép vị trí</string>
+    <string name="need_location">Cho phép vị trí để xem tọa độ của bạn. Tọa độ chỉ nằm trên điện thoại.</string>
+    <string name="searching">Đang tìm vị trí của bạn…</string>
+    <string name="accuracy">Độ chính xác: ±%1$d m</string>
+    <string name="copy">Sao chép</string>
+    <string name="share">Chia sẻ</string>
+    <string name="copied">Đã sao chép</string>
+    <string name="no_sensor">Điện thoại này không có cảm biến la bàn</string>
+    <string name="calibrate">Nếu la bàn lệch, hãy di chuyển điện thoại theo hình số 8.</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

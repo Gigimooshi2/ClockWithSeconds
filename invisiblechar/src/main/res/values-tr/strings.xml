@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Görünmez Karakter</string>
+    <string name="intro">Boş bir ad, mesaj veya biyografi için boş karakter kopyalayın.</string>
+    <string name="opt_filler">Boş karakter (çoğu uygulama ve oyunda çalışır)</string>
+    <string name="opt_braille">Braille boşluğu</string>
+    <string name="opt_zero">Sıfır genişlikli boşluk (yer kaplamaz)</string>
+    <string name="how_many">Adet: %1$d</string>
+    <string name="copy">Kopyala</string>
+    <string name="share">Paylaş</string>
+    <string name="copied">Kopyalandı</string>
+    <string name="test_hint">Denemek için buraya yapıştırın</string>
+    <string name="test_count">Kutudaki karakter sayısı: %1$d</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

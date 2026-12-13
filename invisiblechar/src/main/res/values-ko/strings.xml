@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">투명 문자</string>
+    <string name="intro">빈 이름, 메시지, 소개글에 쓸 공백 문자를 복사하세요.</string>
+    <string name="opt_filler">공백 문자(대부분의 앱과 게임에서 작동)</string>
+    <string name="opt_braille">점자 공백</string>
+    <string name="opt_zero">폭 없는 공백(자리를 차지하지 않음)</string>
+    <string name="how_many">개수: %1$d</string>
+    <string name="copy">복사</string>
+    <string name="share">공유</string>
+    <string name="copied">복사됨</string>
+    <string name="test_hint">여기에 붙여넣어 확인하세요</string>
+    <string name="test_count">입력란의 글자 수: %1$d</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

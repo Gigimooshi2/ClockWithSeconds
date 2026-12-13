@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">מסך אור אדום</string>
+    <string name="brightness">בהירות: %1$d%%</string>
+    <string name="intensity">עוצמת האדום: %1$d%%</string>
+    <string name="hint_tap">נוגעים באזור האדום כדי להסתיר את הפקדים. נגיעה נוספת מחזירה אותם.</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

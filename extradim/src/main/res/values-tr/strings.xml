@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ekstra Karartma</string>
+    <string name="switch_label">Ekranı karart</string>
+    <string name="level">Karartma: %%%1$d</string>
+    <string name="need_permission">Ekstra Karartma\'nın diğer uygulamaların üzerinde gösterilme iznine ihtiyacı var. Tüm ekranı böyle karartır.</string>
+    <string name="allow">İzin ver</string>
+    <string name="note">Diğer uygulamaları kullanırken ekran karartılmış kalır. Kapatmak için Ekstra Karartma\'yı açın.</string>
+    <string name="limit_note">Android, dokunmaların çalışmaya devam etmesi için karartmayı %80 ile sınırlar.</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

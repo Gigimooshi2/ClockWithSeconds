@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تعتيم إضافي</string>
+    <string name="switch_label">تعتيم الشاشة</string>
+    <string name="level">التعتيم: %1$d%%</string>
+    <string name="need_permission">يحتاج التطبيق إلى إذن الظهور فوق التطبيقات الأخرى. بهذه الطريقة يعتّم الشاشة كلها.</string>
+    <string name="allow">سماح</string>
+    <string name="note">تبقى الشاشة معتمة أثناء استخدام التطبيقات الأخرى. افتح تعتيم إضافي لإيقافه.</string>
+    <string name="limit_note">يحدّ أندرويد التعتيم عند 80% حتى يستمر اللمس في العمل.</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

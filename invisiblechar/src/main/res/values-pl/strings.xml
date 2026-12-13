@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Niewidzialny znak</string>
+    <string name="intro">Skopiuj pusty znak do pustej nazwy, wiadomości lub opisu.</string>
+    <string name="opt_filler">Pusty znak (działa w większości aplikacji i gier)</string>
+    <string name="opt_braille">Pusty znak Braille’a</string>
+    <string name="opt_zero">Spacja o zerowej szerokości (nie zajmuje miejsca)</string>
+    <string name="how_many">Ile: %1$d</string>
+    <string name="copy">Kopiuj</string>
+    <string name="share">Udostępnij</string>
+    <string name="copied">Skopiowano</string>
+    <string name="test_hint">Wklej tutaj, aby sprawdzić</string>
+    <string name="test_count">Znaków w polu: %1$d</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

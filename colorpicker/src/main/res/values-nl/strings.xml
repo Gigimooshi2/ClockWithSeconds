@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kleurkiezer met camera</string>
+    <string name="allow_camera">Sta de camera toe om kleuren te lezen. Het beeld blijft op je telefoon en er wordt niets opgeslagen.</string>
+    <string name="allow_button">Camera toestaan</string>
+    <string name="copy_hex">HEX kopiëren</string>
+    <string name="freeze">Bevriezen</string>
+    <string name="resume">Hervatten</string>
+    <string name="copied">Gekopieerd</string>
+    <string name="no_camera">Geen camera gevonden op dit apparaat</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Дополнительное затемнение</string>
+    <string name="switch_label">Затемнить экран</string>
+    <string name="level">Затемнение: %1$d%%</string>
+    <string name="need_permission">Приложению нужно разрешение показываться поверх других приложений. Так оно затемняет весь экран.</string>
+    <string name="allow">Разрешить</string>
+    <string name="note">Экран остаётся затемнённым, пока вы пользуетесь другими приложениями. Чтобы выключить, откройте это приложение.</string>
+    <string name="limit_note">Android ограничивает затемнение до 80%, чтобы нажатия продолжали работать.</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

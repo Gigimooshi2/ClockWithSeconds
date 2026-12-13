@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Extradunkel</string>
+    <string name="switch_label">Bildschirm abdunkeln</string>
+    <string name="level">Abdunkelung: %1$d%%</string>
+    <string name="need_permission">Extradunkel braucht die Erlaubnis, über anderen Apps angezeigt zu werden. So wird der ganze Bildschirm dunkler.</string>
+    <string name="allow">Erlauben</string>
+    <string name="note">Der Bildschirm bleibt abgedunkelt, während du andere Apps nutzt. Öffne Extradunkel, um es auszuschalten.</string>
+    <string name="limit_note">Android begrenzt die Abdunkelung auf 80 %, damit Berührungen weiter funktionieren.</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

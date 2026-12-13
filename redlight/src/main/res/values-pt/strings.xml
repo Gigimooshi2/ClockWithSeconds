@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tela de luz vermelha</string>
+    <string name="brightness">Brilho: %1$d%%</string>
+    <string name="intensity">Nível de vermelho: %1$d%%</string>
+    <string name="hint_tap">Toque na área vermelha para ocultar estes controles. Toque de novo para mostrá-los.</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

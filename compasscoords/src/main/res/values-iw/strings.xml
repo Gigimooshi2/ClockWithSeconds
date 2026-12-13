@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">מצפן עם קואורדינטות</string>
+    <string name="true_north">צפון אמיתי</string>
+    <string name="magnetic_north">צפון מגנטי</string>
+    <string name="coordinates">קואורדינטות</string>
+    <string name="allow_location">אישור מיקום</string>
+    <string name="need_location">מאשרים מיקום כדי לראות את הקואורדינטות. הן נשארות בטלפון.</string>
+    <string name="searching">מאתרים את המיקום שלך…</string>
+    <string name="accuracy">דיוק: ±%1$d מ׳</string>
+    <string name="copy">העתקה</string>
+    <string name="share">שיתוף</string>
+    <string name="copied">הועתק</string>
+    <string name="no_sensor">בטלפון הזה אין חיישן מצפן</string>
+    <string name="calibrate">אם המצפן לא מדויק, מזיזים את הטלפון בתנועת 8.</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>
