@@ -25,3 +25,12 @@ AdMob (pub-3328090379611973, created Dec 13): app id / banner unit
 - compasscoords 1635952507 / 8819987151
 - colorpicker 5516981054 / 3376088783
 - extradim 4203899389 / 2890817713
+
+Play app IDs (created Dec 13):
+- weathernearme 4973697824955647393
+- invisiblechar 4976435909645334088
+- extradim 4975588466629803570
+- compasscoords 4974386022691621929
+- colorpicker 4974449539497350272
+- redlight: NOT created. Play said the weekly limit for creating new apps is reached; try again next week (package com.suit.redlightscreen was shown as available).
+Create-app form now asks for the package name too. Helper JS is in localStorage key suitH on play.google.com (S.mk(name, pkg) fills and clicks Create; the page then reloads).

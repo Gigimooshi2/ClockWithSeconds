@@ -101,5 +101,39 @@
    "Medical ID",
    "Widevine Checker"
   ]
- }
+ },
+ "apps_dec13": {
+  "weathernearme": "4973697824955647393",
+  "invisiblechar": "4976435909645334088",
+  "extradim": "4975588466629803570",
+  "compasscoords": "4974386022691621929",
+  "colorpicker": "4974449539497350272"
+ },
+ "admob_dec13": {
+  "weathernearme": [
+   "1827524195",
+   "8692315442"
+  ],
+  "invisiblechar": [
+   "8745779623",
+   "5455457212"
+  ],
+  "redlight": [
+   "3082389402",
+   "9456226061"
+  ],
+  "compasscoords": [
+   "1635952507",
+   "8819987151"
+  ],
+  "colorpicker": [
+   "5516981054",
+   "3376088783"
+  ],
+  "extradim": [
+   "4203899389",
+   "2890817713"
+  ]
+ },
+ "status_2026-12-13": "Five Play apps created Dec 13 (weathernearme, invisiblechar, extradim, compasscoords, colorpicker). Red Light Screen refused: weekly limit for creating new apps reached; try again next week. AdMob app and banner exist for all six."
 }
