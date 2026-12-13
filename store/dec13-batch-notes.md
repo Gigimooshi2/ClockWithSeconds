@@ -76,3 +76,8 @@ Red Light Screen waits for next week's app-creation slot: kit in /home/claude/up
 (rebuild from CI if the workspace is gone: batch6.yml with mods=redlight, then sign).
 Not verified on a real phone: any of the six. Known limits: Weather shows hours in the phone's time zone even for a typed far-away city;
 Extra Dim has no quick-settings tile and relies on Android keeping the overlay service alive (held for 100 s in tests).
+
+Dec 13 ~22:10, Weather Near Me 1.1 (versionCode 2), branch claude/jolly-wozniak-izuyvq: °C / °F / Auto switch, automatic unit by place.
+Tested on emulators (API 26 and 34, batch6.yml run 49156608121). NOT on Play yet: the cloud session that made it has no upload key and no
+Play Console. To release: merge the branch, build the bundle (batch6.yml, mods=weathernearme), sign with the upload key, upload as release 2.
+A sideload copy (package com.suit.weathernearme.beta, "Weather Near Me beta", own key) is in Gigimooshi2/test-app, apps/weather-near-me/ on the same branch name.
