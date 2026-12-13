@@ -11,5 +11,6 @@
     <string name="resume">Resume</string>
     <string name="copied">Copied</string>
     <string name="no_camera">No camera was found on this device</string>
+    <string name="flashlight">Flashlight</string>
     <string name="privacy_settings">Privacy settings</string>
 </resources>

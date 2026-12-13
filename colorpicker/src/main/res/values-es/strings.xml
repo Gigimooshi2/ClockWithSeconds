@@ -8,5 +8,6 @@
     <string name="resume">Reanudar</string>
     <string name="copied">Copiado</string>
     <string name="no_camera">No se encontró ninguna cámara en este dispositivo</string>
+    <string name="flashlight">Linterna</string>
     <string name="privacy_settings">Configuración de privacidad</string>
 </resources>

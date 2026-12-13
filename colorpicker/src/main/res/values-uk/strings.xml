@@ -8,5 +8,6 @@
     <string name="resume">Продовжити</string>
     <string name="copied">Скопійовано</string>
     <string name="no_camera">На цьому пристрої камеру не знайдено</string>
+    <string name="flashlight">Ліхтарик</string>
     <string name="privacy_settings">Налаштування конфіденційності</string>
 </resources>

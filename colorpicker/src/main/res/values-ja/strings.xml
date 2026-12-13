@@ -8,5 +8,6 @@
     <string name="resume">再開</string>
     <string name="copied">コピーしました</string>
     <string name="no_camera">この端末にカメラが見つかりません</string>
+    <string name="flashlight">ライト</string>
     <string name="privacy_settings">プライバシー設定</string>
 </resources>

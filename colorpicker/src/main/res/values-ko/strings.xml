@@ -8,5 +8,6 @@
     <string name="resume">다시 시작</string>
     <string name="copied">복사됨</string>
     <string name="no_camera">이 기기에서 카메라를 찾을 수 없습니다</string>
+    <string name="flashlight">손전등</string>
     <string name="privacy_settings">개인정보 설정</string>
 </resources>

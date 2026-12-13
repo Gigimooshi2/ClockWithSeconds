@@ -8,5 +8,6 @@
     <string name="resume">متابعة</string>
     <string name="copied">تم النسخ</string>
     <string name="no_camera">لم يتم العثور على كاميرا في هذا الجهاز</string>
+    <string name="flashlight">مصباح يدوي</string>
     <string name="privacy_settings">إعدادات الخصوصية</string>
 </resources>

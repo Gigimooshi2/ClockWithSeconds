@@ -8,5 +8,6 @@
     <string name="resume">Riprendi</string>
     <string name="copied">Copiato</string>
     <string name="no_camera">Nessuna fotocamera trovata su questo dispositivo</string>
+    <string name="flashlight">Torcia</string>
     <string name="privacy_settings">Impostazioni privacy</string>
 </resources>

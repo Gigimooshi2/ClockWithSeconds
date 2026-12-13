@@ -8,5 +8,6 @@
     <string name="resume">Продолжить</string>
     <string name="copied">Скопировано</string>
     <string name="no_camera">На этом устройстве камера не найдена</string>
+    <string name="flashlight">Фонарик</string>
     <string name="privacy_settings">Настройки конфиденциальности</string>
 </resources>

@@ -8,5 +8,6 @@
     <string name="resume">המשך</string>
     <string name="copied">הועתק</string>
     <string name="no_camera">לא נמצאה מצלמה במכשיר הזה</string>
+    <string name="flashlight">פנס</string>
     <string name="privacy_settings">הגדרות פרטיות</string>
 </resources>

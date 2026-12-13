@@ -8,5 +8,6 @@
     <string name="resume">Hervatten</string>
     <string name="copied">Gekopieerd</string>
     <string name="no_camera">Geen camera gevonden op dit apparaat</string>
+    <string name="flashlight">Zaklamp</string>
     <string name="privacy_settings">Privacyinstellingen</string>
 </resources>

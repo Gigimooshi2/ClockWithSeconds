@@ -8,5 +8,6 @@
     <string name="resume">Tiếp tục</string>
     <string name="copied">Đã sao chép</string>
     <string name="no_camera">Không tìm thấy camera trên thiết bị này</string>
+    <string name="flashlight">Đèn pin</string>
     <string name="privacy_settings">Cài đặt quyền riêng tư</string>
 </resources>
