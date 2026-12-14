@@ -22,13 +22,16 @@ public class MouthView extends View {
     private float progress = 0;
     private int accent = 0xFFE91E63;
 
-    // start angle and sweep of each zone, in the order they are brushed
-    private static final float[][] ZONES = {{182, 86}, {272, 86}, {2, 86}, {92, 86}};
+    // start angle and sweep of each zone, in the order they are brushed: each begins at the edge of its
+    // first tooth, and the fill grows from exactly there
+    private static final float[][] ZONES = {{180, 90}, {270, 90}, {0, 90}, {90, 90}};
+    private static final int TEETH = 6;   // teeth drawn in each zone
 
     public MouthView(Context c, AttributeSet a) {
         super(c, a);
         arch.setStyle(Paint.Style.STROKE);
-        arch.setStrokeCap(Paint.Cap.ROUND);
+        // square ends: a round end would reach past the first tooth into the zone before it
+        arch.setStrokeCap(Paint.Cap.BUTT);
         gap.setStyle(Paint.Style.STROKE);
         gap.setColor(Color.WHITE);
     }
@@ -66,10 +69,16 @@ public class MouthView extends View {
             canvas.drawArc(oval, start, sweep, false, arch);
             if (z == current) {
                 arch.setColor(accent);
-                canvas.drawArc(oval, start, Math.max(1, sweep * progress), false, arch);
+                if (progress > 0) canvas.drawArc(oval, start, sweep * progress, false, arch);
             }
-            // thin lines between teeth
-            for (float a = start + 12; a < start + sweep - 4; a += 14) {
+        }
+        // thin lines between teeth, drawn last so that they stay on top of the fill
+        for (int z = 0; z < 4; z++) {
+            RectF oval = z < 2 ? upper : lower;
+            float start = ZONES[z][0], sweep = ZONES[z][1];
+            // the line at the front middle is shared by two zones: draw it with the first of them
+            for (int i = 1; i <= (z % 2 == 0 ? TEETH : TEETH - 1); i++) {
+                float a = start + i * sweep / TEETH;
                 double r = Math.toRadians(a);
                 float ox = oval.centerX() + (float) Math.cos(r) * rx, oy = oval.centerY() + (float) Math.sin(r) * ry;
                 float dx = (float) Math.cos(r) * stroke / 2, dy = (float) Math.sin(r) * stroke / 2;
