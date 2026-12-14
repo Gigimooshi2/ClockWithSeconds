@@ -112,3 +112,8 @@ Follow-up scheduled in the session for Dec 14 09:30 local to try again.
   AdMob console frame was 1412x795 this time: Android (892,100), "No" (892,338), continue (1142,410), name (752,176), add (1110,268),
   done (1140,368), banner "בחר" (1276,566), unit name (832,342), create (1094,668).
 - Play: not created yet (weekly creation limit). To be created with Red Light Screen on Dec 21.
+- Dec 14, 14:15 UTC: both checkers built (run 49282718575), tested on API 26 and 34 (no crashes; every answer shown through the test-only
+  `demo` extra: eSIM yes|off|no|old|wifi, 64 Bit 64|64only|mixed|32), signed: /home/claude/up/aab/esimchecker.aab, bit64checker.aab.
+  Kits in /home/claude/up/<module>/ and store/kits-dec13/<module>/ (4 screenshots each, API 34, demo data with "Example Phone").
+  Sheet rows 260 (eSIM Checker) and 272 (64 Bit Checker) set to "Built" (rev 28). NFC Checker (row 259) left as is; asked the owner.
+  Follow-ups: Dec 21 12:30 Red Light Screen, Dec 21 13:30 the two checkers (Israel time).
