@@ -100,3 +100,4 @@ Follow-up scheduled in the session for Dec 14 09:30 local to try again.
 - `/publishing` -> "שליחת שינוי אחד (1) לבדיקה" -> confirmed -> "השינויים בבדיקה" (quick checks first, then main review).
 - Managed publishing is off, so it goes live by itself once Google approves.
 - Weather Near Me 1.1 (`weathernearme-v2.aab`) NOT published: waiting for the owner's yes.
+- Dec 14, about 11:06 UTC: Console says "העדכון לאפליקציה פורסם"; production track active release is 2 (1.1). Color Picker 1.1 is out.
