@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Перевірка 64 біт</string>
+    <string name="v64">64 біти</string>
+    <string name="v32">32 біти</string>
+    <string name="head_64">На цьому телефоні 64-бітний Android</string>
+    <string name="head_mixed">32-бітний Android на 64-бітному процесорі</string>
+    <string name="head_32">Цей телефон 32-бітний</string>
+    <string name="exp_both">Він може встановлювати і 64-бітні, і 32-бітні застосунки.</string>
+    <string name="exp_64only">Він встановлює лише 64-бітні застосунки. Старі застосунки, які існують тільки у 32-бітній версії, не встановляться.</string>
+    <string name="exp_mixed">Процесор міг би працювати в 64-бітному режимі, але встановлено 32-бітний Android. Застосунки, яким потрібні 64 біти, не встановляться.</string>
+    <string name="exp_32">Застосунки та ігри, яким потрібні 64 біти, на цей телефон не встановляться.</string>
+    <string name="row_system">Система Android</string>
+    <string name="row_cpu">Процесор</string>
+    <string name="row_type">Тип процесора</string>
+    <string name="row_run64">Встановлює 64-бітні застосунки</string>
+    <string name="row_run32">Встановлює 32-бітні застосунки</string>
+    <string name="yes">Так</string>
+    <string name="no">Ні</string>
+    <string name="details">Деталі</string>
+    <string name="row_phone">Телефон</string>
+    <string name="row_android">Версія Android</string>
+    <string name="copy">Копіювати результат</string>
+    <string name="share">Поділитися</string>
+    <string name="copied">Скопійовано</string>
+    <string name="note">Відповідь дає сам Android. Для перевірки не потрібні дозволи та інтернет.</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

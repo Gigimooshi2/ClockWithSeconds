@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">64 Bit Denetleyici</string>
+    <string name="v64">64 bit</string>
+    <string name="v32">32 bit</string>
+    <string name="head_64">Bu telefonda 64 bit Android çalışıyor</string>
+    <string name="head_mixed">64 bit işlemcide 32 bit Android</string>
+    <string name="head_32">Bu telefon 32 bit</string>
+    <string name="exp_both">64 bit ve 32 bit uygulamaları yükleyebilir.</string>
+    <string name="exp_64only">Yalnızca 64 bit uygulamaları yükler. Sadece 32 bit sürümü olan eski uygulamalar yüklenmez.</string>
+    <string name="exp_mixed">İşlemci 64 bit çalışabilir ama yüklü Android 32 bit. 64 bit gerektiren uygulamalar yüklenmez.</string>
+    <string name="exp_32">64 bit gerektiren uygulamalar ve oyunlar bu telefona yüklenmez.</string>
+    <string name="row_system">Android sistemi</string>
+    <string name="row_cpu">İşlemci</string>
+    <string name="row_type">İşlemci türü</string>
+    <string name="row_run64">64 bit uygulama yükler</string>
+    <string name="row_run32">32 bit uygulama yükler</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+    <string name="details">Ayrıntılar</string>
+    <string name="row_phone">Telefon</string>
+    <string name="row_android">Android sürümü</string>
+    <string name="copy">Sonucu kopyala</string>
+    <string name="share">Paylaş</string>
+    <string name="copied">Kopyalandı</string>
+    <string name="note">Yanıtı Android\'in kendisi verir. Denetim için izin veya internet gerekmez.</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">בודק 64 ביט</string>
+    <string name="v64">64 ביט</string>
+    <string name="v32">32 ביט</string>
+    <string name="head_64">בטלפון הזה פועל אנדרואיד 64 ביט</string>
+    <string name="head_mixed">אנדרואיד 32 ביט על מעבד 64 ביט</string>
+    <string name="head_32">הטלפון הזה הוא 32 ביט</string>
+    <string name="exp_both">אפשר להתקין בו אפליקציות 64 ביט וגם 32 ביט.</string>
+    <string name="exp_64only">אפשר להתקין בו רק אפליקציות 64 ביט. אפליקציות ישנות שקיימות רק ב-32 ביט לא יותקנו.</string>
+    <string name="exp_mixed">המעבד מסוגל לעבוד ב-64 ביט, אבל האנדרואיד המותקן הוא 32 ביט. אפליקציות שדורשות 64 ביט לא יותקנו.</string>
+    <string name="exp_32">אפליקציות ומשחקים שדורשים 64 ביט לא יותקנו בטלפון הזה.</string>
+    <string name="row_system">מערכת אנדרואיד</string>
+    <string name="row_cpu">מעבד</string>
+    <string name="row_type">סוג המעבד</string>
+    <string name="row_run64">מתקין אפליקציות 64 ביט</string>
+    <string name="row_run32">מתקין אפליקציות 32 ביט</string>
+    <string name="yes">כן</string>
+    <string name="no">לא</string>
+    <string name="details">פרטים</string>
+    <string name="row_phone">טלפון</string>
+    <string name="row_android">גרסת אנדרואיד</string>
+    <string name="copy">העתקת התוצאה</string>
+    <string name="share">שיתוף</string>
+    <string name="copied">הועתק</string>
+    <string name="note">התשובה מגיעה מאנדרואיד עצמו. הבדיקה לא דורשת הרשאות או אינטרנט.</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

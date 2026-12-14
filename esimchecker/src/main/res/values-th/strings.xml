@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ตัวตรวจสอบ eSIM</string>
+    <string name="yes">ใช่</string>
+    <string name="no">ไม่</string>
+    <string name="not_now">ตอนนี้ยังไม่ได้</string>
+    <string name="head_yes">โทรศัพท์เครื่องนี้รองรับ eSIM</string>
+    <string name="head_off">มี eSIM แต่ปิดอยู่</string>
+    <string name="head_no">โทรศัพท์เครื่องนี้ไม่รองรับ eSIM</string>
+    <string name="head_wifi">อุปกรณ์นี้ไม่มีเครือข่ายมือถือ</string>
+    <string name="exp_yes">คุณเพิ่มแพ็กเกจจากผู้ให้บริการหรือ eSIM สำหรับเดินทางได้ เปิดการตั้งค่าซิมเพื่อเพิ่ม</string>
+    <string name="exp_off">โทรศัพท์มีชิป eSIM แต่ตอนนี้ยังใช้ไม่ได้ อาจเป็นเพราะเครื่องล็อกเครือข่ายหรือซิมการ์ดที่ใส่อยู่ โปรดสอบถามผู้ให้บริการ</string>
+    <string name="exp_no">Android ไม่พบชิป eSIM บางรุ่นมี eSIM เฉพาะเครื่องที่จำหน่ายในบางประเทศ</string>
+    <string name="exp_old">eSIM ต้องใช้ Android 9 ขึ้นไป โทรศัพท์เครื่องนี้ใช้ Android รุ่นเก่ากว่า</string>
+    <string name="exp_wifi">อุปกรณ์นี้ใช้ได้เฉพาะ Wi‑Fi จึงใช้ eSIM หรือซิมการ์ดไม่ได้</string>
+    <string name="details">รายละเอียด</string>
+    <string name="row_chip">ชิป eSIM</string>
+    <string name="row_on">eSIM พร้อมใช้งาน</string>
+    <string name="row_slots">จำนวนซิมที่ใช้พร้อมกันได้</string>
+    <string name="row_phone">โทรศัพท์</string>
+    <string name="row_android">เวอร์ชัน Android</string>
+    <string name="open_settings">เปิดการตั้งค่าซิม</string>
+    <string name="copy">คัดลอกผลลัพธ์</string>
+    <string name="share">แชร์</string>
+    <string name="copied">คัดลอกแล้ว</string>
+    <string name="note">คำตอบมาจาก Android โดยตรง การตรวจสอบไม่ต้องขอสิทธิ์และไม่ต้องใช้อินเทอร์เน็ต</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

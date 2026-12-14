@@ -108,4 +108,37 @@ adb logcat -d | grep -i "extradim" | grep -i "exception\|not allowed" | head -8 
 crashcheck $P
 fi
 
+# ---------- eSIM Checker ----------
+if want esimchecker; then
+P=com.suit.esimchecker
+run_app esimchecker $P; shot es_0_real; ui_texts 16
+tap_text "Copy result"; sleep 1
+echo "  clipboard length (expect >0): $(adb shell cmd clipboard get-primary-clip 2>/dev/null | wc -c)" >> $REPORT
+tap_text "Open SIM settings"; sleep 4; shot es_0b_settings
+echo "  after Open SIM settings, on top: $(adb shell dumpsys activity activities | grep -m1 -i 'topResumedActivity\|mResumedActivity' | tr -s ' ')" >> $REPORT
+adb shell input keyevent 4; sleep 2
+start_demo $P --es demo yes; shot es_1_yes; ui_texts 16
+start_demo $P --es demo no; shot es_2_no; ui_texts 8
+start_demo $P --es demo off; shot es_3_off; ui_texts 8
+start_demo $P --es demo old; ui_texts 5
+start_demo $P --es demo wifi; shot es_5_wifi; ui_texts 8
+dark yes; start_demo $P --es demo yes; shot es_4_dark; dark no
+crashcheck $P
+fi
+
+# ---------- 64 Bit Checker ----------
+if want bit64checker; then
+P=com.suit.bit64checker
+run_app bit64checker $P; shot b64_0_real; ui_texts 18
+echo "  emulator says: abilist=$(adb shell getprop ro.product.cpu.abilist | tr -d '\r') abilist32=$(adb shell getprop ro.product.cpu.abilist32 | tr -d '\r')" >> $REPORT
+tap_text "Copy result"; sleep 1
+echo "  clipboard length (expect >0): $(adb shell cmd clipboard get-primary-clip 2>/dev/null | wc -c)" >> $REPORT
+start_demo $P --es demo 64; shot b64_1_64; ui_texts 18
+start_demo $P --es demo mixed; shot b64_2_mixed; ui_texts 10
+start_demo $P --es demo 32; shot b64_3_32; ui_texts 10
+start_demo $P --es demo 64only; shot b64_5_64only; ui_texts 10
+dark yes; start_demo $P --es demo 64; shot b64_4_dark; dark no
+crashcheck $P
+fi
+
 cat $REPORT

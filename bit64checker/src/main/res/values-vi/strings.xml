@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kiểm tra 64 bit</string>
+    <string name="v64">64-bit</string>
+    <string name="v32">32-bit</string>
+    <string name="head_64">Điện thoại này chạy Android 64-bit</string>
+    <string name="head_mixed">Android 32-bit trên bộ xử lý 64-bit</string>
+    <string name="head_32">Điện thoại này là 32-bit</string>
+    <string name="exp_both">Máy cài được cả ứng dụng 64-bit và 32-bit.</string>
+    <string name="exp_64only">Máy chỉ cài được ứng dụng 64-bit. Ứng dụng cũ chỉ có bản 32-bit sẽ không cài được.</string>
+    <string name="exp_mixed">Bộ xử lý chạy được 64-bit nhưng Android đang cài là bản 32-bit. Ứng dụng cần 64-bit sẽ không cài được.</string>
+    <string name="exp_32">Ứng dụng và trò chơi cần 64-bit sẽ không cài được trên điện thoại này.</string>
+    <string name="row_system">Hệ thống Android</string>
+    <string name="row_cpu">Bộ xử lý</string>
+    <string name="row_type">Loại bộ xử lý</string>
+    <string name="row_run64">Cài ứng dụng 64-bit</string>
+    <string name="row_run32">Cài ứng dụng 32-bit</string>
+    <string name="yes">Có</string>
+    <string name="no">Không</string>
+    <string name="details">Chi tiết</string>
+    <string name="row_phone">Điện thoại</string>
+    <string name="row_android">Phiên bản Android</string>
+    <string name="copy">Sao chép kết quả</string>
+    <string name="share">Chia sẻ</string>
+    <string name="copied">Đã sao chép</string>
+    <string name="note">Câu trả lời đến từ chính Android. Việc kiểm tra không cần quyền hay internet.</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

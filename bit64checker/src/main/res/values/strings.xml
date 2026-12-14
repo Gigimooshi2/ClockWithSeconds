@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs: Google's public test IDs until the real AdMob app exists. Replace before release. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="app_name">64 Bit Checker</string>
+    <string name="v64">64-bit</string>
+    <string name="v32">32-bit</string>
+    <string name="head_64">This phone runs 64-bit Android</string>
+    <string name="head_mixed">32-bit Android on a 64-bit processor</string>
+    <string name="head_32">This phone is 32-bit</string>
+    <string name="exp_both">It can install 64-bit apps and 32-bit apps.</string>
+    <string name="exp_64only">It installs 64-bit apps only. Old apps that exist only in 32-bit will not install.</string>
+    <string name="exp_mixed">The processor could run 64-bit, but the installed Android is 32-bit. Apps that need 64-bit will not install.</string>
+    <string name="exp_32">Apps and games that need 64-bit will not install on this phone.</string>
+    <string name="row_system">Android system</string>
+    <string name="row_cpu">Processor</string>
+    <string name="row_type">Processor type</string>
+    <string name="row_run64">Installs 64-bit apps</string>
+    <string name="row_run32">Installs 32-bit apps</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="details">Details</string>
+    <string name="row_phone">Phone</string>
+    <string name="row_android">Android version</string>
+    <string name="copy">Copy result</string>
+    <string name="share">Share</string>
+    <string name="copied">Copied</string>
+    <string name="note">The answer comes from Android itself. The check needs no permission and no internet.</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

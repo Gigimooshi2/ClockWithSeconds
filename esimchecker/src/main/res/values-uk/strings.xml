@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Перевірка eSIM</string>
+    <string name="yes">Так</string>
+    <string name="no">Ні</string>
+    <string name="not_now">Зараз ні</string>
+    <string name="head_yes">Цей телефон підтримує eSIM</string>
+    <string name="head_off">eSIM є, але її вимкнено</string>
+    <string name="head_no">Цей телефон не підтримує eSIM</string>
+    <string name="head_wifi">Цей пристрій не має мобільної мережі</string>
+    <string name="exp_yes">Можна додати тариф вашого оператора або туристичну eSIM. Відкрийте налаштування SIM, щоб додати її.</string>
+    <string name="exp_off">У телефоні є чип eSIM, але зараз ним не можна користуватися. Заважати може блокування оператора або вставлена SIM-карта. Зверніться до оператора.</string>
+    <string name="exp_no">Android не повідомляє про чип eSIM. Деякі моделі мають eSIM лише у версіях для окремих країн.</string>
+    <string name="exp_old">Для eSIM потрібен Android 9 або новіший. На цьому телефоні старіший Android.</string>
+    <string name="exp_wifi">Він працює лише через Wi‑Fi, тож не може використовувати ні eSIM, ні SIM-карту.</string>
+    <string name="details">Деталі</string>
+    <string name="row_chip">Чип eSIM</string>
+    <string name="row_on">eSIM готова до роботи</string>
+    <string name="row_slots">SIM, що працюють одночасно</string>
+    <string name="row_phone">Телефон</string>
+    <string name="row_android">Версія Android</string>
+    <string name="open_settings">Відкрити налаштування SIM</string>
+    <string name="copy">Копіювати результат</string>
+    <string name="share">Поділитися</string>
+    <string name="copied">Скопійовано</string>
+    <string name="note">Відповідь дає сам Android. Для перевірки не потрібні дозволи та інтернет.</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

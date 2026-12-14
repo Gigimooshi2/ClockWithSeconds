@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Verificador de eSIM</string>
+    <string name="yes">Sim</string>
+    <string name="no">Não</string>
+    <string name="not_now">Agora não</string>
+    <string name="head_yes">Este celular é compatível com eSIM</string>
+    <string name="head_off">Tem eSIM, mas está desativado</string>
+    <string name="head_no">Este celular não é compatível com eSIM</string>
+    <string name="head_wifi">Este aparelho não tem rede móvel</string>
+    <string name="exp_yes">Você pode adicionar um plano da sua operadora ou um eSIM de viagem. Abra as configurações de chip para adicionar.</string>
+    <string name="exp_off">O celular tem chip eSIM, mas ele não pode ser usado agora. Um bloqueio da operadora ou o chip físico inserido pode impedir. Fale com sua operadora.</string>
+    <string name="exp_no">O Android não informa nenhum chip eSIM. Alguns modelos só têm eSIM nas versões vendidas em certos países.</string>
+    <string name="exp_old">O eSIM precisa do Android 9 ou mais recente. Este celular usa um Android mais antigo.</string>
+    <string name="exp_wifi">Ele funciona só com Wi‑Fi, então não pode usar eSIM nem chip.</string>
+    <string name="details">Detalhes</string>
+    <string name="row_chip">Chip eSIM</string>
+    <string name="row_on">eSIM pronto para uso</string>
+    <string name="row_slots">Chips ativos ao mesmo tempo</string>
+    <string name="row_phone">Celular</string>
+    <string name="row_android">Versão do Android</string>
+    <string name="open_settings">Abrir configurações de chip</string>
+    <string name="copy">Copiar resultado</string>
+    <string name="share">Compartilhar</string>
+    <string name="copied">Copiado</string>
+    <string name="note">A resposta vem do próprio Android. A verificação não precisa de permissões nem de internet.</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

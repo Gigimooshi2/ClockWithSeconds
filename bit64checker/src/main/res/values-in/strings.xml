@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pemeriksa 64 Bit</string>
+    <string name="v64">64-bit</string>
+    <string name="v32">32-bit</string>
+    <string name="head_64">Ponsel ini menjalankan Android 64-bit</string>
+    <string name="head_mixed">Android 32-bit pada prosesor 64-bit</string>
+    <string name="head_32">Ponsel ini 32-bit</string>
+    <string name="exp_both">Ponsel ini bisa memasang aplikasi 64-bit dan 32-bit.</string>
+    <string name="exp_64only">Ponsel ini hanya memasang aplikasi 64-bit. Aplikasi lama yang hanya ada versi 32-bit tidak bisa dipasang.</string>
+    <string name="exp_mixed">Prosesornya mampu 64-bit, tetapi Android yang terpasang 32-bit. Aplikasi yang memerlukan 64-bit tidak bisa dipasang.</string>
+    <string name="exp_32">Aplikasi dan game yang memerlukan 64-bit tidak bisa dipasang di ponsel ini.</string>
+    <string name="row_system">Sistem Android</string>
+    <string name="row_cpu">Prosesor</string>
+    <string name="row_type">Jenis prosesor</string>
+    <string name="row_run64">Memasang aplikasi 64-bit</string>
+    <string name="row_run32">Memasang aplikasi 32-bit</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="details">Detail</string>
+    <string name="row_phone">Ponsel</string>
+    <string name="row_android">Versi Android</string>
+    <string name="copy">Salin hasil</string>
+    <string name="share">Bagikan</string>
+    <string name="copied">Disalin</string>
+    <string name="note">Jawabannya berasal dari Android sendiri. Pemeriksaan ini tidak memerlukan izin atau internet.</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

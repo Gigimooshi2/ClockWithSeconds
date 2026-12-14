@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">eSIM-checker</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nee</string>
+    <string name="not_now">Nu niet</string>
+    <string name="head_yes">Deze telefoon ondersteunt eSIM</string>
+    <string name="head_off">eSIM aanwezig, maar uitgeschakeld</string>
+    <string name="head_no">Deze telefoon ondersteunt geen eSIM</string>
+    <string name="head_wifi">Dit apparaat heeft geen mobiel netwerk</string>
+    <string name="exp_yes">Je kunt een abonnement van je provider of een reis-eSIM toevoegen. Open de simkaartinstellingen om er een toe te voegen.</string>
+    <string name="exp_off">De telefoon heeft een eSIM-chip, maar die is nu niet te gebruiken. Een providerblokkade of de geplaatste simkaart kan dit tegenhouden. Vraag het je provider.</string>
+    <string name="exp_no">Android meldt geen eSIM-chip. Sommige modellen hebben alleen eSIM in de versies die in bepaalde landen worden verkocht.</string>
+    <string name="exp_old">eSIM vereist Android 9 of nieuwer. Deze telefoon heeft een oudere Android-versie.</string>
+    <string name="exp_wifi">Het werkt alleen via wifi en kan dus geen eSIM of simkaart gebruiken.</string>
+    <string name="details">Details</string>
+    <string name="row_chip">eSIM-chip</string>
+    <string name="row_on">eSIM klaar voor gebruik</string>
+    <string name="row_slots">Sims tegelijk actief</string>
+    <string name="row_phone">Telefoon</string>
+    <string name="row_android">Android-versie</string>
+    <string name="open_settings">Simkaartinstellingen openen</string>
+    <string name="copy">Resultaat kopiëren</string>
+    <string name="share">Delen</string>
+    <string name="copied">Gekopieerd</string>
+    <string name="note">Het antwoord komt van Android zelf. De controle heeft geen rechten en geen internet nodig.</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

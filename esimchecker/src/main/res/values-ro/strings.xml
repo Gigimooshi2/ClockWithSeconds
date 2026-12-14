@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Verificare eSIM</string>
+    <string name="yes">Da</string>
+    <string name="no">Nu</string>
+    <string name="not_now">Nu acum</string>
+    <string name="head_yes">Acest telefon acceptă eSIM</string>
+    <string name="head_off">eSIM există, dar este oprit</string>
+    <string name="head_no">Acest telefon nu acceptă eSIM</string>
+    <string name="head_wifi">Acest dispozitiv nu are rețea mobilă</string>
+    <string name="exp_yes">Poți adăuga un abonament de la operatorul tău sau un eSIM de călătorie. Deschide setările SIM ca să îl adaugi.</string>
+    <string name="exp_off">Telefonul are cip eSIM, dar nu poate fi folosit acum. Un blocaj al operatorului sau cartela SIM introdusă îl poate împiedica. Întreabă operatorul.</string>
+    <string name="exp_no">Android nu raportează niciun cip eSIM. Unele modele au eSIM doar în versiunile vândute în anumite țări.</string>
+    <string name="exp_old">eSIM are nevoie de Android 9 sau mai nou. Acest telefon are un Android mai vechi.</string>
+    <string name="exp_wifi">Funcționează doar prin Wi‑Fi, deci nu poate folosi eSIM sau cartelă SIM.</string>
+    <string name="details">Detalii</string>
+    <string name="row_chip">Cip eSIM</string>
+    <string name="row_on">eSIM gata de folosit</string>
+    <string name="row_slots">SIM-uri active în același timp</string>
+    <string name="row_phone">Telefon</string>
+    <string name="row_android">Versiune Android</string>
+    <string name="open_settings">Deschide setările SIM</string>
+    <string name="copy">Copiază rezultatul</string>
+    <string name="share">Distribuie</string>
+    <string name="copied">Copiat</string>
+    <string name="note">Răspunsul vine chiar de la Android. Verificarea nu are nevoie de permisiuni sau de internet.</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

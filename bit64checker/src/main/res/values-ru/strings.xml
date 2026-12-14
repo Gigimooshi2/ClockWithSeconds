@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Проверка 64 бит</string>
+    <string name="v64">64 бита</string>
+    <string name="v32">32 бита</string>
+    <string name="head_64">На этом телефоне 64-битный Android</string>
+    <string name="head_mixed">32-битный Android на 64-битном процессоре</string>
+    <string name="head_32">Этот телефон 32-битный</string>
+    <string name="exp_both">Он может устанавливать и 64-битные, и 32-битные приложения.</string>
+    <string name="exp_64only">Он устанавливает только 64-битные приложения. Старые приложения, которые есть только в 32-битной версии, не установятся.</string>
+    <string name="exp_mixed">Процессор мог бы работать в 64-битном режиме, но установлен 32-битный Android. Приложения, которым нужны 64 бита, не установятся.</string>
+    <string name="exp_32">Приложения и игры, которым нужны 64 бита, на этот телефон не установятся.</string>
+    <string name="row_system">Система Android</string>
+    <string name="row_cpu">Процессор</string>
+    <string name="row_type">Тип процессора</string>
+    <string name="row_run64">Ставит 64-битные приложения</string>
+    <string name="row_run32">Ставит 32-битные приложения</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+    <string name="details">Подробности</string>
+    <string name="row_phone">Телефон</string>
+    <string name="row_android">Версия Android</string>
+    <string name="copy">Копировать результат</string>
+    <string name="share">Поделиться</string>
+    <string name="copied">Скопировано</string>
+    <string name="note">Ответ даёт сам Android. Для проверки не нужны разрешения и интернет.</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">eSIM-Prüfer</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nein</string>
+    <string name="not_now">Gerade nicht</string>
+    <string name="head_yes">Dieses Handy unterstützt eSIM</string>
+    <string name="head_off">eSIM vorhanden, aber abgeschaltet</string>
+    <string name="head_no">Dieses Handy unterstützt keine eSIM</string>
+    <string name="head_wifi">Dieses Gerät hat kein Mobilfunknetz</string>
+    <string name="exp_yes">Du kannst einen Tarif deines Anbieters oder eine Reise-eSIM hinzufügen. Öffne dazu die SIM-Einstellungen.</string>
+    <string name="exp_off">Das Handy hat einen eSIM-Chip, er lässt sich aber gerade nicht nutzen. Eine Anbietersperre oder die eingelegte SIM-Karte kann das verhindern. Frag deinen Anbieter.</string>
+    <string name="exp_no">Android meldet keinen eSIM-Chip. Manche Modelle haben eSIM nur in den Varianten für bestimmte Länder.</string>
+    <string name="exp_old">eSIM braucht Android 9 oder neuer. Auf diesem Handy läuft ein älteres Android.</string>
+    <string name="exp_wifi">Es funktioniert nur mit WLAN und kann daher weder eSIM noch SIM-Karte nutzen.</string>
+    <string name="details">Details</string>
+    <string name="row_chip">eSIM-Chip</string>
+    <string name="row_on">eSIM einsatzbereit</string>
+    <string name="row_slots">Gleichzeitig aktive SIMs</string>
+    <string name="row_phone">Handy</string>
+    <string name="row_android">Android-Version</string>
+    <string name="open_settings">SIM-Einstellungen öffnen</string>
+    <string name="copy">Ergebnis kopieren</string>
+    <string name="share">Teilen</string>
+    <string name="copied">Kopiert</string>
+    <string name="note">Die Antwort kommt von Android selbst. Die Prüfung braucht keine Berechtigung und kein Internet.</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

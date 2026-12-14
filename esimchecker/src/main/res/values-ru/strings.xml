@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Проверка eSIM</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+    <string name="not_now">Сейчас нет</string>
+    <string name="head_yes">Этот телефон поддерживает eSIM</string>
+    <string name="head_off">eSIM есть, но она отключена</string>
+    <string name="head_no">Этот телефон не поддерживает eSIM</string>
+    <string name="head_wifi">У этого устройства нет мобильной сети</string>
+    <string name="exp_yes">Можно добавить тариф вашего оператора или туристическую eSIM. Откройте настройки SIM, чтобы добавить её.</string>
+    <string name="exp_off">В телефоне есть чип eSIM, но сейчас им нельзя пользоваться. Мешать может блокировка оператора или вставленная SIM-карта. Обратитесь к оператору.</string>
+    <string name="exp_no">Android не сообщает о чипе eSIM. У некоторых моделей eSIM есть только в версиях для отдельных стран.</string>
+    <string name="exp_old">Для eSIM нужен Android 9 или новее. На этом телефоне более старый Android.</string>
+    <string name="exp_wifi">Оно работает только по Wi‑Fi и не может использовать ни eSIM, ни SIM-карту.</string>
+    <string name="details">Подробности</string>
+    <string name="row_chip">Чип eSIM</string>
+    <string name="row_on">eSIM готова к работе</string>
+    <string name="row_slots">SIM, работающих одновременно</string>
+    <string name="row_phone">Телефон</string>
+    <string name="row_android">Версия Android</string>
+    <string name="open_settings">Открыть настройки SIM</string>
+    <string name="copy">Копировать результат</string>
+    <string name="share">Поделиться</string>
+    <string name="copied">Скопировано</string>
+    <string name="note">Ответ даёт сам Android. Для проверки не нужны разрешения и интернет.</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">فاحص 64 بت</string>
+    <string name="v64">64 بت</string>
+    <string name="v32">32 بت</string>
+    <string name="head_64">هذا الهاتف يعمل بأندرويد 64 بت</string>
+    <string name="head_mixed">أندرويد 32 بت على معالج 64 بت</string>
+    <string name="head_32">هذا الهاتف 32 بت</string>
+    <string name="exp_both">يمكنه تثبيت تطبيقات 64 بت وتطبيقات 32 بت.</string>
+    <string name="exp_64only">يثبّت تطبيقات 64 بت فقط. التطبيقات القديمة المتوفرة بنسخة 32 بت فقط لن تُثبَّت.</string>
+    <string name="exp_mixed">المعالج قادر على العمل بنظام 64 بت، لكن أندرويد المثبَّت 32 بت. التطبيقات التي تحتاج إلى 64 بت لن تُثبَّت.</string>
+    <string name="exp_32">التطبيقات والألعاب التي تحتاج إلى 64 بت لن تُثبَّت على هذا الهاتف.</string>
+    <string name="row_system">نظام أندرويد</string>
+    <string name="row_cpu">المعالج</string>
+    <string name="row_type">نوع المعالج</string>
+    <string name="row_run64">يثبّت تطبيقات 64 بت</string>
+    <string name="row_run32">يثبّت تطبيقات 32 بت</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="details">التفاصيل</string>
+    <string name="row_phone">الهاتف</string>
+    <string name="row_android">إصدار أندرويد</string>
+    <string name="copy">نسخ النتيجة</string>
+    <string name="share">مشاركة</string>
+    <string name="copied">تم النسخ</string>
+    <string name="note">الإجابة تأتي من أندرويد نفسه. الفحص لا يحتاج إلى أذونات ولا إلى إنترنت.</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

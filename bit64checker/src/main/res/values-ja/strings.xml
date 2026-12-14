@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">64ビットチェッカー</string>
+    <string name="v64">64ビット</string>
+    <string name="v32">32ビット</string>
+    <string name="head_64">このスマホは64ビット版Androidです</string>
+    <string name="head_mixed">64ビットCPUで32ビット版Androidが動いています</string>
+    <string name="head_32">このスマホは32ビットです</string>
+    <string name="exp_both">64ビットアプリも32ビットアプリもインストールできます。</string>
+    <string name="exp_64only">64ビットアプリだけをインストールできます。32ビット版しかない古いアプリはインストールできません。</string>
+    <string name="exp_mixed">CPUは64ビットに対応していますが、入っているAndroidは32ビット版です。64ビットが必要なアプリはインストールできません。</string>
+    <string name="exp_32">64ビットが必要なアプリやゲームは、このスマホにはインストールできません。</string>
+    <string name="row_system">Androidシステム</string>
+    <string name="row_cpu">CPU</string>
+    <string name="row_type">CPUの種類</string>
+    <string name="row_run64">64ビットアプリのインストール</string>
+    <string name="row_run32">32ビットアプリのインストール</string>
+    <string name="yes">可</string>
+    <string name="no">不可</string>
+    <string name="details">詳細</string>
+    <string name="row_phone">スマホ</string>
+    <string name="row_android">Androidのバージョン</string>
+    <string name="copy">結果をコピー</string>
+    <string name="share">共有</string>
+    <string name="copied">コピーしました</string>
+    <string name="note">判定はAndroid自体の情報によるものです。確認に権限やインターネットは必要ありません。</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

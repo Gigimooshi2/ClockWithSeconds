@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">فاحص eSIM</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="not_now">ليس الآن</string>
+    <string name="head_yes">هذا الهاتف يدعم eSIM</string>
+    <string name="head_off">شريحة eSIM موجودة لكنها متوقفة</string>
+    <string name="head_no">هذا الهاتف لا يدعم eSIM</string>
+    <string name="head_wifi">هذا الجهاز بلا شبكة جوال</string>
+    <string name="exp_yes">يمكنك إضافة باقة من مشغّلك أو شريحة eSIM للسفر. افتح إعدادات الشريحة لإضافتها.</string>
+    <string name="exp_off">في الهاتف شريحة eSIM لكن لا يمكن استخدامها الآن. قد يمنعها قفل المشغّل أو بطاقة SIM الموجودة في الهاتف. اسأل مشغّلك.</string>
+    <string name="exp_no">لا يبلّغ أندرويد عن وجود شريحة eSIM. بعض الطرازات تحتوي على eSIM فقط في النسخ المباعة في دول معيّنة.</string>
+    <string name="exp_old">تحتاج eSIM إلى أندرويد 9 أو أحدث. هذا الهاتف يعمل بإصدار أقدم.</string>
+    <string name="exp_wifi">يعمل عبر Wi‑Fi فقط، لذلك لا يمكنه استخدام eSIM أو بطاقة SIM.</string>
+    <string name="details">التفاصيل</string>
+    <string name="row_chip">شريحة eSIM</string>
+    <string name="row_on">eSIM جاهزة للاستخدام</string>
+    <string name="row_slots">الشرائح العاملة في الوقت نفسه</string>
+    <string name="row_phone">الهاتف</string>
+    <string name="row_android">إصدار أندرويد</string>
+    <string name="open_settings">فتح إعدادات الشريحة</string>
+    <string name="copy">نسخ النتيجة</string>
+    <string name="share">مشاركة</string>
+    <string name="copied">تم النسخ</string>
+    <string name="note">الإجابة تأتي من أندرويد نفسه. الفحص لا يحتاج إلى أذونات ولا إلى إنترنت.</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

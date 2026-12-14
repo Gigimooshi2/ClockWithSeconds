@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">64-Bit-Prüfer</string>
+    <string name="v64">64-Bit</string>
+    <string name="v32">32-Bit</string>
+    <string name="head_64">Auf diesem Handy läuft 64-Bit-Android</string>
+    <string name="head_mixed">32-Bit-Android auf einem 64-Bit-Prozessor</string>
+    <string name="head_32">Dieses Handy ist ein 32-Bit-Gerät</string>
+    <string name="exp_both">Es kann 64-Bit-Apps und 32-Bit-Apps installieren.</string>
+    <string name="exp_64only">Es installiert nur 64-Bit-Apps. Alte Apps, die es nur als 32-Bit gibt, lassen sich nicht installieren.</string>
+    <string name="exp_mixed">Der Prozessor könnte 64-Bit, aber das installierte Android ist 32-Bit. Apps, die 64-Bit brauchen, lassen sich nicht installieren.</string>
+    <string name="exp_32">Apps und Spiele, die 64-Bit brauchen, lassen sich auf diesem Handy nicht installieren.</string>
+    <string name="row_system">Android-System</string>
+    <string name="row_cpu">Prozessor</string>
+    <string name="row_type">Prozessortyp</string>
+    <string name="row_run64">Installiert 64-Bit-Apps</string>
+    <string name="row_run32">Installiert 32-Bit-Apps</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nein</string>
+    <string name="details">Details</string>
+    <string name="row_phone">Handy</string>
+    <string name="row_android">Android-Version</string>
+    <string name="copy">Ergebnis kopieren</string>
+    <string name="share">Teilen</string>
+    <string name="copied">Kopiert</string>
+    <string name="note">Die Antwort kommt von Android selbst. Die Prüfung braucht keine Berechtigung und kein Internet.</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

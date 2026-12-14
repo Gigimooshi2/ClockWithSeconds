@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kiểm tra eSIM</string>
+    <string name="yes">Có</string>
+    <string name="no">Không</string>
+    <string name="not_now">Hiện chưa được</string>
+    <string name="head_yes">Điện thoại này hỗ trợ eSIM</string>
+    <string name="head_off">Có eSIM nhưng đang tắt</string>
+    <string name="head_no">Điện thoại này không hỗ trợ eSIM</string>
+    <string name="head_wifi">Thiết bị này không có mạng di động</string>
+    <string name="exp_yes">Bạn có thể thêm gói cước của nhà mạng hoặc eSIM du lịch. Mở cài đặt SIM để thêm.</string>
+    <string name="exp_off">Điện thoại có chip eSIM nhưng hiện chưa dùng được. Khóa mạng hoặc thẻ SIM đang lắp có thể chặn eSIM. Hãy hỏi nhà mạng của bạn.</string>
+    <string name="exp_no">Android không báo có chip eSIM. Một số mẫu máy chỉ có eSIM ở phiên bản bán tại một số quốc gia.</string>
+    <string name="exp_old">eSIM cần Android 9 trở lên. Điện thoại này chạy Android cũ hơn.</string>
+    <string name="exp_wifi">Thiết bị chỉ dùng Wi‑Fi nên không dùng được eSIM hay thẻ SIM.</string>
+    <string name="details">Chi tiết</string>
+    <string name="row_chip">Chip eSIM</string>
+    <string name="row_on">eSIM sẵn sàng sử dụng</string>
+    <string name="row_slots">Số SIM hoạt động cùng lúc</string>
+    <string name="row_phone">Điện thoại</string>
+    <string name="row_android">Phiên bản Android</string>
+    <string name="open_settings">Mở cài đặt SIM</string>
+    <string name="copy">Sao chép kết quả</string>
+    <string name="share">Chia sẻ</string>
+    <string name="copied">Đã sao chép</string>
+    <string name="note">Câu trả lời đến từ chính Android. Việc kiểm tra không cần quyền hay internet.</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

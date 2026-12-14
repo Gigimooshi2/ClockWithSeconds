@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">eSIM Denetleyici</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+    <string name="not_now">Şu an değil</string>
+    <string name="head_yes">Bu telefon eSIM destekliyor</string>
+    <string name="head_off">eSIM var ama kapalı</string>
+    <string name="head_no">Bu telefon eSIM desteklemiyor</string>
+    <string name="head_wifi">Bu cihazda mobil ağ yok</string>
+    <string name="exp_yes">Operatörünüzden bir tarife veya seyahat eSIM\'i ekleyebilirsiniz. Eklemek için SIM ayarlarını açın.</string>
+    <string name="exp_off">Telefonda eSIM çipi var ama şu an kullanılamıyor. Operatör kilidi veya takılı SIM kart buna engel olabilir. Operatörünüze sorun.</string>
+    <string name="exp_no">Android bir eSIM çipi bildirmiyor. Bazı modellerde eSIM yalnızca belirli ülkelerde satılan sürümlerde bulunur.</string>
+    <string name="exp_old">eSIM için Android 9 veya üzeri gerekir. Bu telefonda daha eski bir Android var.</string>
+    <string name="exp_wifi">Yalnızca Wi‑Fi ile çalışır, bu yüzden eSIM veya SIM kart kullanamaz.</string>
+    <string name="details">Ayrıntılar</string>
+    <string name="row_chip">eSIM çipi</string>
+    <string name="row_on">eSIM kullanıma hazır</string>
+    <string name="row_slots">Aynı anda etkin SIM sayısı</string>
+    <string name="row_phone">Telefon</string>
+    <string name="row_android">Android sürümü</string>
+    <string name="open_settings">SIM ayarlarını aç</string>
+    <string name="copy">Sonucu kopyala</string>
+    <string name="share">Paylaş</string>
+    <string name="copied">Kopyalandı</string>
+    <string name="note">Yanıtı Android\'in kendisi verir. Denetim için izin veya internet gerekmez.</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

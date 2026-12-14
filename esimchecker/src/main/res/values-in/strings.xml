@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pemeriksa eSIM</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="not_now">Belum bisa</string>
+    <string name="head_yes">Ponsel ini mendukung eSIM</string>
+    <string name="head_off">eSIM ada, tetapi dimatikan</string>
+    <string name="head_no">Ponsel ini tidak mendukung eSIM</string>
+    <string name="head_wifi">Perangkat ini tidak punya jaringan seluler</string>
+    <string name="exp_yes">Anda bisa menambahkan paket dari operator atau eSIM perjalanan. Buka setelan SIM untuk menambahkannya.</string>
+    <string name="exp_off">Ponsel ini punya chip eSIM, tetapi belum bisa dipakai sekarang. Kunci operator atau kartu SIM yang terpasang bisa menghalanginya. Tanyakan ke operator Anda.</string>
+    <string name="exp_no">Android tidak melaporkan adanya chip eSIM. Beberapa model hanya punya eSIM pada versi yang dijual di negara tertentu.</string>
+    <string name="exp_old">eSIM memerlukan Android 9 atau yang lebih baru. Ponsel ini memakai Android yang lebih lama.</string>
+    <string name="exp_wifi">Perangkat ini hanya memakai Wi‑Fi, jadi tidak bisa memakai eSIM atau kartu SIM.</string>
+    <string name="details">Detail</string>
+    <string name="row_chip">Chip eSIM</string>
+    <string name="row_on">eSIM siap dipakai</string>
+    <string name="row_slots">SIM yang aktif bersamaan</string>
+    <string name="row_phone">Ponsel</string>
+    <string name="row_android">Versi Android</string>
+    <string name="open_settings">Buka setelan SIM</string>
+    <string name="copy">Salin hasil</string>
+    <string name="share">Bagikan</string>
+    <string name="copied">Disalin</string>
+    <string name="note">Jawabannya berasal dari Android sendiri. Pemeriksaan ini tidak memerlukan izin atau internet.</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Verificare 64 de biți</string>
+    <string name="v64">64 de biți</string>
+    <string name="v32">32 de biți</string>
+    <string name="head_64">Acest telefon rulează Android pe 64 de biți</string>
+    <string name="head_mixed">Android pe 32 de biți pe un procesor de 64 de biți</string>
+    <string name="head_32">Acest telefon este pe 32 de biți</string>
+    <string name="exp_both">Poate instala aplicații pe 64 de biți și pe 32 de biți.</string>
+    <string name="exp_64only">Instalează doar aplicații pe 64 de biți. Aplicațiile vechi care există numai pe 32 de biți nu se vor instala.</string>
+    <string name="exp_mixed">Procesorul ar putea rula pe 64 de biți, dar Android-ul instalat este pe 32 de biți. Aplicațiile care au nevoie de 64 de biți nu se vor instala.</string>
+    <string name="exp_32">Aplicațiile și jocurile care au nevoie de 64 de biți nu se vor instala pe acest telefon.</string>
+    <string name="row_system">Sistem Android</string>
+    <string name="row_cpu">Procesor</string>
+    <string name="row_type">Tip de procesor</string>
+    <string name="row_run64">Instalează aplicații pe 64 de biți</string>
+    <string name="row_run32">Instalează aplicații pe 32 de biți</string>
+    <string name="yes">Da</string>
+    <string name="no">Nu</string>
+    <string name="details">Detalii</string>
+    <string name="row_phone">Telefon</string>
+    <string name="row_android">Versiune Android</string>
+    <string name="copy">Copiază rezultatul</string>
+    <string name="share">Distribuie</string>
+    <string name="copied">Copiat</string>
+    <string name="note">Răspunsul vine chiar de la Android. Verificarea nu are nevoie de permisiuni sau de internet.</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

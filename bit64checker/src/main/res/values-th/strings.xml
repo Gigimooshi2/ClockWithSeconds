@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ตัวตรวจสอบ 64 บิต</string>
+    <string name="v64">64 บิต</string>
+    <string name="v32">32 บิต</string>
+    <string name="head_64">โทรศัพท์เครื่องนี้ใช้ Android 64 บิต</string>
+    <string name="head_mixed">Android 32 บิตบนหน่วยประมวลผล 64 บิต</string>
+    <string name="head_32">โทรศัพท์เครื่องนี้เป็น 32 บิต</string>
+    <string name="exp_both">ติดตั้งได้ทั้งแอป 64 บิตและแอป 32 บิต</string>
+    <string name="exp_64only">ติดตั้งได้เฉพาะแอป 64 บิต แอปเก่าที่มีแต่รุ่น 32 บิตจะติดตั้งไม่ได้</string>
+    <string name="exp_mixed">หน่วยประมวลผลรองรับ 64 บิต แต่ Android ที่ติดตั้งอยู่เป็น 32 บิต แอปที่ต้องใช้ 64 บิตจะติดตั้งไม่ได้</string>
+    <string name="exp_32">แอปและเกมที่ต้องใช้ 64 บิตจะติดตั้งบนโทรศัพท์เครื่องนี้ไม่ได้</string>
+    <string name="row_system">ระบบ Android</string>
+    <string name="row_cpu">หน่วยประมวลผล</string>
+    <string name="row_type">ชนิดหน่วยประมวลผล</string>
+    <string name="row_run64">ติดตั้งแอป 64 บิต</string>
+    <string name="row_run32">ติดตั้งแอป 32 บิต</string>
+    <string name="yes">ได้</string>
+    <string name="no">ไม่ได้</string>
+    <string name="details">รายละเอียด</string>
+    <string name="row_phone">โทรศัพท์</string>
+    <string name="row_android">เวอร์ชัน Android</string>
+    <string name="copy">คัดลอกผลลัพธ์</string>
+    <string name="share">แชร์</string>
+    <string name="copied">คัดลอกแล้ว</string>
+    <string name="note">คำตอบมาจาก Android โดยตรง การตรวจสอบไม่ต้องขอสิทธิ์และไม่ต้องใช้อินเทอร์เน็ต</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

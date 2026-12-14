@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">eSIMチェッカー</string>
+    <string name="yes">はい</string>
+    <string name="no">いいえ</string>
+    <string name="not_now">今は不可</string>
+    <string name="head_yes">このスマホはeSIMに対応しています</string>
+    <string name="head_off">eSIMはありますが、オフになっています</string>
+    <string name="head_no">このスマホはeSIMに対応していません</string>
+    <string name="head_wifi">この端末にはモバイル通信がありません</string>
+    <string name="exp_yes">携帯会社のプランや旅行用eSIMを追加できます。SIMの設定を開いて追加してください。</string>
+    <string name="exp_off">eSIMチップはありますが、今は使えません。携帯会社のロックや挿入中のSIMカードが原因のことがあります。携帯会社に確認してください。</string>
+    <string name="exp_no">AndroidはeSIMチップを検出していません。機種によっては、特定の国で販売されたモデルだけがeSIMに対応しています。</string>
+    <string name="exp_old">eSIMにはAndroid 9以降が必要です。このスマホのAndroidはそれより古いバージョンです。</string>
+    <string name="exp_wifi">Wi‑Fi専用のため、eSIMもSIMカードも使えません。</string>
+    <string name="details">詳細</string>
+    <string name="row_chip">eSIMチップ</string>
+    <string name="row_on">eSIMを今すぐ使える</string>
+    <string name="row_slots">同時に使えるSIMの数</string>
+    <string name="row_phone">スマホ</string>
+    <string name="row_android">Androidのバージョン</string>
+    <string name="open_settings">SIMの設定を開く</string>
+    <string name="copy">結果をコピー</string>
+    <string name="share">共有</string>
+    <string name="copied">コピーしました</string>
+    <string name="note">判定はAndroid自体の情報によるものです。確認に権限やインターネットは必要ありません。</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

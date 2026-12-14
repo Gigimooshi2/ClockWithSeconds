@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">64비트 확인</string>
+    <string name="v64">64비트</string>
+    <string name="v32">32비트</string>
+    <string name="head_64">이 휴대전화는 64비트 Android를 사용합니다</string>
+    <string name="head_mixed">64비트 프로세서에 32비트 Android</string>
+    <string name="head_32">이 휴대전화는 32비트입니다</string>
+    <string name="exp_both">64비트 앱과 32비트 앱을 모두 설치할 수 있습니다.</string>
+    <string name="exp_64only">64비트 앱만 설치할 수 있습니다. 32비트로만 나온 오래된 앱은 설치되지 않습니다.</string>
+    <string name="exp_mixed">프로세서는 64비트를 지원하지만 설치된 Android가 32비트입니다. 64비트가 필요한 앱은 설치되지 않습니다.</string>
+    <string name="exp_32">64비트가 필요한 앱과 게임은 이 휴대전화에 설치되지 않습니다.</string>
+    <string name="row_system">Android 시스템</string>
+    <string name="row_cpu">프로세서</string>
+    <string name="row_type">프로세서 종류</string>
+    <string name="row_run64">64비트 앱 설치</string>
+    <string name="row_run32">32비트 앱 설치</string>
+    <string name="yes">가능</string>
+    <string name="no">불가</string>
+    <string name="details">세부정보</string>
+    <string name="row_phone">휴대전화</string>
+    <string name="row_android">Android 버전</string>
+    <string name="copy">결과 복사</string>
+    <string name="share">공유</string>
+    <string name="copied">복사됨</string>
+    <string name="note">결과는 Android가 직접 알려 주는 정보입니다. 확인에는 권한도 인터넷도 필요 없습니다.</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

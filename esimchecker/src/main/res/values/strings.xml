@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs: Google's public test IDs until the real AdMob app exists. Replace before release. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="app_name">eSIM Checker</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="not_now">Not now</string>
+    <string name="head_yes">This phone supports eSIM</string>
+    <string name="head_off">eSIM is there, but turned off</string>
+    <string name="head_no">This phone does not support eSIM</string>
+    <string name="head_wifi">This device has no mobile network</string>
+    <string name="exp_yes">You can add a plan from your carrier or a travel eSIM. Open SIM settings to add one.</string>
+    <string name="exp_off">The phone has an eSIM chip, but it cannot be used right now. A carrier lock or the SIM card inside can block it. Ask your carrier.</string>
+    <string name="exp_no">Android reports no eSIM chip. Some models have eSIM only in the versions sold in certain countries.</string>
+    <string name="exp_old">eSIM needs Android 9 or newer. This phone runs an older Android.</string>
+    <string name="exp_wifi">It works on Wi‑Fi only, so it cannot use an eSIM or a SIM card.</string>
+    <string name="details">Details</string>
+    <string name="row_chip">eSIM chip</string>
+    <string name="row_on">eSIM ready to use</string>
+    <string name="row_slots">SIMs active at the same time</string>
+    <string name="row_phone">Phone</string>
+    <string name="row_android">Android version</string>
+    <string name="open_settings">Open SIM settings</string>
+    <string name="copy">Copy result</string>
+    <string name="share">Share</string>
+    <string name="copied">Copied</string>
+    <string name="note">The answer comes from Android itself. The check needs no permission and no internet.</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

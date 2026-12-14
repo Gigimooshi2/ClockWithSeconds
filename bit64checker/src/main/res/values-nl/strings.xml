@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">64-bit-checker</string>
+    <string name="v64">64-bit</string>
+    <string name="v32">32-bit</string>
+    <string name="head_64">Deze telefoon draait 64-bit Android</string>
+    <string name="head_mixed">32-bit Android op een 64-bit processor</string>
+    <string name="head_32">Deze telefoon is 32-bit</string>
+    <string name="exp_both">Hij kan 64-bit apps en 32-bit apps installeren.</string>
+    <string name="exp_64only">Hij installeert alleen 64-bit apps. Oude apps die alleen als 32-bit bestaan, worden niet geïnstalleerd.</string>
+    <string name="exp_mixed">De processor kan 64-bit aan, maar de geïnstalleerde Android is 32-bit. Apps die 64-bit nodig hebben, worden niet geïnstalleerd.</string>
+    <string name="exp_32">Apps en games die 64-bit nodig hebben, worden niet op deze telefoon geïnstalleerd.</string>
+    <string name="row_system">Android-systeem</string>
+    <string name="row_cpu">Processor</string>
+    <string name="row_type">Type processor</string>
+    <string name="row_run64">Installeert 64-bit apps</string>
+    <string name="row_run32">Installeert 32-bit apps</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nee</string>
+    <string name="details">Details</string>
+    <string name="row_phone">Telefoon</string>
+    <string name="row_android">Android-versie</string>
+    <string name="copy">Resultaat kopiëren</string>
+    <string name="share">Delen</string>
+    <string name="copied">Gekopieerd</string>
+    <string name="note">Het antwoord komt van Android zelf. De controle heeft geen rechten en geen internet nodig.</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

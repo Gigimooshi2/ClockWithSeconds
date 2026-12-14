@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sprawdzanie 64 bitów</string>
+    <string name="v64">64 bity</string>
+    <string name="v32">32 bity</string>
+    <string name="head_64">Ten telefon ma 64-bitowego Androida</string>
+    <string name="head_mixed">32-bitowy Android na 64-bitowym procesorze</string>
+    <string name="head_32">Ten telefon jest 32-bitowy</string>
+    <string name="exp_both">Może instalować aplikacje 64-bitowe i 32-bitowe.</string>
+    <string name="exp_64only">Instaluje tylko aplikacje 64-bitowe. Stare aplikacje dostępne wyłącznie w wersji 32-bitowej się nie zainstalują.</string>
+    <string name="exp_mixed">Procesor mógłby działać w trybie 64-bitowym, ale zainstalowany Android jest 32-bitowy. Aplikacje wymagające 64 bitów się nie zainstalują.</string>
+    <string name="exp_32">Aplikacje i gry wymagające 64 bitów nie zainstalują się na tym telefonie.</string>
+    <string name="row_system">System Android</string>
+    <string name="row_cpu">Procesor</string>
+    <string name="row_type">Typ procesora</string>
+    <string name="row_run64">Instaluje aplikacje 64-bitowe</string>
+    <string name="row_run32">Instaluje aplikacje 32-bitowe</string>
+    <string name="yes">Tak</string>
+    <string name="no">Nie</string>
+    <string name="details">Szczegóły</string>
+    <string name="row_phone">Telefon</string>
+    <string name="row_android">Wersja Androida</string>
+    <string name="copy">Kopiuj wynik</string>
+    <string name="share">Udostępnij</string>
+    <string name="copied">Skopiowano</string>
+    <string name="note">Odpowiedź pochodzi z samego Androida. Sprawdzenie nie wymaga uprawnień ani internetu.</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

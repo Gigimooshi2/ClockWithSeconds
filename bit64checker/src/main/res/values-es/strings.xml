@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Comprobador de 64 bits</string>
+    <string name="v64">64 bits</string>
+    <string name="v32">32 bits</string>
+    <string name="head_64">Este teléfono usa Android de 64 bits</string>
+    <string name="head_mixed">Android de 32 bits en un procesador de 64 bits</string>
+    <string name="head_32">Este teléfono es de 32 bits</string>
+    <string name="exp_both">Puede instalar apps de 64 bits y de 32 bits.</string>
+    <string name="exp_64only">Solo instala apps de 64 bits. Las apps antiguas que solo existen en 32 bits no se instalarán.</string>
+    <string name="exp_mixed">El procesador podría funcionar en 64 bits, pero el Android instalado es de 32 bits. Las apps que necesitan 64 bits no se instalarán.</string>
+    <string name="exp_32">Las apps y los juegos que necesitan 64 bits no se instalarán en este teléfono.</string>
+    <string name="row_system">Sistema Android</string>
+    <string name="row_cpu">Procesador</string>
+    <string name="row_type">Tipo de procesador</string>
+    <string name="row_run64">Instala apps de 64 bits</string>
+    <string name="row_run32">Instala apps de 32 bits</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="details">Detalles</string>
+    <string name="row_phone">Teléfono</string>
+    <string name="row_android">Versión de Android</string>
+    <string name="copy">Copiar resultado</string>
+    <string name="share">Compartir</string>
+    <string name="copied">Copiado</string>
+    <string name="note">La respuesta la da el propio Android. La comprobación no necesita permisos ni internet.</string>
+    <string name="privacy_settings">Configuración de privacidad</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">בודק eSIM</string>
+    <string name="yes">כן</string>
+    <string name="no">לא</string>
+    <string name="not_now">כרגע לא</string>
+    <string name="head_yes">הטלפון הזה תומך ב-eSIM</string>
+    <string name="head_off">יש eSIM, אבל הוא כבוי</string>
+    <string name="head_no">הטלפון הזה לא תומך ב-eSIM</string>
+    <string name="head_wifi">למכשיר הזה אין רשת סלולרית</string>
+    <string name="exp_yes">אפשר להוסיף חבילה מהמפעיל שלך או eSIM לנסיעות. פותחים את הגדרות ה-SIM כדי להוסיף.</string>
+    <string name="exp_off">בטלפון יש שבב eSIM, אבל אי אפשר להשתמש בו כרגע. נעילת מפעיל או כרטיס ה-SIM שבפנים יכולים לחסום אותו. כדאי לפנות למפעיל.</string>
+    <string name="exp_no">אנדרואיד לא מדווח על שבב eSIM. בחלק מהדגמים יש eSIM רק בגרסאות שנמכרות במדינות מסוימות.</string>
+    <string name="exp_old">eSIM דורש אנדרואיד 9 ומעלה. בטלפון הזה יש גרסת אנדרואיד ישנה יותר.</string>
+    <string name="exp_wifi">המכשיר עובד רק ב-Wi‑Fi, ולכן אי אפשר להשתמש בו ב-eSIM או בכרטיס SIM.</string>
+    <string name="details">פרטים</string>
+    <string name="row_chip">שבב eSIM</string>
+    <string name="row_on">eSIM מוכן לשימוש</string>
+    <string name="row_slots">כרטיסי SIM פעילים בו-זמנית</string>
+    <string name="row_phone">טלפון</string>
+    <string name="row_android">גרסת אנדרואיד</string>
+    <string name="open_settings">פתיחת הגדרות SIM</string>
+    <string name="copy">העתקת התוצאה</string>
+    <string name="share">שיתוף</string>
+    <string name="copied">הועתק</string>
+    <string name="note">התשובה מגיעה מאנדרואיד עצמו. הבדיקה לא דורשת הרשאות או אינטרנט.</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>
