@@ -136,5 +136,25 @@
   ]
  },
  "status_2026-12-13": "Five Play apps created Dec 13 (weathernearme, invisiblechar, extradim, compasscoords, colorpicker). Red Light Screen refused: weekly limit for creating new apps reached; try again next week. AdMob app and banner exist for all six.",
- "status_2026-12-13b": "Evening of Dec 13: Weather Near Me and Invisible Character are LIVE on Google Play (store pages checked). Extra Dim shows \"last published Dec 13\" in Console; its store page was not visible yet. Compass with Coordinates and Color Picker from Camera are in review. Red Light Screen: built, tested, AdMob IDs ready, signed bundle ready, but Play refused to create a sixth app this week; create it next week (package com.suit.redlightscreen). Privacy policy page updated Dec 13 with a section for the three apps that use location or the camera."
+ "status_2026-12-13b": "Evening of Dec 13: Weather Near Me and Invisible Character are LIVE on Google Play (store pages checked). Extra Dim shows \"last published Dec 13\" in Console; its store page was not visible yet. Compass with Coordinates and Color Picker from Camera are in review. Red Light Screen: built, tested, AdMob IDs ready, signed bundle ready, but Play refused to create a sixth app this week; create it next week (package com.suit.redlightscreen). Privacy policy page updated Dec 13 with a section for the three apps that use location or the camera.",
+ "admob_dec14": {
+  "esimchecker": {
+   "app": "5428973847",
+   "banner": "3466135428",
+   "package": "com.suit.esimchecker"
+  },
+  "bit64checker": {
+   "app": "9864197824",
+   "banner": "4859108146",
+   "package": "com.suit.bit64checker"
+  }
+ },
+ "status_2026-12-14": {
+  "colorpicker": "1.1 live (flashlight)",
+  "weathernearme": "1.1 live (C/F/Auto switch)",
+  "redlight": "built, Play creation scheduled Dec 21",
+  "esimchecker": "built, Play creation planned Dec 21",
+  "bit64checker": "built, Play creation planned Dec 21",
+  "nfcchecker": "skipped by owner"
+ }
 }
