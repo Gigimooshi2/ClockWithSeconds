@@ -101,3 +101,6 @@ Follow-up scheduled in the session for Dec 14 09:30 local to try again.
 - Managed publishing is off, so it goes live by itself once Google approves.
 - Weather Near Me 1.1 (`weathernearme-v2.aab`) NOT published: waiting for the owner's yes.
 - Dec 14, about 11:06 UTC: Console says "העדכון לאפליקציה פורסם"; production track active release is 2 (1.1). Color Picker 1.1 is out.
+- Dec 14, about 11:20 UTC: owner said "always yes" to Weather Near Me 1.1. Uploaded `weathernearme-v2.aab` ("2 (1.1)"),
+  notes "New °C / °F / Auto switch.", saved, sent for review ("השינויים בבדיקה"). Only warning: no deobfuscation file.
+- Owner said to schedule Red Light Screen: follow-up set for Dec 21 12:30 Israel time (creation limit reset).
