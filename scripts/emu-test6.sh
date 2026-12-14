@@ -112,7 +112,7 @@ fi
 if want esimchecker; then
 P=com.suit.esimchecker
 run_app esimchecker $P; shot es_0_real; ui_texts 16
-tap_text "Copy result"; sleep 1
+swipe_up; tap_text "Copy result"; sleep 1
 echo "  clipboard length (expect >0): $(adb shell cmd clipboard get-primary-clip 2>/dev/null | wc -c)" >> $REPORT
 tap_text "Open SIM settings"; sleep 4; shot es_0b_settings
 echo "  after Open SIM settings, on top: $(adb shell dumpsys activity activities | grep -m1 -i 'topResumedActivity\|mResumedActivity' | tr -s ' ')" >> $REPORT
@@ -129,7 +129,7 @@ fi
 # ---------- 64 Bit Checker ----------
 if want bit64checker; then
 P=com.suit.bit64checker
-run_app bit64checker $P; shot b64_0_real; ui_texts 18
+run_app bit64checker $P; shot b64_0_real; ui_texts 18; swipe_up
 echo "  emulator says: abilist=$(adb shell getprop ro.product.cpu.abilist | tr -d '\r') abilist32=$(adb shell getprop ro.product.cpu.abilist32 | tr -d '\r')" >> $REPORT
 tap_text "Copy result"; sleep 1
 echo "  clipboard length (expect >0): $(adb shell cmd clipboard get-primary-clip 2>/dev/null | wc -c)" >> $REPORT

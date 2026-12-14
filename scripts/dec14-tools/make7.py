@@ -8,12 +8,12 @@ ROW = '''<?xml version="1.0" encoding="utf-8"?>
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:gravity="center_vertical"
-    android:minHeight="44dp"
+    android:minHeight="36dp"
     android:orientation="horizontal"
     android:paddingStart="10dp"
-    android:paddingTop="6dp"
+    android:paddingTop="4dp"
     android:paddingEnd="10dp"
-    android:paddingBottom="6dp">
+    android:paddingBottom="4dp">
 
     <TextView
         android:id="@+id/label"
@@ -39,8 +39,8 @@ SETTINGS_BUTTON = '''
             <Button
                 android:id="@+id/openSettings"
                 android:layout_width="match_parent"
-                android:layout_height="56dp"
-                android:layout_marginTop="14dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
                 android:text="@string/open_settings"
                 android:textSize="17sp" />
 '''
@@ -53,9 +53,9 @@ def screen(verdict_size, extra):
                 android:gravity="center_horizontal"
                 android:orientation="vertical"
                 android:paddingStart="16dp"
-                android:paddingTop="22dp"
+                android:paddingTop="12dp"
                 android:paddingEnd="16dp"
-                android:paddingBottom="22dp">
+                android:paddingBottom="14dp">
 
                 <TextView
                     android:id="@+id/verdict"
@@ -69,10 +69,9 @@ def screen(verdict_size, extra):
                     android:id="@+id/headline"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:paddingTop="4dp"
                     android:textAlignment="center"
                     android:textColor="#FFFFFF"
-                    android:textSize="20sp"
+                    android:textSize="18sp"
                     android:textStyle="bold" />
             </LinearLayout>
 
@@ -80,15 +79,15 @@ def screen(verdict_size, extra):
                 android:id="@+id/explain"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:paddingTop="14dp"
+                android:paddingTop="10dp"
                 android:textColor="?android:attr/textColorPrimary"
-                android:textSize="17sp" />
+                android:textSize="16sp" />
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:paddingTop="20dp"
-                android:paddingBottom="6dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="4dp"
                 android:text="@string/details"
                 android:textAllCaps="true"
                 android:textColor="@color/colorPrimary"
@@ -107,7 +106,7 @@ def screen(verdict_size, extra):
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
+                android:layout_marginTop="4dp"
                 android:orientation="horizontal">
 
                 <Button
@@ -116,7 +115,7 @@ def screen(verdict_size, extra):
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:minHeight="52dp"
+                    android:minHeight="48dp"
                     android:text="@string/copy"
                     android:textColor="@color/colorPrimary"
                     android:textSize="16sp" />
@@ -127,7 +126,7 @@ def screen(verdict_size, extra):
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:minHeight="52dp"
+                    android:minHeight="48dp"
                     android:text="@string/share"
                     android:textColor="@color/colorPrimary"
                     android:textSize="16sp" />
@@ -142,7 +141,7 @@ def screen(verdict_size, extra):
                 android:textSize="14sp" />
 ''' + SCROLL_CLOSE + AD + '</LinearLayout>\n'
 
-for mod, size, extra in (('esimchecker', 64, SETTINGS_BUTTON), ('bit64checker', 60, '')):
+for mod, size, extra in (('esimchecker', 52, SETTINGS_BUTTON), ('bit64checker', 50, '')):
     d = f'{R}/{mod}/src/main'
     w(f'{d}/AndroidManifest.xml', manifest(''))
     w(f'{d}/res/layout/main_activity.xml', screen(size, extra))

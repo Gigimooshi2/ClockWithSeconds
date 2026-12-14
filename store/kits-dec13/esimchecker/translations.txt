@@ -1,0 +1,271 @@
+=== Language: Spanish (Latin America) (es-419) ===
+App name: Comprobador de eSIM
+Short description: ¿Tu teléfono admite eSIM? Obtén un sí o un no claro en un segundo.
+Full description:
+Comprobador de eSIM responde a una pregunta: ¿este teléfono puede usar una eSIM? Abre la app y verás un Sí o un No claro, leído directamente de Android.
+
+• Una respuesta clara: Sí o No
+• Indica si el teléfono tiene chip eSIM y si está lista para usar
+• Indica cuántas SIM pueden estar activas a la vez
+• Un botón que abre los ajustes de SIM
+• No necesita permisos
+
+Algunos modelos solo tienen eSIM en las versiones vendidas en ciertos países. La app muestra lo que Android indica para este teléfono en concreto.
+
+Hecho por SUIT: una app, una tarea, bien hecha.
+
+=== Language: Portuguese (Brazil) (pt-BR) ===
+App name: Verificador de eSIM
+Short description: Seu celular é compatível com eSIM? Receba um sim ou não claro em um segundo.
+Full description:
+Verificador de eSIM responde a uma pergunta: este celular pode usar eSIM? Abra o app e veja um Sim ou Não claro, lido direto do Android.
+
+• Uma resposta clara: Sim ou Não
+• Mostra se o celular tem chip eSIM e se ele está pronto para uso
+• Mostra quantos chips podem ficar ativos ao mesmo tempo
+• Um botão que abre as configurações de chip
+• Não precisa de permissões
+
+Alguns modelos só têm eSIM nas versões vendidas em certos países. O app mostra o que o Android informa para este celular específico.
+
+Feito pela SUIT: um app, uma tarefa, bem feita.
+
+=== Language: German (de-DE) ===
+App name: eSIM-Prüfer
+Short description: Unterstützt dein Handy eSIM? Ein klares Ja oder Nein in einer Sekunde.
+Full description:
+eSIM-Prüfer beantwortet eine Frage: Kann dieses Handy eine eSIM nutzen? App öffnen und du siehst ein klares Ja oder Nein, direkt von Android gelesen.
+
+• Eine klare Antwort: Ja oder Nein
+• Zeigt, ob das Handy einen eSIM-Chip hat und ob er einsatzbereit ist
+• Zeigt, wie viele SIMs gleichzeitig aktiv sein können
+• Eine Taste, die die SIM-Einstellungen öffnet
+• Braucht keine Berechtigungen
+
+Manche Modelle haben eSIM nur in den Varianten für bestimmte Länder. Die App zeigt, was Android für genau dieses Handy meldet.
+
+Von SUIT: eine App, eine Aufgabe, gut gemacht.
+
+=== Language: Russian (ru-RU) ===
+App name: Проверка eSIM
+Short description: Поддерживает ли ваш телефон eSIM? Чёткое «да» или «нет» за секунду.
+Full description:
+Приложение отвечает на один вопрос: может ли этот телефон работать с eSIM? Откройте его и увидите чёткое «Да» или «Нет» — ответ берётся прямо из Android.
+
+• Чёткий ответ: да или нет
+• Показывает, есть ли в телефоне чип eSIM и готов ли он к работе
+• Показывает, сколько SIM может работать одновременно
+• Кнопка, открывающая настройки SIM
+• Не требует разрешений
+
+У некоторых моделей eSIM есть только в версиях для отдельных стран. Приложение показывает то, что Android сообщает именно об этом телефоне.
+
+Сделано SUIT: одно приложение — одна задача.
+
+=== Language: Hebrew (iw-IL) ===
+App name: בודק eSIM
+Short description: הטלפון שלך תומך ב-eSIM? תשובה ברורה של כן או לא בתוך שנייה.
+Full description:
+בודק eSIM עונה על שאלה אחת: האם הטלפון הזה יכול להשתמש ב-eSIM? פותחים את האפליקציה ורואים כן או לא ברור, ישר מאנדרואיד.
+
+• תשובה ברורה: כן או לא
+• מראה אם יש בטלפון שבב eSIM ואם הוא מוכן לשימוש
+• מראה כמה כרטיסי SIM יכולים לפעול בו-זמנית
+• כפתור שפותח את הגדרות ה-SIM
+• לא דורש הרשאות
+
+בחלק מהדגמים יש eSIM רק בגרסאות שנמכרות במדינות מסוימות. האפליקציה מציגה את מה שאנדרואיד מדווח על הטלפון הזה עצמו.
+
+נוצר על ידי SUIT: אפליקציה אחת, משימה אחת, עשויה היטב.
+
+=== Language: Italian (it-IT) ===
+App name: Verifica eSIM
+Short description: Il tuo telefono supporta l'eSIM? Un sì o un no chiaro in un secondo.
+Full description:
+Verifica eSIM risponde a una domanda: questo telefono può usare un'eSIM? Apri l'app e vedi un Sì o un No chiaro, letto direttamente da Android.
+
+• Una risposta chiara: Sì o No
+• Mostra se il telefono ha un chip eSIM e se è pronto all'uso
+• Mostra quante SIM possono essere attive insieme
+• Un pulsante che apre le impostazioni SIM
+• Non richiede permessi
+
+Alcuni modelli hanno l'eSIM solo nelle versioni vendute in certi paesi. L'app mostra ciò che Android segnala proprio per questo telefono.
+
+Creata da SUIT: un'app, un compito, fatto bene.
+
+=== Language: Turkish (tr-TR) ===
+App name: eSIM Denetleyici
+Short description: Telefonunuz eSIM destekliyor mu? Bir saniyede net bir evet veya hayır.
+Full description:
+eSIM Denetleyici tek bir soruyu yanıtlar: Bu telefon eSIM kullanabilir mi? Uygulamayı açın, doğrudan Android'den okunan net bir Evet veya Hayır görün.
+
+• Net bir yanıt: Evet veya Hayır
+• Telefonda eSIM çipi olup olmadığını ve kullanıma hazır olup olmadığını gösterir
+• Aynı anda kaç SIM'in etkin olabileceğini gösterir
+• SIM ayarlarını açan bir düğme
+• İzin gerektirmez
+
+Bazı modellerde eSIM yalnızca belirli ülkelerde satılan sürümlerde bulunur. Uygulama, Android'in tam olarak bu telefon için bildirdiğini gösterir.
+
+SUIT tarafından: tek uygulama, tek iş, iyi yapılmış.
+
+=== Language: Indonesian (id) ===
+App name: Pemeriksa eSIM
+Short description: Apakah ponsel Anda mendukung eSIM? Jawaban ya atau tidak dalam satu detik.
+Full description:
+Pemeriksa eSIM menjawab satu pertanyaan: bisakah ponsel ini memakai eSIM? Buka aplikasinya dan lihat jawaban Ya atau Tidak yang jelas, dibaca langsung dari Android.
+
+• Jawaban jelas: Ya atau Tidak
+• Menunjukkan apakah ponsel punya chip eSIM dan apakah siap dipakai
+• Menunjukkan berapa SIM yang bisa aktif bersamaan
+• Tombol yang membuka setelan SIM
+• Tidak memerlukan izin
+
+Beberapa model hanya punya eSIM pada versi yang dijual di negara tertentu. Aplikasi ini menampilkan apa yang dilaporkan Android untuk ponsel ini.
+
+Dibuat oleh SUIT: satu aplikasi, satu tugas, dikerjakan dengan baik.
+
+=== Language: Arabic (ar) ===
+App name: فاحص eSIM
+Short description: هل يدعم هاتفك eSIM؟ إجابة واضحة بنعم أو لا خلال ثانية.
+Full description:
+فاحص eSIM يجيب عن سؤال واحد: هل يستطيع هذا الهاتف استخدام eSIM؟ افتح التطبيق لترى نعم أو لا بوضوح، والمعلومة مأخوذة مباشرة من أندرويد.
+
+• إجابة واضحة: نعم أو لا
+• يوضّح هل في الهاتف شريحة eSIM وهل هي جاهزة للاستخدام
+• يوضّح عدد الشرائح التي تعمل في الوقت نفسه
+• زر يفتح إعدادات الشريحة
+• لا يحتاج إلى أذونات
+
+بعض الطرازات تحتوي على eSIM فقط في النسخ المباعة في دول معيّنة. يعرض التطبيق ما يبلّغ به أندرويد عن هذا الهاتف تحديداً.
+
+من SUIT: تطبيق واحد، مهمة واحدة، بإتقان.
+
+=== Language: Japanese (ja-JP) ===
+App name: eSIMチェッカー
+Short description: お使いのスマホはeSIMに対応していますか？1秒で「はい」か「いいえ」がわかります。
+Full description:
+eSIMチェッカーが答えるのはひとつだけ。このスマホでeSIMが使えるかどうかです。アプリを開くと、Androidから直接読み取った「はい」か「いいえ」が表示されます。
+
+• 「はい」か「いいえ」のはっきりした答え
+• eSIMチップの有無と、今すぐ使えるかどうかを表示
+• 同時に使えるSIMの数を表示
+• SIMの設定を開くボタン
+• 権限は不要
+
+機種によっては、特定の国で販売されたモデルだけがeSIMに対応しています。このアプリは、Androidがこの端末について報告している内容を表示します。
+
+SUIT製：ひとつのアプリに、ひとつの機能。
+
+=== Language: Korean (ko-KR) ===
+App name: eSIM 확인
+Short description: 내 휴대전화가 eSIM을 지원할까요? 1초 만에 예 또는 아니요로 알려 드립니다.
+Full description:
+eSIM 확인은 한 가지 질문에 답합니다. 이 휴대전화에서 eSIM을 쓸 수 있을까요? 앱을 열면 Android에서 직접 읽어 온 예 또는 아니요가 표시됩니다.
+
+• 분명한 답: 예 또는 아니요
+• eSIM 칩이 있는지, 바로 쓸 수 있는지 표시
+• 동시에 켤 수 있는 SIM 수 표시
+• SIM 설정을 여는 버튼
+• 권한이 필요 없음
+
+일부 모델은 특정 국가에서 판매된 버전에만 eSIM이 있습니다. 이 앱은 Android가 바로 이 휴대전화에 대해 알려 주는 내용을 보여 줍니다.
+
+SUIT 제작: 앱 하나, 기능 하나, 제대로.
+
+=== Language: Polish (pl-PL) ===
+App name: Sprawdzanie eSIM
+Short description: Czy Twój telefon obsługuje eSIM? Jasne „tak” lub „nie” w sekundę.
+Full description:
+Sprawdzanie eSIM odpowiada na jedno pytanie: czy ten telefon może używać eSIM? Otwórz aplikację i zobacz jasne Tak lub Nie, odczytane prosto z Androida.
+
+• Jasna odpowiedź: Tak lub Nie
+• Pokazuje, czy telefon ma układ eSIM i czy jest gotowy do użycia
+• Pokazuje, ile kart SIM może działać jednocześnie
+• Przycisk otwierający ustawienia SIM
+• Nie wymaga uprawnień
+
+Niektóre modele mają eSIM tylko w wersjach sprzedawanych w wybranych krajach. Aplikacja pokazuje to, co Android zgłasza dla tego konkretnego telefonu.
+
+Od SUIT: jedna aplikacja, jedno zadanie, dobrze zrobione.
+
+=== Language: Dutch (nl-NL) ===
+App name: eSIM-checker
+Short description: Ondersteunt je telefoon eSIM? Binnen een seconde een duidelijk ja of nee.
+Full description:
+eSIM-checker beantwoordt één vraag: kan deze telefoon een eSIM gebruiken? Open de app en je ziet een duidelijk Ja of Nee, rechtstreeks uit Android.
+
+• Een duidelijk antwoord: Ja of Nee
+• Laat zien of de telefoon een eSIM-chip heeft en of die klaar is voor gebruik
+• Laat zien hoeveel sims tegelijk actief kunnen zijn
+• Een knop die de simkaartinstellingen opent
+• Geen rechten nodig
+
+Sommige modellen hebben alleen eSIM in de versies die in bepaalde landen worden verkocht. De app toont wat Android voor precies deze telefoon meldt.
+
+Gemaakt door SUIT: één app, één taak, goed gedaan.
+
+=== Language: Romanian (ro) ===
+App name: Verificare eSIM
+Short description: Telefonul tău acceptă eSIM? Un da sau nu clar într-o secundă.
+Full description:
+Verificare eSIM răspunde la o singură întrebare: poate acest telefon să folosească eSIM? Deschide aplicația și vezi un Da sau Nu clar, citit direct din Android.
+
+• Un răspuns clar: Da sau Nu
+• Arată dacă telefonul are cip eSIM și dacă este gata de folosit
+• Arată câte SIM-uri pot fi active în același timp
+• Un buton care deschide setările SIM
+• Nu are nevoie de permisiuni
+
+Unele modele au eSIM doar în versiunile vândute în anumite țări. Aplicația arată ce raportează Android pentru exact acest telefon.
+
+Creat de SUIT: o aplicație, o sarcină, bine făcută.
+
+=== Language: Thai (th) ===
+App name: ตัวตรวจสอบ eSIM
+Short description: โทรศัพท์ของคุณรองรับ eSIM ไหม รู้คำตอบว่าใช่หรือไม่ในหนึ่งวินาที
+Full description:
+ตัวตรวจสอบ eSIM ตอบคำถามเดียว: โทรศัพท์เครื่องนี้ใช้ eSIM ได้ไหม เปิดแอปแล้วเห็นคำตอบว่าใช่หรือไม่อย่างชัดเจน โดยอ่านจาก Android โดยตรง
+
+• คำตอบชัดเจน: ใช่หรือไม่
+• บอกว่าโทรศัพท์มีชิป eSIM ไหม และพร้อมใช้งานหรือยัง
+• บอกจำนวนซิมที่ใช้พร้อมกันได้
+• ปุ่มเปิดการตั้งค่าซิม
+• ไม่ต้องขอสิทธิ์ใด ๆ
+
+บางรุ่นมี eSIM เฉพาะเครื่องที่จำหน่ายในบางประเทศ แอปแสดงสิ่งที่ Android รายงานสำหรับโทรศัพท์เครื่องนี้โดยเฉพาะ
+
+สร้างโดย SUIT: หนึ่งแอป หนึ่งหน้าที่ ทำได้ดี
+
+=== Language: Ukrainian (uk) ===
+App name: Перевірка eSIM
+Short description: Чи підтримує ваш телефон eSIM? Чітке «так» або «ні» за секунду.
+Full description:
+Застосунок відповідає на одне запитання: чи може цей телефон працювати з eSIM? Відкрийте його й побачите чітке «Так» або «Ні» — відповідь береться прямо з Android.
+
+• Чітка відповідь: так або ні
+• Показує, чи є в телефоні чип eSIM і чи готовий він до роботи
+• Показує, скільки SIM може працювати одночасно
+• Кнопка, що відкриває налаштування SIM
+• Не потребує дозволів
+
+Деякі моделі мають eSIM лише у версіях для окремих країн. Застосунок показує те, що Android повідомляє саме про цей телефон.
+
+Створено SUIT: один застосунок — одне завдання.
+
+=== Language: Vietnamese (vi) ===
+App name: Kiểm tra eSIM
+Short description: Điện thoại của bạn có hỗ trợ eSIM không? Biết ngay có hay không trong một giây.
+Full description:
+Kiểm tra eSIM trả lời một câu hỏi: điện thoại này có dùng được eSIM không? Mở ứng dụng và bạn thấy ngay Có hoặc Không, đọc trực tiếp từ Android.
+
+• Câu trả lời rõ ràng: Có hoặc Không
+• Cho biết máy có chip eSIM không và đã sẵn sàng sử dụng chưa
+• Cho biết bao nhiêu SIM hoạt động được cùng lúc
+• Nút mở cài đặt SIM
+• Không cần cấp quyền
+
+Một số mẫu máy chỉ có eSIM ở phiên bản bán tại một số quốc gia. Ứng dụng hiển thị đúng những gì Android báo cho chiếc điện thoại này.
+
+Do SUIT phát triển: một ứng dụng, một việc, làm thật tốt.

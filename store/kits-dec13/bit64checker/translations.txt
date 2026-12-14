@@ -1,0 +1,271 @@
+=== Language: Spanish (Latin America) (es-419) ===
+App name: Comprobador de 64 bits
+Short description: ¿Tu teléfono es de 64 bits o de 32 bits? Ve la respuesta al abrir la app.
+Full description:
+Comprobador de 64 bits responde a una pregunta: ¿este teléfono es de 64 bits o de 32 bits? Abre la app y la respuesta está en pantalla.
+
+• Una respuesta clara: 64 bits o 32 bits
+• Android y el procesador se comprueban por separado
+• Indica si el teléfono instala apps de 64 bits, de 32 bits o ambas
+• Muestra el tipo de procesador (por ejemplo, arm64-v8a)
+• No necesita permisos
+
+Un teléfono puede tener un procesador de 64 bits y aun así usar Android de 32 bits. En ese caso las apps de 64 bits no se instalan, y la app te lo dice.
+
+Hecho por SUIT: una app, una tarea, bien hecha.
+
+=== Language: Portuguese (Brazil) (pt-BR) ===
+App name: Verificador de 64 bits
+Short description: Seu celular é de 64 bits ou de 32 bits? Veja a resposta ao abrir o app.
+Full description:
+Verificador de 64 bits responde a uma pergunta: este celular é de 64 bits ou de 32 bits? Abra o app e a resposta está na tela.
+
+• Uma resposta clara: 64 bits ou 32 bits
+• Android e processador verificados separadamente
+• Mostra se o celular instala apps de 64 bits, de 32 bits ou ambos
+• Mostra o tipo de processador (por exemplo, arm64-v8a)
+• Não precisa de permissões
+
+Um celular pode ter processador de 64 bits e ainda assim usar Android de 32 bits. Nesse caso, apps de 64 bits não são instalados, e o app avisa.
+
+Feito pela SUIT: um app, uma tarefa, bem feita.
+
+=== Language: German (de-DE) ===
+App name: 64-Bit-Prüfer
+Short description: Ist dein Handy 64-Bit oder 32-Bit? Die Antwort steht sofort auf dem Bildschirm.
+Full description:
+64-Bit-Prüfer beantwortet eine Frage: Ist dieses Handy 64-Bit oder 32-Bit? App öffnen, und die Antwort steht auf dem Bildschirm.
+
+• Eine klare Antwort: 64-Bit oder 32-Bit
+• Android und Prozessor werden getrennt geprüft
+• Zeigt, ob das Handy 64-Bit-Apps, 32-Bit-Apps oder beides installiert
+• Zeigt den Prozessortyp (zum Beispiel arm64-v8a)
+• Braucht keine Berechtigungen
+
+Ein Handy kann einen 64-Bit-Prozessor haben und trotzdem mit 32-Bit-Android laufen. Dann lassen sich 64-Bit-Apps nicht installieren, und die App sagt dir das.
+
+Von SUIT: eine App, eine Aufgabe, gut gemacht.
+
+=== Language: Russian (ru-RU) ===
+App name: Проверка 64 бит
+Short description: Ваш телефон 64-битный или 32-битный? Ответ виден сразу после запуска.
+Full description:
+Приложение отвечает на один вопрос: этот телефон 64-битный или 32-битный? Откройте его, и ответ уже на экране.
+
+• Чёткий ответ: 64 бита или 32 бита
+• Android и процессор проверяются отдельно
+• Показывает, какие приложения ставятся: 64-битные, 32-битные или оба вида
+• Показывает тип процессора (например, arm64-v8a)
+• Не требует разрешений
+
+У телефона может быть 64-битный процессор, но при этом 32-битный Android. Тогда 64-битные приложения не установятся, и приложение об этом скажет.
+
+Сделано SUIT: одно приложение — одна задача.
+
+=== Language: Hebrew (iw-IL) ===
+App name: בודק 64 ביט
+Short description: הטלפון שלך 64 ביט או 32 ביט? התשובה מופיעה מיד כשפותחים את האפליקציה.
+Full description:
+בודק 64 ביט עונה על שאלה אחת: האם הטלפון הזה 64 ביט או 32 ביט? פותחים את האפליקציה והתשובה על המסך.
+
+• תשובה ברורה: 64 ביט או 32 ביט
+• אנדרואיד והמעבד נבדקים בנפרד
+• מראה אם הטלפון מתקין אפליקציות 64 ביט, 32 ביט או שתיהן
+• מציג את סוג המעבד (למשל arm64-v8a)
+• לא דורש הרשאות
+
+לטלפון יכול להיות מעבד 64 ביט ועדיין לפעול בו אנדרואיד 32 ביט. במקרה כזה אפליקציות 64 ביט לא יותקנו, והאפליקציה אומרת את זה.
+
+נוצר על ידי SUIT: אפליקציה אחת, משימה אחת, עשויה היטב.
+
+=== Language: Italian (it-IT) ===
+App name: Verifica 64 bit
+Short description: Il tuo telefono è a 64 bit o a 32 bit? La risposta appare appena apri l'app.
+Full description:
+Verifica 64 bit risponde a una domanda: questo telefono è a 64 bit o a 32 bit? Apri l'app e la risposta è sullo schermo.
+
+• Una risposta chiara: 64 bit o 32 bit
+• Android e processore controllati separatamente
+• Mostra se il telefono installa app a 64 bit, a 32 bit o entrambe
+• Mostra il tipo di processore (per esempio arm64-v8a)
+• Non richiede permessi
+
+Un telefono può avere un processore a 64 bit e usare comunque Android a 32 bit. In quel caso le app a 64 bit non si installano, e l'app te lo dice.
+
+Creata da SUIT: un'app, un compito, fatto bene.
+
+=== Language: Turkish (tr-TR) ===
+App name: 64 Bit Denetleyici
+Short description: Telefonunuz 64 bit mi, 32 bit mi? Uygulamayı açar açmaz yanıtı görün.
+Full description:
+64 Bit Denetleyici tek bir soruyu yanıtlar: Bu telefon 64 bit mi, 32 bit mi? Uygulamayı açın, yanıt ekranda.
+
+• Net bir yanıt: 64 bit veya 32 bit
+• Android ve işlemci ayrı ayrı denetlenir
+• Telefonun 64 bit, 32 bit veya her iki tür uygulamayı yükleyip yüklemediğini gösterir
+• İşlemci türünü gösterir (örneğin arm64-v8a)
+• İzin gerektirmez
+
+Bir telefonun işlemcisi 64 bit olup yine de 32 bit Android çalıştırabilir. O zaman 64 bit uygulamalar yüklenmez ve uygulama bunu size söyler.
+
+SUIT tarafından: tek uygulama, tek iş, iyi yapılmış.
+
+=== Language: Indonesian (id) ===
+App name: Pemeriksa 64 Bit
+Short description: Ponsel Anda 64-bit atau 32-bit? Jawabannya terlihat begitu aplikasi dibuka.
+Full description:
+Pemeriksa 64 Bit menjawab satu pertanyaan: ponsel ini 64-bit atau 32-bit? Buka aplikasinya dan jawabannya ada di layar.
+
+• Jawaban jelas: 64-bit atau 32-bit
+• Android dan prosesor diperiksa secara terpisah
+• Menunjukkan apakah ponsel memasang aplikasi 64-bit, 32-bit, atau keduanya
+• Menampilkan jenis prosesor (misalnya arm64-v8a)
+• Tidak memerlukan izin
+
+Ponsel bisa punya prosesor 64-bit tetapi tetap menjalankan Android 32-bit. Dalam hal itu aplikasi 64-bit tidak bisa dipasang, dan aplikasi ini memberi tahu Anda.
+
+Dibuat oleh SUIT: satu aplikasi, satu tugas, dikerjakan dengan baik.
+
+=== Language: Arabic (ar) ===
+App name: فاحص 64 بت
+Short description: هل هاتفك 64 بت أم 32 بت؟ تظهر الإجابة فور فتح التطبيق.
+Full description:
+فاحص 64 بت يجيب عن سؤال واحد: هل هذا الهاتف 64 بت أم 32 بت؟ افتح التطبيق وستجد الإجابة على الشاشة.
+
+• إجابة واضحة: 64 بت أو 32 بت
+• يفحص أندرويد والمعالج كلاً على حدة
+• يوضّح هل يثبّت الهاتف تطبيقات 64 بت أو 32 بت أو كليهما
+• يعرض نوع المعالج (مثل arm64-v8a)
+• لا يحتاج إلى أذونات
+
+قد يكون في الهاتف معالج 64 بت ومع ذلك يعمل بأندرويد 32 بت. عندها لن تُثبَّت تطبيقات 64 بت، والتطبيق يخبرك بذلك.
+
+من SUIT: تطبيق واحد، مهمة واحدة، بإتقان.
+
+=== Language: Japanese (ja-JP) ===
+App name: 64ビットチェッカー
+Short description: お使いのスマホは64ビット？32ビット？アプリを開くとすぐに答えがわかります。
+Full description:
+64ビットチェッカーが答えるのはひとつだけ。このスマホが64ビットか32ビットかです。アプリを開けば、答えが画面に表示されます。
+
+• 64ビットか32ビットか、はっきり表示
+• AndroidとCPUを別々に確認
+• 64ビットアプリ、32ビットアプリ、両方のどれをインストールできるかを表示
+• CPUの種類を表示（例：arm64-v8a）
+• 権限は不要
+
+CPUが64ビットでも、Androidが32ビット版のことがあります。その場合64ビットアプリはインストールできず、アプリがそのことをお知らせします。
+
+SUIT製：ひとつのアプリに、ひとつの機能。
+
+=== Language: Korean (ko-KR) ===
+App name: 64비트 확인
+Short description: 내 휴대전화는 64비트일까요, 32비트일까요? 앱을 열면 바로 알 수 있습니다.
+Full description:
+64비트 확인은 한 가지 질문에 답합니다. 이 휴대전화는 64비트일까요, 32비트일까요? 앱을 열면 답이 화면에 나옵니다.
+
+• 분명한 답: 64비트 또는 32비트
+• Android와 프로세서를 따로 확인
+• 64비트 앱, 32비트 앱, 또는 둘 다 설치할 수 있는지 표시
+• 프로세서 종류 표시(예: arm64-v8a)
+• 권한이 필요 없음
+
+프로세서는 64비트인데 Android는 32비트인 휴대전화도 있습니다. 그러면 64비트 앱이 설치되지 않으며, 앱이 이를 알려 줍니다.
+
+SUIT 제작: 앱 하나, 기능 하나, 제대로.
+
+=== Language: Polish (pl-PL) ===
+App name: Sprawdzanie 64 bitów
+Short description: Twój telefon jest 64-bitowy czy 32-bitowy? Odpowiedź widać od razu po otwarciu.
+Full description:
+Sprawdzanie 64 bitów odpowiada na jedno pytanie: czy ten telefon jest 64-bitowy, czy 32-bitowy? Otwórz aplikację, a odpowiedź jest na ekranie.
+
+• Jasna odpowiedź: 64 bity lub 32 bity
+• Android i procesor sprawdzane osobno
+• Pokazuje, czy telefon instaluje aplikacje 64-bitowe, 32-bitowe, czy oba rodzaje
+• Pokazuje typ procesora (na przykład arm64-v8a)
+• Nie wymaga uprawnień
+
+Telefon może mieć 64-bitowy procesor, a mimo to działać na 32-bitowym Androidzie. Wtedy aplikacje 64-bitowe się nie zainstalują, a aplikacja o tym poinformuje.
+
+Od SUIT: jedna aplikacja, jedno zadanie, dobrze zrobione.
+
+=== Language: Dutch (nl-NL) ===
+App name: 64-bit-checker
+Short description: Is je telefoon 64-bit of 32-bit? Het antwoord staat er zodra je de app opent.
+Full description:
+64-bit-checker beantwoordt één vraag: is deze telefoon 64-bit of 32-bit? Open de app en het antwoord staat op het scherm.
+
+• Een duidelijk antwoord: 64-bit of 32-bit
+• Android en de processor worden apart gecontroleerd
+• Laat zien of de telefoon 64-bit apps, 32-bit apps of beide installeert
+• Toont het type processor (bijvoorbeeld arm64-v8a)
+• Geen rechten nodig
+
+Een telefoon kan een 64-bit processor hebben en toch 32-bit Android draaien. Dan worden 64-bit apps niet geïnstalleerd, en de app vertelt je dat.
+
+Gemaakt door SUIT: één app, één taak, goed gedaan.
+
+=== Language: Romanian (ro) ===
+App name: Verificare 64 de biți
+Short description: Telefonul tău e pe 64 de biți sau pe 32? Vezi răspunsul cum deschizi aplicația.
+Full description:
+Verificare 64 de biți răspunde la o singură întrebare: acest telefon este pe 64 de biți sau pe 32 de biți? Deschide aplicația și răspunsul este pe ecran.
+
+• Un răspuns clar: 64 de biți sau 32 de biți
+• Android și procesorul sunt verificate separat
+• Arată dacă telefonul instalează aplicații pe 64 de biți, pe 32 de biți sau ambele
+• Arată tipul de procesor (de exemplu arm64-v8a)
+• Nu are nevoie de permisiuni
+
+Un telefon poate avea procesor pe 64 de biți și totuși să ruleze Android pe 32 de biți. Atunci aplicațiile pe 64 de biți nu se instalează, iar aplicația îți spune acest lucru.
+
+Creat de SUIT: o aplicație, o sarcină, bine făcută.
+
+=== Language: Thai (th) ===
+App name: ตัวตรวจสอบ 64 บิต
+Short description: โทรศัพท์ของคุณเป็น 64 บิตหรือ 32 บิต เปิดแอปแล้วเห็นคำตอบทันที
+Full description:
+ตัวตรวจสอบ 64 บิตตอบคำถามเดียว: โทรศัพท์เครื่องนี้เป็น 64 บิตหรือ 32 บิต เปิดแอปแล้วคำตอบอยู่บนหน้าจอ
+
+• คำตอบชัดเจน: 64 บิตหรือ 32 บิต
+• ตรวจ Android และหน่วยประมวลผลแยกกัน
+• บอกว่าโทรศัพท์ติดตั้งแอป 64 บิต แอป 32 บิต หรือทั้งสองแบบได้
+• แสดงชนิดหน่วยประมวลผล (เช่น arm64-v8a)
+• ไม่ต้องขอสิทธิ์ใด ๆ
+
+โทรศัพท์อาจมีหน่วยประมวลผล 64 บิตแต่ยังใช้ Android 32 บิตอยู่ กรณีนี้แอป 64 บิตจะติดตั้งไม่ได้ และแอปจะบอกให้คุณทราบ
+
+สร้างโดย SUIT: หนึ่งแอป หนึ่งหน้าที่ ทำได้ดี
+
+=== Language: Ukrainian (uk) ===
+App name: Перевірка 64 біт
+Short description: Ваш телефон 64-бітний чи 32-бітний? Відповідь видно одразу після запуску.
+Full description:
+Застосунок відповідає на одне запитання: цей телефон 64-бітний чи 32-бітний? Відкрийте його, і відповідь уже на екрані.
+
+• Чітка відповідь: 64 біти або 32 біти
+• Android і процесор перевіряються окремо
+• Показує, які застосунки встановлюються: 64-бітні, 32-бітні чи обидва види
+• Показує тип процесора (наприклад, arm64-v8a)
+• Не потребує дозволів
+
+Телефон може мати 64-бітний процесор, але при цьому 32-бітний Android. Тоді 64-бітні застосунки не встановляться, і застосунок про це скаже.
+
+Створено SUIT: один застосунок — одне завдання.
+
+=== Language: Vietnamese (vi) ===
+App name: Kiểm tra 64 bit
+Short description: Điện thoại của bạn là 64-bit hay 32-bit? Mở ứng dụng là thấy ngay câu trả lời.
+Full description:
+Kiểm tra 64 bit trả lời một câu hỏi: điện thoại này là 64-bit hay 32-bit? Mở ứng dụng và câu trả lời hiện ngay trên màn hình.
+
+• Câu trả lời rõ ràng: 64-bit hoặc 32-bit
+• Android và bộ xử lý được kiểm tra riêng
+• Cho biết máy cài được ứng dụng 64-bit, 32-bit hay cả hai
+• Hiển thị loại bộ xử lý (ví dụ arm64-v8a)
+• Không cần cấp quyền
+
+Điện thoại có thể có bộ xử lý 64-bit nhưng vẫn chạy Android 32-bit. Khi đó ứng dụng 64-bit sẽ không cài được, và ứng dụng sẽ cho bạn biết.
+
+Do SUIT phát triển: một ứng dụng, một việc, làm thật tốt.

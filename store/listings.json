@@ -173,5 +173,15 @@
   "title": "Extra Dim",
   "short": "Makes your screen darker than the lowest brightness. For reading at night.",
   "full": "Extra Dim makes your screen darker than the lowest brightness setting. Useful in bed, in a cinema or on a night flight, and on phones that do not have Android's built-in Extra dim.\n\nWHAT YOU GET\n• One switch to dim the whole screen, in every app\n• A slider to choose how dark\n• Remembers your level\n• No account, no setup\n\nGOOD TO KNOW\nTo darken other apps, Extra Dim asks for the \"display over other apps\" permission. It draws a see-through dark layer and nothing else: it does not read your screen. Android 12 and later limit the layer to 80% so that touches keep working, and Android hides such layers on a few system screens, such as permission prompts. Open the app to turn dimming off.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
+ },
+ "esimchecker": {
+  "title": "eSIM Checker",
+  "short": "Does your phone support eSIM? Get a clear yes or no in one second.",
+  "full": "eSIM Checker answers one question: can this phone use an eSIM? Open the app and you get a clear Yes or No, read straight from Android.\n\nWHAT YOU GET\n• A big Yes, No or Not now answer\n• Whether the phone has an eSIM chip and whether it is ready to use\n• How many SIMs can be active at the same time\n• A button that opens the SIM settings, where you add an eSIM\n• Copy or share the result, handy when you buy or sell a phone\n• No permissions needed, in 18 languages\n\nUSED FOR\nChecking before you buy a travel eSIM, before you switch carrier, or before you buy a second-hand phone.\n\nGOOD TO KNOW\nSome phone models have eSIM only in the versions sold in certain countries, and a carrier lock can turn eSIM off. The app shows what Android reports for this exact phone.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
+ },
+ "bit64checker": {
+  "title": "64 Bit Checker",
+  "short": "Is your phone 64-bit or 32-bit? See the answer the moment you open the app.",
+  "full": "64 Bit Checker answers one question: is this phone 64-bit or 32-bit? Open the app and the answer is on the screen.\n\nWHAT YOU GET\n• A big 64-bit or 32-bit answer\n• Android and the processor checked separately, so you also see a 64-bit processor that runs 32-bit Android\n• Whether the phone installs 64-bit apps, 32-bit apps or both\n• The processor type (for example arm64-v8a)\n• Copy or share the result\n• No permissions needed, in 18 languages\n\nUSED FOR\nChecking before you install a game, an emulator or an app that needs 64-bit, and knowing which version of an app fits your phone.\n\nGOOD TO KNOW\nA phone can have a 64-bit processor and still run 32-bit Android. Then 64-bit apps will not install, and the app tells you so.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
  }
 }
