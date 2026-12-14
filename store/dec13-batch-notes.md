@@ -91,3 +91,12 @@ NOT on Play yet: the owner's Chrome was not reachable at night. To publish an up
  colorpicker id 4974449539497350272, notes: "Added a flashlight button for dark places."
  weathernearme id 4973697824955647393, notes: "New °C / °F / Auto switch." (publish only after the owner says yes; the Wish request named Color Picker only)
 Follow-up scheduled in the session for Dec 14 09:30 local to try again.
+
+## Dec 14 – Color Picker from Camera 1.1 (flashlight) sent to Play
+- Chrome on the Mac became reachable at the 12:30 follow-up.
+- Production track -> "יצירת גרסה חדשה" -> uploaded `colorpicker-v2.aab` (versionCode 2, "2 (1.1)"),
+  notes `<en-US>Added a flashlight button for dark places.</en-US>`, next, save.
+  Only warning: no deobfuscation file (expected, map is stripped). Supported devices unchanged (12,708 phones).
+- `/publishing` -> "שליחת שינוי אחד (1) לבדיקה" -> confirmed -> "השינויים בבדיקה" (quick checks first, then main review).
+- Managed publishing is off, so it goes live by itself once Google approves.
+- Weather Near Me 1.1 (`weathernearme-v2.aab`) NOT published: waiting for the owner's yes.
