@@ -104,3 +104,11 @@ Follow-up scheduled in the session for Dec 14 09:30 local to try again.
 - Dec 14, about 11:20 UTC: owner said "always yes" to Weather Near Me 1.1. Uploaded `weathernearme-v2.aab` ("2 (1.1)"),
   notes "New °C / °F / Auto switch.", saved, sent for review ("השינויים בבדיקה"). Only warning: no deobfuscation file.
 - Owner said to schedule Red Light Screen: follow-up set for Dec 21 12:30 Israel time (creation limit reset).
+- Dec 14, about 12:15 UTC: Weather Near Me 1.1 is LIVE (production active release 2 (1.1), nothing left in review).
+
+## Dec 14 – eSIM Checker and 64 Bit Checker (owner: "Do the recommendation ye"; NFC Checker skipped)
+- Modules: esimchecker -> com.suit.esimchecker, bit64checker -> com.suit.bit64checker. Tools in /home/claude/tr7 (copy in scripts/dec14-tools).
+- AdMob (created Dec 14): esimchecker app 5428973847 / banner 3466135428; bit64checker app 9864197824 / banner 4859108146.
+  AdMob console frame was 1412x795 this time: Android (892,100), "No" (892,338), continue (1142,410), name (752,176), add (1110,268),
+  done (1140,368), banner "בחר" (1276,566), unit name (832,342), create (1094,668).
+- Play: not created yet (weekly creation limit). To be created with Red Light Screen on Dec 21.
