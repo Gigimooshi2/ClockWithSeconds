@@ -148,3 +148,8 @@ and collects no data." Editing that page needs the owner's OK, as before.
 - Next, once the upload key SHA-1 on `/keymanagement` is 2C:2C:4B:A8...: upload `up/aab/simpleflashlight-v100.aab` to draft
   release 3 (`tracks/4698919694083981271/releases/3/prepare`), name "100 (6.0)", notes
   `<en-US>Rebuilt from scratch: light at once, SOS, strobe, screen light, home-screen button. No ads.</en-US>`, then send for review.
+
+### 16 Dec 2026, 00:39: upload-key reset requested by the owner
+- The owner attached the certificate (a copy was put at `~/Downloads/FLASHLIGHT-upload_certificate.pem`) and sent the request.
+- Play Console, `/keymanagement`: "מפתח ההעלאה החדש עובר עיבוד וייכנס לתוקף בתאריך 18 בדצמבר 2026 בשעה 0:39."
+- Follow-up scheduled for 18 Dec 09:30 (Israel): upload the bundle to draft release 3 and send all changes for review.
