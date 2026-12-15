@@ -130,3 +130,21 @@ and collects no data." Editing that page needs the owner's OK, as before.
 - "yes": replace the old Simple Flashlight store page (texts, icon, feature graphic, screenshots) with the kit in
   `store/kits-dec15/flashlight/` and `store/listings.json` (key `flashlight`) when the update is sent for review.
 - Chrome on the Mac did not answer between 00:12 and 00:25 (the desktop app did), so none of this is done yet.
+
+### 16 Dec 2026, 00:26-00:45: Play setup done except the key
+- Chrome had been closed on the Mac; the owner reopened it. The reset dialog was opened again (reason "I lost my upload key").
+  **Claude's upload tool refuses every .pem file**, so the certificate was NOT attached; the dialog is left open in the tab
+  "חתימה על אפליקציות | Simple Flashlight" for the owner: choose `~/Downloads/ClockWithSeconds-signing/upload_certificate.pem`,
+  press "שליחת הבקשה". Do not rename the file to get around the tool.
+- App content, all saved ("ready to send for review"): Data safety = no data collected / not shared; privacy policy
+  https://sites.google.com/view/suit-apps; Financial features = none; Health = none; Government = No; Advertising ID = No;
+  App access = no restricted parts; **Ads changed from Yes to No** (the 2020 build had ads). Target audience was already
+  13-15, 16-17, 18+ (left as it was). Content rating from Feb 2020 left as it was.
+- Store listing (owner said yes), saved: title kept "Simple Flashlight"; short "Bright flashlight that turns on the moment
+  you open it. No ads, no permissions." (79 chars; the kit's text was 81); full text from listings.json; new icon, feature
+  graphic and phone screenshots 1-4 in that order; old ones removed from the slots; AI labels: none. English only.
+- `/publishing` shows "שליחת 10 שינויים לבדיקה". **Not sent**: these answers describe the new build, and the listing still
+  holds the 2020 build (with ads) until the new bundle is in. Send only after the bundle is uploaded to draft release 3.
+- Next, once the upload key SHA-1 on `/keymanagement` is 2C:2C:4B:A8...: upload `up/aab/simpleflashlight-v100.aab` to draft
+  release 3 (`tracks/4698919694083981271/releases/3/prepare`), name "100 (6.0)", notes
+  `<en-US>Rebuilt from scratch: light at once, SOS, strobe, screen light, home-screen button. No ads.</en-US>`, then send for review.
