@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lanternă</string>
+    <string name="on">Pornită</string>
+    <string name="off">Oprită</string>
+    <string name="steady">Continuu</string>
+    <string name="strobe">Stroboscop</string>
+    <string name="brightness">Luminozitate</string>
+    <string name="speed">Viteză</string>
+    <string name="screen_light">Lumina ecranului</string>
+    <string name="auto_on">Pornește la deschiderea aplicației</string>
+    <string name="no_flash">Acest telefon nu are bliț. Folosește lumina ecranului.</string>
+    <string name="failed">Lumina nu a putut fi pornită. Camera poate fi în uz.</string>
+    <string name="turn_on">Pornește</string>
+    <string name="turn_off">Oprește</string>
+    <string name="white">Alb</string>
+    <string name="warm">Cald</string>
+    <string name="red">Roșu</string>
+    <string name="close">Închide</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Linterna</string>
+    <string name="on">Encendida</string>
+    <string name="off">Apagada</string>
+    <string name="steady">Fija</string>
+    <string name="strobe">Estrobo</string>
+    <string name="brightness">Brillo</string>
+    <string name="speed">Velocidad</string>
+    <string name="screen_light">Luz de pantalla</string>
+    <string name="auto_on">Encender al abrir la app</string>
+    <string name="no_flash">Este teléfono no tiene flash. Usa la luz de pantalla.</string>
+    <string name="failed">No se pudo encender la luz. Puede que la cámara esté en uso.</string>
+    <string name="turn_on">Encender</string>
+    <string name="turn_off">Apagar</string>
+    <string name="white">Blanca</string>
+    <string name="warm">Cálida</string>
+    <string name="red">Roja</string>
+    <string name="close">Cerrar</string>
+</resources>

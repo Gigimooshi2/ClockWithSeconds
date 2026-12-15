@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">懐中電灯</string>
+    <string name="on">オン</string>
+    <string name="off">オフ</string>
+    <string name="steady">点灯</string>
+    <string name="strobe">点滅</string>
+    <string name="brightness">明るさ</string>
+    <string name="speed">速さ</string>
+    <string name="screen_light">画面ライト</string>
+    <string name="auto_on">アプリを開いたら点灯する</string>
+    <string name="no_flash">このスマートフォンにはフラッシュがありません。画面ライトをお使いください。</string>
+    <string name="failed">ライトを点灯できませんでした。カメラが使用中の可能性があります。</string>
+    <string name="turn_on">点灯する</string>
+    <string name="turn_off">消灯する</string>
+    <string name="white">白</string>
+    <string name="warm">暖色</string>
+    <string name="red">赤</string>
+    <string name="close">閉じる</string>
+</resources>

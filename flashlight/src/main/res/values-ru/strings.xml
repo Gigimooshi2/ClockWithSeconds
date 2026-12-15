@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Фонарик</string>
+    <string name="on">Включён</string>
+    <string name="off">Выключен</string>
+    <string name="steady">Постоянный</string>
+    <string name="strobe">Стробоскоп</string>
+    <string name="brightness">Яркость</string>
+    <string name="speed">Скорость</string>
+    <string name="screen_light">Свет экрана</string>
+    <string name="auto_on">Включать при открытии приложения</string>
+    <string name="no_flash">В этом телефоне нет вспышки. Используйте свет экрана.</string>
+    <string name="failed">Не удалось включить свет. Возможно, камера занята.</string>
+    <string name="turn_on">Включить</string>
+    <string name="turn_off">Выключить</string>
+    <string name="white">Белый</string>
+    <string name="warm">Тёплый</string>
+    <string name="red">Красный</string>
+    <string name="close">Закрыть</string>
+</resources>

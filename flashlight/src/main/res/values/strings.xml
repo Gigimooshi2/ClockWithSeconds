@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flashlight</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="steady">Steady</string>
+    <string name="strobe">Strobe</string>
+    <string name="brightness">Brightness</string>
+    <string name="speed">Speed</string>
+    <string name="screen_light">Screen light</string>
+    <string name="auto_on">Turn on when the app opens</string>
+    <string name="no_flash">This phone has no flash. Use the screen light.</string>
+    <string name="failed">Couldn\'t turn on the light. The camera may be in use.</string>
+    <string name="turn_on">Turn on</string>
+    <string name="turn_off">Turn off</string>
+    <string name="white">White</string>
+    <string name="warm">Warm</string>
+    <string name="red">Red</string>
+    <string name="close">Close</string>
+    <string name="sos" translatable="false">SOS</string>
+</resources>

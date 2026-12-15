@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Taschenlampe</string>
+    <string name="on">An</string>
+    <string name="off">Aus</string>
+    <string name="steady">Dauerlicht</string>
+    <string name="strobe">Blinklicht</string>
+    <string name="brightness">Helligkeit</string>
+    <string name="speed">Tempo</string>
+    <string name="screen_light">Bildschirmlicht</string>
+    <string name="auto_on">Beim Öffnen der App einschalten</string>
+    <string name="no_flash">Dieses Handy hat keinen Blitz. Nutze das Bildschirmlicht.</string>
+    <string name="failed">Das Licht ließ sich nicht einschalten. Vielleicht wird die Kamera gerade verwendet.</string>
+    <string name="turn_on">Einschalten</string>
+    <string name="turn_off">Ausschalten</string>
+    <string name="white">Weiß</string>
+    <string name="warm">Warm</string>
+    <string name="red">Rot</string>
+    <string name="close">Schließen</string>
+</resources>

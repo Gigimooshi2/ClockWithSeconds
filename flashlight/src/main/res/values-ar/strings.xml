@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مصباح يدوي</string>
+    <string name="on">مضاء</string>
+    <string name="off">مطفأ</string>
+    <string name="steady">ثابت</string>
+    <string name="strobe">وميض</string>
+    <string name="brightness">السطوع</string>
+    <string name="speed">السرعة</string>
+    <string name="screen_light">ضوء الشاشة</string>
+    <string name="auto_on">التشغيل عند فتح التطبيق</string>
+    <string name="no_flash">هذا الهاتف ليس به فلاش. استخدم ضوء الشاشة.</string>
+    <string name="failed">تعذّر تشغيل الضوء. قد تكون الكاميرا قيد الاستخدام.</string>
+    <string name="turn_on">تشغيل</string>
+    <string name="turn_off">إطفاء</string>
+    <string name="white">أبيض</string>
+    <string name="warm">دافئ</string>
+    <string name="red">أحمر</string>
+    <string name="close">إغلاق</string>
+</resources>

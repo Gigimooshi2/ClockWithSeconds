@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Đèn pin</string>
+    <string name="on">Bật</string>
+    <string name="off">Tắt</string>
+    <string name="steady">Sáng liên tục</string>
+    <string name="strobe">Nhấp nháy</string>
+    <string name="brightness">Độ sáng</string>
+    <string name="speed">Tốc độ</string>
+    <string name="screen_light">Đèn màn hình</string>
+    <string name="auto_on">Bật đèn khi mở ứng dụng</string>
+    <string name="no_flash">Điện thoại này không có đèn flash. Hãy dùng đèn màn hình.</string>
+    <string name="failed">Không bật được đèn. Có thể máy ảnh đang được dùng.</string>
+    <string name="turn_on">Bật đèn</string>
+    <string name="turn_off">Tắt đèn</string>
+    <string name="white">Trắng</string>
+    <string name="warm">Ấm</string>
+    <string name="red">Đỏ</string>
+    <string name="close">Đóng</string>
+</resources>
