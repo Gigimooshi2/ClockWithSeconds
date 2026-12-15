@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ไฟฉาย</string>
+    <string name="on">เปิด</string>
+    <string name="off">ปิด</string>
+    <string name="steady">ติดค้าง</string>
+    <string name="strobe">กะพริบ</string>
+    <string name="brightness">ความสว่าง</string>
+    <string name="speed">ความเร็ว</string>
+    <string name="screen_light">ไฟหน้าจอ</string>
+    <string name="auto_on">เปิดไฟเมื่อเปิดแอป</string>
+    <string name="no_flash">โทรศัพท์เครื่องนี้ไม่มีแฟลช ใช้ไฟหน้าจอแทน</string>
+    <string name="failed">เปิดไฟไม่ได้ กล้องอาจกำลังถูกใช้งานอยู่</string>
+    <string name="turn_on">เปิดไฟ</string>
+    <string name="turn_off">ปิดไฟ</string>
+    <string name="white">ขาว</string>
+    <string name="warm">โทนอุ่น</string>
+    <string name="red">แดง</string>
+    <string name="close">ปิด</string>
+</resources>

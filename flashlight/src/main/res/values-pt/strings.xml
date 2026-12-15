@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lanterna</string>
+    <string name="on">Ligada</string>
+    <string name="off">Desligada</string>
+    <string name="steady">Fixa</string>
+    <string name="strobe">Estrobo</string>
+    <string name="brightness">Brilho</string>
+    <string name="speed">Velocidade</string>
+    <string name="screen_light">Luz da tela</string>
+    <string name="auto_on">Ligar ao abrir o app</string>
+    <string name="no_flash">Este telefone não tem flash. Use a luz da tela.</string>
+    <string name="failed">Não foi possível ligar a luz. A câmera pode estar em uso.</string>
+    <string name="turn_on">Ligar</string>
+    <string name="turn_off">Desligar</string>
+    <string name="white">Branca</string>
+    <string name="warm">Quente</string>
+    <string name="red">Vermelha</string>
+    <string name="close">Fechar</string>
+</resources>

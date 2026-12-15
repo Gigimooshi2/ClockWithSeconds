@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Latarka</string>
+    <string name="on">Włączona</string>
+    <string name="off">Wyłączona</string>
+    <string name="steady">Stałe</string>
+    <string name="strobe">Stroboskop</string>
+    <string name="brightness">Jasność</string>
+    <string name="speed">Szybkość</string>
+    <string name="screen_light">Światło ekranu</string>
+    <string name="auto_on">Włącz po otwarciu aplikacji</string>
+    <string name="no_flash">Ten telefon nie ma lampy błyskowej. Użyj światła ekranu.</string>
+    <string name="failed">Nie udało się włączyć światła. Aparat może być w użyciu.</string>
+    <string name="turn_on">Włącz</string>
+    <string name="turn_off">Wyłącz</string>
+    <string name="white">Białe</string>
+    <string name="warm">Ciepłe</string>
+    <string name="red">Czerwone</string>
+    <string name="close">Zamknij</string>
+</resources>

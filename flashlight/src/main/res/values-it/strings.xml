@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Torcia</string>
+    <string name="on">Accesa</string>
+    <string name="off">Spenta</string>
+    <string name="steady">Fissa</string>
+    <string name="strobe">Strobo</string>
+    <string name="brightness">Luminosità</string>
+    <string name="speed">Velocità</string>
+    <string name="screen_light">Luce dello schermo</string>
+    <string name="auto_on">Accendi all\'apertura dell\'app</string>
+    <string name="no_flash">Questo telefono non ha il flash. Usa la luce dello schermo.</string>
+    <string name="failed">Impossibile accendere la luce. La fotocamera potrebbe essere in uso.</string>
+    <string name="turn_on">Accendi</string>
+    <string name="turn_off">Spegni</string>
+    <string name="white">Bianca</string>
+    <string name="warm">Calda</string>
+    <string name="red">Rossa</string>
+    <string name="close">Chiudi</string>
+</resources>

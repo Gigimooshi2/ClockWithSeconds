@@ -183,5 +183,10 @@
   "title": "64 Bit Checker",
   "short": "Is your phone 64-bit or 32-bit? See the answer the moment you open the app.",
   "full": "64 Bit Checker answers one question: is this phone 64-bit or 32-bit? Open the app and the answer is on the screen.\n\nWHAT YOU GET\n• A big 64-bit or 32-bit answer\n• Android and the processor checked separately, so you also see a 64-bit processor that runs 32-bit Android\n• Whether the phone installs 64-bit apps, 32-bit apps or both\n• The processor type (for example arm64-v8a)\n• Copy or share the result\n• No permissions needed, in 18 languages\n\nUSED FOR\nChecking before you install a game, an emulator or an app that needs 64-bit, and knowing which version of an app fits your phone.\n\nGOOD TO KNOW\nA phone can have a 64-bit processor and still run 32-bit Android. Then 64-bit apps will not install, and the app tells you so.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
+ },
+ "flashlight": {
+  "title": "Simple Flashlight",
+  "short": "A bright flashlight that turns on the moment you open it. No ads, no permissions.",
+  "full": "Simple Flashlight turns your phone's light on the moment you open it. One big button turns it off and on again.\n\nNo ads. No permissions. No internet. Nothing is collected.\n\nFEATURES\n• Light at once: open the app and the light is on\n• One big on/off button\n• SOS signal in Morse code\n• Strobe, from 1 to 10 flashes a second\n• Brightness slider on phones that can dim their light (Android 13 and up)\n• Screen light: the whole screen as a soft lamp in white, warm or red. Also the light of phones with no flash\n• Home-screen button: light on and off with one tap, without opening the app\n• The light stays on when you leave the app\n• In 18 languages\n\nThe strobe flashes quickly. Do not use it if flashing lights affect you.\n\nMade by SUIT – Simple, Useful, Immediate Tools: one app, one job, done well."
  }
 }

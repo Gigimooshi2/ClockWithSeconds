@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><shape android:shape="oval"><gradient android:angle="270" android:startColor="#FFE27A" android:endColor="#FF9F1A" /></shape></item>
+    <item android:drawable="@drawable/ic_torch_dark" android:bottom="14dp" android:left="14dp" android:right="14dp" android:top="14dp" />
+</layer-list>

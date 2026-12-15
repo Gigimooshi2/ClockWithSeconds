@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">El Feneri</string>
+    <string name="on">Açık</string>
+    <string name="off">Kapalı</string>
+    <string name="steady">Sabit</string>
+    <string name="strobe">Flaşör</string>
+    <string name="brightness">Parlaklık</string>
+    <string name="speed">Hız</string>
+    <string name="screen_light">Ekran ışığı</string>
+    <string name="auto_on">Uygulama açılınca yak</string>
+    <string name="no_flash">Bu telefonda flaş yok. Ekran ışığını kullanın.</string>
+    <string name="failed">Işık açılamadı. Kamera kullanımda olabilir.</string>
+    <string name="turn_on">Aç</string>
+    <string name="turn_off">Kapat</string>
+    <string name="white">Beyaz</string>
+    <string name="warm">Sıcak</string>
+    <string name="red">Kırmızı</string>
+    <string name="close">Kapat</string>
+</resources>

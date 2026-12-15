@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zaklamp</string>
+    <string name="on">Aan</string>
+    <string name="off">Uit</string>
+    <string name="steady">Continu</string>
+    <string name="strobe">Stroboscoop</string>
+    <string name="brightness">Helderheid</string>
+    <string name="speed">Snelheid</string>
+    <string name="screen_light">Schermlicht</string>
+    <string name="auto_on">Aanzetten als de app opent</string>
+    <string name="no_flash">Deze telefoon heeft geen flitser. Gebruik het schermlicht.</string>
+    <string name="failed">Het licht kon niet aan. Misschien is de camera in gebruik.</string>
+    <string name="turn_on">Aanzetten</string>
+    <string name="turn_off">Uitzetten</string>
+    <string name="white">Wit</string>
+    <string name="warm">Warm</string>
+    <string name="red">Rood</string>
+    <string name="close">Sluiten</string>
+</resources>

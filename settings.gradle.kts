@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "ClockWithSeconds"
-include(":app", ":stopwatch", ":timer", ":analogclock", ":worldclock", ":flipclock", ":hebrewdate", ":moonphase", ":speakertest", ":unixtime", ":militarytime", ":bigcalc", ":teethtimer", ":daysbetween", ":suitstats", ":wifiqr", ":copytext", ":medicalid", ":widevine", ":tolagram", ":camera2", ":poojabell", ":juliandate", ":cribbage", ":bingocaller", ":chovihar", ":headphonealarm", ":weathernearme", ":invisiblechar", ":extradim", ":compasscoords", ":colorpicker", ":redlight", ":esimchecker", ":bit64checker")
+include(":app", ":stopwatch", ":timer", ":analogclock", ":worldclock", ":flipclock", ":hebrewdate", ":moonphase", ":speakertest", ":unixtime", ":militarytime", ":bigcalc", ":teethtimer", ":daysbetween", ":suitstats", ":wifiqr", ":copytext", ":medicalid", ":widevine", ":tolagram", ":camera2", ":poojabell", ":juliandate", ":cribbage", ":bingocaller", ":chovihar", ":headphonealarm", ":weathernearme", ":invisiblechar", ":extradim", ":compasscoords", ":colorpicker", ":redlight", ":esimchecker", ":bit64checker", ":flashlight")

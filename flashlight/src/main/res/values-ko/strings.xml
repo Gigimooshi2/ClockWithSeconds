@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">손전등</string>
+    <string name="on">켜짐</string>
+    <string name="off">꺼짐</string>
+    <string name="steady">계속 켜기</string>
+    <string name="strobe">점멸</string>
+    <string name="brightness">밝기</string>
+    <string name="speed">속도</string>
+    <string name="screen_light">화면 조명</string>
+    <string name="auto_on">앱을 열면 바로 켜기</string>
+    <string name="no_flash">이 휴대전화에는 플래시가 없습니다. 화면 조명을 사용하세요.</string>
+    <string name="failed">조명을 켤 수 없습니다. 카메라가 사용 중일 수 있습니다.</string>
+    <string name="turn_on">켜기</string>
+    <string name="turn_off">끄기</string>
+    <string name="white">흰색</string>
+    <string name="warm">따뜻한 색</string>
+    <string name="red">빨간색</string>
+    <string name="close">닫기</string>
+</resources>

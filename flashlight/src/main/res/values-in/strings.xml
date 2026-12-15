@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Senter</string>
+    <string name="on">Nyala</string>
+    <string name="off">Mati</string>
+    <string name="steady">Tetap</string>
+    <string name="strobe">Kedip</string>
+    <string name="brightness">Kecerahan</string>
+    <string name="speed">Kecepatan</string>
+    <string name="screen_light">Cahaya layar</string>
+    <string name="auto_on">Nyalakan saat aplikasi dibuka</string>
+    <string name="no_flash">Ponsel ini tidak punya lampu kilat. Gunakan cahaya layar.</string>
+    <string name="failed">Lampu tidak bisa dinyalakan. Kamera mungkin sedang digunakan.</string>
+    <string name="turn_on">Nyalakan</string>
+    <string name="turn_off">Matikan</string>
+    <string name="white">Putih</string>
+    <string name="warm">Hangat</string>
+    <string name="red">Merah</string>
+    <string name="close">Tutup</string>
+</resources>

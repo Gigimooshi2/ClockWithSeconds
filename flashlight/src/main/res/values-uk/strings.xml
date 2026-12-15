@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ліхтарик</string>
+    <string name="on">Увімкнено</string>
+    <string name="off">Вимкнено</string>
+    <string name="steady">Постійний</string>
+    <string name="strobe">Стробоскоп</string>
+    <string name="brightness">Яскравість</string>
+    <string name="speed">Швидкість</string>
+    <string name="screen_light">Світло екрана</string>
+    <string name="auto_on">Вмикати під час відкриття застосунку</string>
+    <string name="no_flash">У цьому телефоні немає спалаху. Скористайтеся світлом екрана.</string>
+    <string name="failed">Не вдалося ввімкнути світло. Можливо, камера зайнята.</string>
+    <string name="turn_on">Увімкнути</string>
+    <string name="turn_off">Вимкнути</string>
+    <string name="white">Білий</string>
+    <string name="warm">Теплий</string>
+    <string name="red">Червоний</string>
+    <string name="close">Закрити</string>
+</resources>

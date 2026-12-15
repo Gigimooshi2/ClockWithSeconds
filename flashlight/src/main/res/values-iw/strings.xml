@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">פנס</string>
+    <string name="on">דולק</string>
+    <string name="off">כבוי</string>
+    <string name="steady">רציף</string>
+    <string name="strobe">הבהוב</string>
+    <string name="brightness">בהירות</string>
+    <string name="speed">מהירות</string>
+    <string name="screen_light">אור מסך</string>
+    <string name="auto_on">להדליק כשהאפליקציה נפתחת</string>
+    <string name="no_flash">בטלפון הזה אין פלאש. אפשר להשתמש באור המסך.</string>
+    <string name="failed">לא ניתן היה להדליק את האור. ייתכן שהמצלמה בשימוש.</string>
+    <string name="turn_on">הדלקה</string>
+    <string name="turn_off">כיבוי</string>
+    <string name="white">לבן</string>
+    <string name="warm">חם</string>
+    <string name="red">אדום</string>
+    <string name="close">סגירה</string>
+</resources>
