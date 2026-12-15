@@ -97,3 +97,28 @@ and collects no data." Editing that page needs the owner's OK, as before.
 2. Upload the signed bundle as a new production release; notes: `<en-US>Rebuilt from scratch: light at once, SOS, strobe, screen light, home-screen button. No ads.</en-US>`
 3. App content: Data safety (import the CSV or answer No), Ads = No, and the rest of the table.
 4. Publishing overview: "Send changes for review" ("שליחת השינויים לבדיקה").
+
+## 16 Dec 2026, 00:05-00:25: what the SUIT session did (branch merged into main)
+
+- **The old package is `com.SimpleFlashLight.gigim.SimpleFlashLight`** (capital L twice), read from Play Console. The spelling
+  with a small l, used above at first, is another package and Play would refuse it. Old version codes: 1, 2, 3 (2.1, the
+  live one until the removal), 5 (5.0). The build for the old listing is versionCode 100, versionName **6.0**
+  (`-PflashlightVerName=6.0`), so it does not read as a step back from 2.1 and 5.0.
+- CI: `batch6.yml` has a new input `props`; run 49659146822 with `mods=flashlight` and
+  `props=-PflashlightAppId=com.SimpleFlashLight.gigim.SimpleFlashLight -PflashlightVerCode=100 -PflashlightVerName=6.0`.
+  Bundle 39 KB, the 10 unit checks pass, emulator test green on API 26 and 34, no crash:
+  - API 34 (emulator has a flash): opens "On"; the button gives Off and On; SOS, Strobe (speed row), Steady; the home-screen
+    button's broadcast turns it off; Hebrew is mirrored right; with "turn on when the app opens" off it opens Off. 0 permissions.
+  - API 26 (no flash): "This phone has no flash. Use the screen light."; the button opens the screen light.
+  - Not checked by the test: the screen light's colour buttons (Android's own "Viewing full screen" tip covered them), and
+    whether a real torch shines (no emulator can tell). The owner's phone has the preview build of the same code.
+- Signed with the SUIT upload key: workspace `up/aab/simpleflashlight-v100.aab`.
+- **Upload tried and refused by Play** (draft release 3 of the production track, which existed empty since 2020):
+  "signed with the wrong key", wants SHA1 D9:69:BC:D0:..., got 2C:2C:4B:A8:... The package name was accepted.
+- **Upload-key reset**: the dialog on `/keymanagement` is open in the owner's Chrome with the reason "I lost my upload key"
+  chosen. Left for the owner: choose the certificate file (`~/Downloads/ClockWithSeconds-signing/upload_certificate.pem`, the
+  SUIT upload key's certificate) and press "שליחת הבקשה". Not sent yet as of 00:25. Google mails when the new key starts to work.
+- App content shows **7 declarations to fill**: Data safety, Financial features, Health apps, Privacy policy, App access,
+  Advertising ID, Government apps. Not filled yet: the Mac stopped answering at 00:12.
+- Still to do after the reset is approved: upload the bundle to draft release 3, notes, the 7 declarations (+ check Ads = No),
+  store listing from `store/kits-dec15/flashlight/` if the owner says yes, send for review.
