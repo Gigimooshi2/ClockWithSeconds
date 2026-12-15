@@ -158,6 +158,6 @@
   "nfcchecker": "skipped by owner"
  },
  "status_2026-12-15": {
-  "flashlight": "Remake 2.0 is module flashlight on branch claude/jolly-wozniak-9fzrfk (not merged). Old listing: Simple Flashlight, com.SimpleFlashlight.gigim.SimpleFlashlight, removed by Google 15 Apr 2024. Unsigned bundles for the old and for a new package are in test-app apps/flashlight/. Not signed, not uploaded: see store/flashlight-play-notes.md."
+  "flashlight": "Remake 2.0 is module flashlight on branch claude/jolly-wozniak-9fzrfk (not merged). Old listing: Simple Flashlight, com.SimpleFlashLight.gigim.SimpleFlashLight, removed by Google 15 Apr 2024. Unsigned bundles for the old and for a new package are in test-app apps/flashlight/. Not signed, not uploaded: see store/flashlight-play-notes.md."
  }
 }

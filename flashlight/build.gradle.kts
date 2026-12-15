@@ -3,8 +3,9 @@ plugins {
 }
 
 // Flashlight 2.0, the remake of the 2020 "Simple Flashlight" (15 Dec 2026). No ads, no permission.
-// The old Play listing's package is com.SimpleFlashlight.gigim.SimpleFlashlight; a build for it:
-//   gradle :flashlight:bundleRelease -PflashlightAppId=com.SimpleFlashlight.gigim.SimpleFlashlight -PflashlightVerCode=<above the old one>
+// The old Play listing's package is com.SimpleFlashLight.gigim.SimpleFlashLight (capital L twice, as read
+// from Play Console on 16 Dec 2026; its version codes so far are 1, 2, 3 and 5, names up to 5.0). A build for it:
+//   gradle :flashlight:bundleRelease -PflashlightAppId=com.SimpleFlashLight.gigim.SimpleFlashLight -PflashlightVerCode=100 -PflashlightVerName=6.0
 // See store/flashlight-play-notes.md.
 android {
     namespace = "com.suit.flashlight"
@@ -17,7 +18,7 @@ android {
         minSdk = 24
         targetSdk = 36
         versionCode = ((findProperty("flashlightVerCode") as String?) ?: "100").toInt()
-        versionName = "2.0"
+        versionName = (findProperty("flashlightVerName") as String?) ?: "2.0"
     }
 
     val previewStore = findProperty("previewStore") as String?

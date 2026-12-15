@@ -5,7 +5,7 @@ here and in `Gigimooshi2/test-app`, where `apps/flashlight/` has the phone's APK
 
 ## Where things stand
 
-- Old listing: **Simple Flashlight**, package `com.SimpleFlashlight.gigim.SimpleFlashlight`, last update
+- Old listing: **Simple Flashlight**, package `com.SimpleFlashLight.gigim.SimpleFlashLight`, last update
   21 Feb 2020, **removed by Google on 15 Apr 2024** because the Data safety form was missing (warning
   12 Mar 2024). As read from Play Console by the SUIT session on 15 Dec 2026.
 - The old source is in no repository. The remake is module `flashlight` here: new code, no ads, no
@@ -13,7 +13,7 @@ here and in `Gigimooshi2/test-app`, where `apps/flashlight/` has the phone's APK
   run on an emulator or a phone by this session: `scripts/emu-test6.sh` has no flashlight part.
 - **The original signing key is not here.** This repository holds no keys, and the cloud session has
   none. Nothing was signed for Play. Two unsigned bundles are built (in test-app, `apps/flashlight/`):
-  - `flashlight-2.0-old-package-unsigned.aab`: package `com.SimpleFlashlight.gigim.SimpleFlashlight`,
+  - `flashlight-2.0-old-package-unsigned.aab`: package `com.SimpleFlashLight.gigim.SimpleFlashLight`,
     versionCode 100, for the old listing.
   - `flashlight-2.0-new-package-unsigned.aab`: package `com.suit.flashlight`, versionCode 100, for a
     new listing if the old one cannot be updated.
@@ -36,7 +36,7 @@ Open the old app in Play Console, **Test and release > App integrity > Play app 
 
 If Play refuses versionCode 100 as not higher than the old one, rebuild with a higher number:
 
-    gradle :flashlight:bundleRelease -PflashlightAppId=com.SimpleFlashlight.gigim.SimpleFlashlight -PflashlightVerCode=<number>
+    gradle :flashlight:bundleRelease -PflashlightAppId=com.SimpleFlashLight.gigim.SimpleFlashLight -PflashlightVerCode=<number>
 
 ## Data safety answers (no data collected)
 

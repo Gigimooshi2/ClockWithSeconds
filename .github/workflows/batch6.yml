@@ -5,6 +5,9 @@ on:
       mods:
         description: "Modules to build and test (space separated)"
         default: "weathernearme invisiblechar extradim compasscoords colorpicker redlight"
+      props:
+        description: "Extra gradle properties (for example -PflashlightAppId=...)"
+        default: ""
 jobs:
   bundles:
     runs-on: ubuntu-latest
@@ -17,7 +20,8 @@ jobs:
       - name: Build
         run: |
           T=""; for m in ${{ inputs.mods }}; do T="$T :$m:assembleDebug :$m:bundleRelease"; done
-          gradle $T
+          case " ${{ inputs.mods }} " in *" flashlight "*) T="$T :flashlight:testDebugUnitTest";; esac
+          gradle $T ${{ inputs.props }}
       - name: Print the unsigned bundles into the log (base64)
         run: |
           for m in ${{ inputs.mods }}; do
@@ -44,7 +48,7 @@ jobs:
       - name: Build
         run: |
           T=""; for m in ${{ inputs.mods }}; do T="$T :$m:assembleDebug"; done
-          gradle $T
+          gradle $T ${{ inputs.props }}
       - name: Enable KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
@@ -58,7 +62,7 @@ jobs:
           profile: pixel_2
           disable-animations: false
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back emulated
-          script: ONLY="${{ inputs.mods }}" bash scripts/emu-test6.sh
+          script: ONLY="${{ inputs.mods }}" PROPS="${{ inputs.props }}" bash scripts/emu-test6.sh
       - name: Print the screenshots into the log (base64)
         if: always()
         run: |

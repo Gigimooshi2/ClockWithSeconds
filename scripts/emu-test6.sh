@@ -140,4 +140,35 @@ dark yes; start_demo $P --es demo 64; shot b64_4_dark; dark no
 crashcheck $P
 fi
 
+# ---------- Flashlight (the remake of Simple Flashlight) ----------
+if want flashlight; then
+P=$(echo "${PROPS:-}" | sed -n 's/.*-PflashlightAppId=\([^ ]*\).*/\1/p'); P=${P:-com.suit.flashlight}
+A=$P/com.suit.flashlight.MainActivity
+torch() { echo "  torch ($1): $(adb shell dumpsys media.camera 2>/dev/null | grep -i -m2 'torch' | tr -s ' ' | tr '\n' ';')" >> $REPORT; }
+echo "  camera flash on this emulator: $(adb shell dumpsys media.camera 2>/dev/null | grep -i -m1 'flash.info.available' | tr -s ' ')" >> $REPORT
+run_app flashlight $P; shot fl_1_open; ui_texts 12; torch "after opening"
+echo "  installed as: $(adb shell dumpsys package $P | grep -m1 versionName | tr -d ' ') $(adb shell dumpsys package $P | grep -m1 versionCode | tr -s ' ')" >> $REPORT
+echo "  permissions asked for: $(adb shell dumpsys package $P | grep -c 'android.permission')" >> $REPORT
+tap_any "Turn off"; sleep 2; shot fl_2_after_button; ui_texts 6; torch "after the button"
+tap_any "Turn on"; sleep 2; ui_texts 3
+tap_text "SOS"; sleep 3; shot fl_3_sos; ui_texts 6
+tap_text "Strobe"; sleep 3; shot fl_4_strobe; ui_texts 8
+tap_text "Steady"; sleep 2; ui_texts 4
+adb shell input keyevent 3; sleep 3; torch "after Home, steady light"
+adb shell am broadcast -n $P/com.suit.flashlight.ToggleWidget -a com.suit.flashlight.TOGGLE >/dev/null 2>&1; sleep 2; torch "after the home-screen button"
+adb shell am start -n $A >/dev/null 2>&1; sleep 4; shot fl_5_back; ui_texts 4
+swipe_up; tap_text "Screen light"; sleep 3; shot fl_6_screen_white
+tap_any "Warm"; sleep 1; shot fl_7_screen_warm
+tap_any "Red"; sleep 1; shot fl_8_screen_red
+tap_any "Close"; sleep 2; ui_texts 4
+tap_id auto_on; sleep 1; adb shell am force-stop $P; adb shell am start -n $A >/dev/null 2>&1; sleep 5; shot fl_9_auto_off_restart; ui_texts 4; torch "restart with auto-on switched off"
+tap_id auto_on; sleep 1
+adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1; sleep 3; shot fl_10_landscape; ui_texts 4
+adb shell settings put system user_rotation 0; sleep 2
+dark yes; adb shell am force-stop $P; adb shell am start -n $A >/dev/null 2>&1; sleep 5; shot fl_11_dark; dark no
+adb shell cmd locale set-app-locales $P --locales iw >/dev/null 2>&1; adb shell am force-stop $P; adb shell am start -n $A >/dev/null 2>&1; sleep 5; shot fl_12_hebrew; ui_texts 8
+adb shell cmd locale set-app-locales $P --locales en >/dev/null 2>&1
+crashcheck $P
+fi
+
 cat $REPORT
