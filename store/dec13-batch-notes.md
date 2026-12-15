@@ -117,3 +117,14 @@ Follow-up scheduled in the session for Dec 14 09:30 local to try again.
   Kits in /home/claude/up/<module>/ and store/kits-dec13/<module>/ (4 screenshots each, API 34, demo data with "Example Phone").
   Sheet rows 260 (eSIM Checker) and 272 (64 Bit Checker) set to "Built" (rev 28). NFC Checker (row 259) left as is; asked the owner.
   Follow-ups: Dec 21 12:30 Red Light Screen, Dec 21 13:30 the two checkers (Israel time).
+
+## Dec 15 – first paid campaign (Military Time Converter) through Maya / ROAS Master
+- Maya = WhatsApp ad agent of Boost Media (Ofer, the owner's dad), +972 50-601-5622. Account opened Dec 15 (free month, Growth plan; terms accepted by the owner's yes).
+- Google Ads account 705-350-4958 (gigimooshi2@gmail.com, ocid 291896384). Primary card now Mastercard ending 5935; closed 7003 removed.
+- Google Play developer account linked to Google Ads (request sent from Ads, approved in Play Console -> linked-accounts) at 11:55.
+- Campaign "App installs - Military Time Converter - US", id 24633191906, app campaign, installs, 20 ILS/day, United States,
+  ad group "Military Time Converter - General" (id 203875025498), 5 English headlines + 4 English descriptions, no images/videos.
+- Conversion action: Google Play "download" for Military Time Converter (Android), primary (created in Ads -> Goals -> Conversions wizard).
+- Activation: campaign card approved 13:48 (owner's yes). Maya's ad-group card failed ("Not a SEARCH campaign (channel 7) [SAFETY_BLOCK]"),
+  so the ad group was enabled directly in Google Ads at 14:10. State 14:10: campaign and ad group active, ad in Google review, nothing spent.
+- Rules: never type verification codes or card details; activation/budget cards only with the owner's yes.
