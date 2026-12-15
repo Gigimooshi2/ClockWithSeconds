@@ -122,3 +122,11 @@ and collects no data." Editing that page needs the owner's OK, as before.
   Advertising ID, Government apps. Not filled yet: the Mac stopped answering at 00:12.
 - Still to do after the reset is approved: upload the bundle to draft release 3, notes, the 7 declarations (+ check Ads = No),
   store listing from `store/kits-dec15/flashlight/` if the owner says yes, send for review.
+
+### 16 Dec 2026, 00:22: the owner's answers (in chat)
+- "I allow you": Claude may choose the certificate file in the upload-key reset form and press "שליחת הבקשה" itself.
+  This covers the public certificate of the SUIT upload key only (`up/flashlight/suit_upload_certificate.pem`), for this
+  one form. Key files (.jks) and passwords still never go through the browser.
+- "yes": replace the old Simple Flashlight store page (texts, icon, feature graphic, screenshots) with the kit in
+  `store/kits-dec15/flashlight/` and `store/listings.json` (key `flashlight`) when the update is sent for review.
+- Chrome on the Mac did not answer between 00:12 and 00:25 (the desktop app did), so none of this is done yet.
