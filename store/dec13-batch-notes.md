@@ -128,3 +128,14 @@ Follow-up scheduled in the session for Dec 14 09:30 local to try again.
 - Activation: campaign card approved 13:48 (owner's yes). Maya's ad-group card failed ("Not a SEARCH campaign (channel 7) [SAFETY_BLOCK]"),
   so the ad group was enabled directly in Google Ads at 14:10. State 14:10: campaign and ad group active, ad in Google review, nothing spent.
 - Rules: never type verification codes or card details; activation/budget cards only with the owner's yes.
+
+## Dec 15 (23:55) – Simple Flashlight (old app), checked before the remake arrives via Wish
+- Play app id 4975580282231748826, package com.SimpleFlashLight.gigim.SimpleFlashLight, last update 21 Feb 2020.
+- Status: removed by Google on 15 Apr 2024 (Data safety form missing; warning 12 Mar 2024). Also not available to new users on newer Android (old target API).
+  The policy page says there are unsent changes that may fix part of it (not touched).
+- Play App Signing is on. Registered UPLOAD key SHA-1: D9:69:BC:D0:A1:52:23:C3:EA:0F:F2:47:3E:E0:92:BA:AA:6E:DE:69.
+  Our SUIT upload key (upload-key.jks) SHA-1: 2C:2C:4B:A8:55:7F:68:47:09:DD:C6:8B:B7:71:6C:0F:39:AA:90:FF -> does NOT match.
+  So an update to the old listing needs the 2020 keystore or an upload-key reset ("בקשה לאיפוס" on the app's keymanagement page;
+  the certificate upload is an owner step: Claude does not upload .pem through the browser).
+- Owner (Dec 15, 23:55): "please update the app when wish finds you" -> when the Wish relay with the remake arrives, build it and publish it as an update.
+- Other sessions' unmerged branches seen: claude/jolly-wozniak-2wvfg0 (Speaker Test 1.3), claude/jolly-wozniak-0hrxae (Teeth Brushing Timer 1.3).
