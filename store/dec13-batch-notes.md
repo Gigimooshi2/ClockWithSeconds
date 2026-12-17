@@ -182,3 +182,4 @@ Follow-up scheduled in the session for Dec 14 09:30 local to try again.
 - Bingo Caller: "school" removed from the full description in English and the 17 translations; 18 changes sent for review.
 - New apps continue under the "no twins" rule.
 - Teeth Brushing Timer banner: owner doubts it is needed; left as is.
+- Dec 17 18:40: owner said "delete" for Medical ID. The 18 description changes were withdrawn from review (deletion is blocked while changes are in review). Delete dialog opened; it asks for the developer account's registration transaction ID (owner only: search "developer registration fee" in the account owner's email) and the package name com.suit.medicalid (filled in). Waiting for the owner. After deletion: 7 days to restore, package name can never be reused. App Ideas sheet row 234 set to "Removed" (new dropdown option), rev 32.
