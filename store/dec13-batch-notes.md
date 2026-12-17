@@ -167,3 +167,11 @@ Follow-up scheduled in the session for Dec 14 09:30 local to try again.
   upload the new bundle, then row "1 (1.0)" -> more_vert -> "הסרה של app bundle" -> "הסרה", set the release name to "3 (1.2)".
 - These three listings are English only (no translations imported), unlike the Dec 13+ apps.
 - scripts/dec17-tools/play-helper.js is the page helper used today (set in localStorage as suitH, eval per call, removed at the end).
+
+## Dec 17 (evening): account-risk follow-ups
+
+- Clock with Seconds Hindi title changed from "Clock with Seconds: सेकंड घड़ी" to "सेकंड वाली घड़ी" (owner: titles in one language only). Review restarted with the change.
+- Medical ID: "not a medical device ... consult a healthcare professional" sentence added to the full description in English and the 17 translations (store/kits-dec7/medicalid-translations-dec17.txt); 18 changes sent for review.
+- App content "needs attention" tab checked for 11 apps (Clock with Seconds, Simple Flashlight, Speaker Test, Teeth Brushing Timer, Military Time, Medical ID, Headphone Alarm, Extra Dim, Bingo Caller, Stopwatch, Weather Near Me): nothing pending (so no trader-status declaration waiting there).
+- 16 KB page size: all 34 signed bundles in the workspace contain 0 native .so libraries.
+- Comparable accounts (AppBrain, Dec 17): Multi Purpose Calculators 235 apps since Aug 2024; ToolToolNam about 130 apps since Jan 2021; LemonClip 23 apps since 2012; Techno Coders 27 apps since 2022; KTW Apps 13 since 2018; Toolkit 22 utility apps launched Nov 2026.

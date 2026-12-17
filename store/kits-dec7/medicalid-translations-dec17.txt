@@ -1,0 +1,356 @@
+=== Language: Spanish (Latin America) (es-419) ===
+App name: ID médica
+Short description: Grupo sanguíneo, alergias y contactos de emergencia en tu pantalla de bloqueo.
+Full description:
+ID médica pone tu información médica importante donde el personal de emergencias puede verla: en la pantalla de bloqueo.
+
+iPhone trae ID médica de serie. Esta app la lleva a cualquier Android desde la versión 7.0.
+
+• Nombre, fecha de nacimiento y grupo sanguíneo
+• Alergias, afecciones y medicamentos
+• Dos contactos de emergencia con llamada en un toque
+• Donante de órganos y otras notas
+• Se ve sin desbloquear el teléfono y vuelve tras reiniciar
+• Tus datos se guardan solo en tu teléfono
+
+No sustituye la atención médica ni los servicios de emergencia.
+
+Esta app no es un dispositivo médico y no diagnostica, trata, cura ni previene ninguna afección médica. Consulta a un profesional de la salud para recibir asesoramiento médico, diagnóstico o tratamiento.
+
+Hecho por SUIT: una app, una tarea, bien hecha.
+
+=== Language: Portuguese (Brazil) (pt-BR) ===
+App name: ID Médica
+Short description: Tipo sanguíneo, alergias e contatos de emergência na sua tela de bloqueio.
+Full description:
+A ID Médica deixa suas informações de saúde importantes onde os socorristas encontram: na tela de bloqueio.
+
+O iPhone já vem com ID Médica. Este app leva isso a qualquer Android a partir da versão 7.0.
+
+• Nome, data de nascimento e tipo sanguíneo
+• Alergias, condições médicas e medicamentos
+• Dois contatos de emergência com ligação em um toque
+• Doador de órgãos e outras observações
+• Aparece sem desbloquear o celular e volta após reiniciar
+• Seus dados ficam só no seu celular
+
+Não substitui atendimento médico nem serviços de emergência.
+
+Este app não é um dispositivo médico e não diagnostica, trata, cura nem previne nenhuma condição médica. Consulte um profissional de saúde para obter orientação médica, diagnóstico ou tratamento.
+
+Feito pela SUIT: um app, uma tarefa, bem feita.
+
+=== Language: German (de-DE) ===
+App name: Notfallpass
+Short description: Blutgruppe, Allergien und Notfallkontakte direkt auf dem Sperrbildschirm.
+Full description:
+Der Notfallpass zeigt deine wichtigen medizinischen Infos dort, wo Rettungskräfte sie finden: auf dem Sperrbildschirm.
+
+Das iPhone hat einen Notfallpass eingebaut. Diese App bringt ihn auf jedes Android-Handy ab Version 7.0.
+
+• Name, Geburtsdatum und Blutgruppe
+• Allergien, Erkrankungen und Medikamente
+• Zwei Notfallkontakte, mit einem Tipp anrufbar
+• Organspender und weitere Hinweise
+• Lesbar ohne Entsperren, auch nach einem Neustart
+• Deine Daten bleiben nur auf deinem Handy
+
+Ersetzt keine ärztliche Beratung und keinen Notruf.
+
+Diese App ist kein Medizinprodukt und dient nicht der Diagnose, Behandlung, Heilung oder Vorbeugung von Erkrankungen. Wende dich für medizinischen Rat, Diagnose oder Behandlung an medizinisches Fachpersonal.
+
+Von SUIT: eine App, eine Aufgabe, gut gemacht.
+
+=== Language: Russian (ru-RU) ===
+App name: Медкарта
+Short description: Группа крови, аллергии и экстренные контакты прямо на экране блокировки.
+Full description:
+Медкарта показывает важные медицинские данные там, где их найдут спасатели: на экране блокировки.
+
+На iPhone такая функция встроена. Это приложение приносит её на любой Android начиная с версии 7.0.
+
+• Имя, дата рождения и группа крови
+• Аллергии, заболевания и лекарства
+• Два экстренных контакта с вызовом в одно касание
+• Донор органов и другие заметки
+• Видно без разблокировки, возвращается после перезагрузки
+• Данные хранятся только на телефоне
+
+Не заменяет медицинскую помощь и экстренные службы.
+
+Это приложение не является медицинским изделием и не предназначено для диагностики, лечения или профилактики каких-либо заболеваний. За медицинской консультацией, диагнозом или лечением обращайтесь к врачу.
+
+Сделано SUIT: одно приложение — одна задача.
+
+=== Language: Hebrew (iw-IL) ===
+App name: תעודה רפואית
+Short description: סוג דם, אלרגיות ואנשי קשר לחירום, ישירות במסך הנעילה.
+Full description:
+תעודה רפואית מציגה את המידע הרפואי החשוב שלך במקום שצוותי חירום יחפשו: במסך הנעילה.
+
+באייפון יש תעודה רפואית מובנית. האפליקציה מביאה אותה לכל טלפון אנדרואיד מגרסה 7.0.
+
+• שם, תאריך לידה וסוג דם
+• אלרגיות, מצבים רפואיים ותרופות
+• שני אנשי קשר לחירום עם חיוג בהקשה
+• תורם איברים והערות נוספות
+• נראית בלי לפתוח את הטלפון וחוזרת אחרי הפעלה מחדש
+• המידע נשמר רק בטלפון שלך
+
+אינה מחליפה ייעוץ רפואי או שירותי חירום.
+
+האפליקציה אינה מכשיר רפואי ואינה מאבחנת, מטפלת, מרפאת או מונעת מצב רפואי כלשהו. לייעוץ רפואי, לאבחון או לטיפול יש לפנות לאיש מקצוע רפואי.
+
+נוצר על ידי SUIT: אפליקציה אחת, משימה אחת, עשויה היטב.
+
+=== Language: Italian (it-IT) ===
+App name: ID medico
+Short description: Gruppo sanguigno, allergie e contatti di emergenza nella schermata di blocco.
+Full description:
+ID medico mostra le tue informazioni mediche importanti dove i soccorritori le cercano: nella schermata di blocco.
+
+L'iPhone ha l'ID medico integrato. Questa app lo porta su qualsiasi Android dalla versione 7.0.
+
+• Nome, data di nascita e gruppo sanguigno
+• Allergie, patologie e farmaci
+• Due contatti di emergenza, da chiamare con un tocco
+• Donatore di organi e altre note
+• Si legge senza sbloccare e torna dopo il riavvio
+• I tuoi dati restano solo sul telefono
+
+Non sostituisce il parere medico né i servizi di emergenza.
+
+Questa app non è un dispositivo medico e non diagnostica, tratta, cura o previene alcuna condizione medica. Per consigli medici, diagnosi o trattamenti rivolgiti a un professionista sanitario.
+
+Creata da SUIT: un'app, un compito, fatto bene.
+
+=== Language: Turkish (tr-TR) ===
+App name: Tıbbi Kimlik
+Short description: Kan grubu, alerjiler ve acil durum kişileri kilit ekranınızda.
+Full description:
+Tıbbi Kimlik, önemli sağlık bilgilerinizi acil durum ekiplerinin bakacağı yerde gösterir: kilit ekranında.
+
+iPhone'da Tıbbi Kimlik hazır gelir. Bu uygulama onu Android 7.0 ve üzeri her telefona getirir.
+
+• Ad, doğum tarihi ve kan grubu
+• Alerjiler, tıbbi durumlar ve ilaçlar
+• Tek dokunuşla aranabilen iki acil durum kişisi
+• Organ bağışçısı ve diğer notlar
+• Kilit açmadan okunur, yeniden başlatınca geri gelir
+• Bilgileriniz yalnızca telefonunuzda kalır
+
+Tıbbi tavsiye veya acil servislerin yerini tutmaz.
+
+Bu uygulama tıbbi bir cihaz değildir ve herhangi bir tıbbi durumu teşhis etmez, tedavi etmez, iyileştirmez veya önlemez. Tıbbi tavsiye, teşhis veya tedavi için bir sağlık uzmanına danışın.
+
+SUIT tarafından: tek uygulama, tek iş, iyi yapılmış.
+
+=== Language: Indonesian (id) ===
+App name: ID Medis
+Short description: Golongan darah, alergi, dan kontak darurat langsung di layar kunci.
+Full description:
+ID Medis menampilkan info medis penting Anda di tempat yang dilihat petugas darurat: layar kunci.
+
+iPhone sudah punya ID Medis bawaan. Aplikasi ini menghadirkannya ke semua ponsel Android mulai versi 7.0.
+
+• Nama, tanggal lahir, dan golongan darah
+• Alergi, kondisi medis, dan obat-obatan
+• Dua kontak darurat yang bisa ditelepon sekali ketuk
+• Donor organ dan catatan lain
+• Terbaca tanpa membuka kunci, muncul lagi setelah restart
+• Data hanya disimpan di ponsel Anda
+
+Tidak menggantikan saran medis atau layanan darurat.
+
+Aplikasi ini bukan alat medis dan tidak mendiagnosis, mengobati, menyembuhkan, atau mencegah kondisi medis apa pun. Konsultasikan dengan tenaga kesehatan untuk saran medis, diagnosis, atau pengobatan.
+
+Dibuat oleh SUIT: satu aplikasi, satu tugas, dikerjakan dengan baik.
+
+=== Language: Arabic (ar) ===
+App name: الهوية الطبية
+Short description: فصيلة الدم والحساسية وجهات الاتصال للطوارئ على شاشة القفل.
+Full description:
+تعرض الهوية الطبية معلوماتك الصحية المهمة حيث تبحث عنها فرق الإسعاف: على شاشة القفل.
+
+في آيفون هوية طبية مدمجة، وهذا التطبيق يوفرها لكل هاتف أندرويد بدءًا من الإصدار 7.0.
+
+• الاسم وتاريخ الميلاد وفصيلة الدم
+• الحساسية والحالات المرضية والأدوية
+• جهتا اتصال للطوارئ مع اتصال بلمسة
+• التبرع بالأعضاء وملاحظات أخرى
+• تُقرأ دون فتح القفل وتعود بعد إعادة التشغيل
+• تُحفظ بياناتك على هاتفك فقط
+
+لا يغني عن الاستشارة الطبية أو خدمات الطوارئ.
+
+هذا التطبيق ليس جهازًا طبيًا ولا يشخّص أي حالة طبية أو يعالجها أو يشفيها أو يقي منها. استشر مختصًا في الرعاية الصحية للحصول على المشورة الطبية أو التشخيص أو العلاج.
+
+من SUIT: تطبيق واحد، مهمة واحدة، بإتقان.
+
+=== Language: Japanese (ja-JP) ===
+App name: メディカルID
+Short description: 血液型・アレルギー・緊急連絡先をロック画面に表示。
+Full description:
+メディカルIDは、大切な医療情報を救急隊が確認する場所、ロック画面に表示します。
+
+iPhoneに標準搭載のメディカルIDを、Android 7.0以降のすべてのスマホで使えます。
+
+• 名前、生年月日、血液型
+• アレルギー、持病、服用中の薬
+• ワンタップで電話できる緊急連絡先2件
+• 臓器提供の意思、その他のメモ
+• ロック解除なしで読め、再起動後も表示
+• 情報はスマホの中だけに保存
+
+医師の助言や救急サービスの代わりにはなりません。
+
+このアプリは医療機器ではなく、いかなる病状の診断、治療、治癒、予防も行いません。医学的な助言、診断、治療については医療専門家にご相談ください。
+
+SUIT製：ひとつのアプリに、ひとつの機能。
+
+=== Language: Korean (ko-KR) ===
+App name: 의료 ID
+Short description: 혈액형, 알레르기, 긴급 연락처를 잠금 화면에 표시하세요.
+Full description:
+의료 ID는 중요한 의료 정보를 구급대원이 확인하는 곳, 잠금 화면에 보여 줍니다.
+
+iPhone에 기본으로 있는 의료 ID를 Android 7.0 이상 모든 휴대폰에서 사용하세요.
+
+• 이름, 생년월일, 혈액형
+• 알레르기, 질환, 복용 중인 약
+• 한 번에 전화할 수 있는 긴급 연락처 2개
+• 장기 기증 여부와 기타 메모
+• 잠금 해제 없이 확인 가능, 재부팅 후에도 표시
+• 정보는 휴대폰에만 저장
+
+의학적 조언이나 응급 서비스를 대신하지 않습니다.
+
+이 앱은 의료 기기가 아니며 어떠한 질환도 진단, 치료, 완치 또는 예방하지 않습니다. 의학적 조언, 진단 또는 치료는 의료 전문가와 상담하세요.
+
+SUIT 제작: 앱 하나, 기능 하나, 제대로.
+
+=== Language: Polish (pl-PL) ===
+App name: Karta medyczna
+Short description: Grupa krwi, alergie i kontakty alarmowe na ekranie blokady.
+Full description:
+Karta medyczna pokazuje ważne informacje o Twoim zdrowiu tam, gdzie szukają ich ratownicy: na ekranie blokady.
+
+iPhone ma kartę medyczną wbudowaną. Ta aplikacja daje ją każdemu Androidowi od wersji 7.0.
+
+• Imię, data urodzenia i grupa krwi
+• Alergie, choroby i leki
+• Dwa kontakty alarmowe, połączenie jednym dotknięciem
+• Dawca narządów i inne uwagi
+• Widoczna bez odblokowania, wraca po restarcie
+• Dane zostają tylko na telefonie
+
+Nie zastępuje porady lekarskiej ani służb ratunkowych.
+
+Ta aplikacja nie jest wyrobem medycznym i nie służy do diagnozowania, leczenia ani zapobiegania jakimkolwiek schorzeniom. W sprawie porady medycznej, diagnozy lub leczenia skonsultuj się z lekarzem.
+
+Od SUIT: jedna aplikacja, jedno zadanie, dobrze zrobione.
+
+=== Language: Dutch (nl-NL) ===
+App name: Medische ID
+Short description: Bloedgroep, allergieën en noodcontacten op je vergrendelscherm.
+Full description:
+Medische ID toont je belangrijke medische informatie waar hulpverleners kijken: op het vergrendelscherm.
+
+De iPhone heeft Medische ID ingebouwd. Deze app brengt het naar elke Android-telefoon vanaf versie 7.0.
+
+• Naam, geboortedatum en bloedgroep
+• Allergieën, aandoeningen en medicijnen
+• Twee noodcontacten, met één tik te bellen
+• Orgaandonor en overige notities
+• Leesbaar zonder ontgrendelen, terug na herstart
+• Je gegevens blijven alleen op je telefoon
+
+Vervangt geen medisch advies of hulpdiensten.
+
+Deze app is geen medisch hulpmiddel en stelt geen diagnose, behandelt, geneest of voorkomt geen enkele medische aandoening. Raadpleeg een zorgverlener voor medisch advies, diagnose of behandeling.
+
+Gemaakt door SUIT: één app, één taak, goed gedaan.
+
+=== Language: Romanian (ro) ===
+App name: ID medical
+Short description: Grupa sanguină, alergii și contacte de urgență pe ecranul de blocare.
+Full description:
+ID medical afișează informațiile tale medicale importante acolo unde le caută echipajele de urgență: pe ecranul de blocare.
+
+iPhone are ID medical integrat. Aplicația îl aduce pe orice Android de la versiunea 7.0.
+
+• Nume, data nașterii și grupa sanguină
+• Alergii, afecțiuni și medicamente
+• Două contacte de urgență, apelabile cu o atingere
+• Donator de organe și alte note
+• Se vede fără deblocare și revine după repornire
+• Datele rămân doar pe telefon
+
+Nu înlocuiește sfatul medical sau serviciile de urgență.
+
+Această aplicație nu este un dispozitiv medical și nu diagnostichează, nu tratează, nu vindecă și nu previne nicio afecțiune medicală. Consultă un profesionist din domeniul sănătății pentru sfaturi medicale, diagnostic sau tratament.
+
+Creat de SUIT: o aplicație, o sarcină, bine făcută.
+
+=== Language: Thai (th) ===
+App name: บัตรข้อมูลทางการแพทย์
+Short description: กรุ๊ปเลือด การแพ้ และผู้ติดต่อฉุกเฉิน แสดงบนหน้าจอล็อก
+Full description:
+แสดงข้อมูลทางการแพทย์สำคัญของคุณในที่ที่เจ้าหน้าที่กู้ภัยจะมองหา: หน้าจอล็อก
+
+iPhone มี Medical ID ในตัว แอปนี้ทำให้มือถือ Android ทุกเครื่องตั้งแต่ 7.0 มีเหมือนกัน
+
+• ชื่อ วันเกิด และกรุ๊ปเลือด
+• การแพ้ โรคประจำตัว และยาที่ใช้
+• ผู้ติดต่อฉุกเฉิน 2 คน โทรได้ในแตะเดียว
+• การบริจาคอวัยวะและหมายเหตุอื่นๆ
+• อ่านได้โดยไม่ต้องปลดล็อก และกลับมาหลังรีสตาร์ต
+• ข้อมูลอยู่ในมือถือของคุณเท่านั้น
+
+ไม่สามารถใช้แทนคำแนะนำทางการแพทย์หรือบริการฉุกเฉินได้
+
+แอปนี้ไม่ใช่เครื่องมือแพทย์ และไม่ได้วินิจฉัย รักษา บำบัด หรือป้องกันภาวะทางการแพทย์ใด ๆ โปรดปรึกษาบุคลากรทางการแพทย์เพื่อขอคำแนะนำ การวินิจฉัย หรือการรักษา
+
+สร้างโดย SUIT: หนึ่งแอป หนึ่งหน้าที่ ทำได้ดี
+
+=== Language: Ukrainian (uk) ===
+App name: Медична картка
+Short description: Група крові, алергії та екстрені контакти на екрані блокування.
+Full description:
+Медична картка показує важливі медичні дані там, де їх шукатимуть рятувальники: на екрані блокування.
+
+На iPhone така функція вбудована. Цей застосунок додає її на будь-який Android з версії 7.0.
+
+• Ім'я, дата народження та група крові
+• Алергії, захворювання та ліки
+• Два екстрені контакти з дзвінком одним дотиком
+• Донор органів та інші нотатки
+• Видно без розблокування, повертається після перезавантаження
+• Дані зберігаються лише на телефоні
+
+Не замінює медичну допомогу та екстрені служби.
+
+Цей застосунок не є медичним виробом і не призначений для діагностики, лікування чи профілактики будь-яких захворювань. За медичною порадою, діагнозом або лікуванням звертайтеся до лікаря.
+
+Створено SUIT: один застосунок — одне завдання.
+
+=== Language: Vietnamese (vi) ===
+App name: ID y tế
+Short description: Nhóm máu, dị ứng và liên hệ khẩn cấp hiện ngay trên màn hình khóa.
+Full description:
+ID y tế hiển thị thông tin y tế quan trọng của bạn ở nơi nhân viên cấp cứu sẽ tìm: màn hình khóa.
+
+iPhone có sẵn ID y tế. Ứng dụng này mang tính năng đó đến mọi điện thoại Android từ phiên bản 7.0.
+
+• Họ tên, ngày sinh và nhóm máu
+• Dị ứng, bệnh lý và thuốc đang dùng
+• Hai liên hệ khẩn cấp, gọi bằng một chạm
+• Hiến tạng và ghi chú khác
+• Đọc được khi chưa mở khóa, hiện lại sau khi khởi động lại
+• Dữ liệu chỉ lưu trên điện thoại của bạn
+
+Không thay thế tư vấn y tế hay dịch vụ cấp cứu.
+
+Ứng dụng này không phải là thiết bị y tế và không chẩn đoán, điều trị, chữa khỏi hay phòng ngừa bất kỳ tình trạng bệnh lý nào. Hãy hỏi ý kiến chuyên gia y tế để được tư vấn, chẩn đoán hoặc điều trị.
+
+Do SUIT phát triển: một ứng dụng, một việc, làm thật tốt.
