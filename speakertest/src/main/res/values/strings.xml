@@ -9,11 +9,16 @@
     <string name="both">Both</string>
     <string name="sweep">Sweep left ↔ right</string>
     <string name="tone">Tone: %1$d Hz</string>
-    <string name="note">Start at a low volume. Headphones: the sound should come only from the side you tap.</string>
+    <string name="minus" translatable="false">−</string>
+    <string name="plus" translatable="false">+</string>
+    <string name="lower_tone">Lower tone</string>
+    <string name="higher_tone">Higher tone</string>
+    <string name="note">Start at a low volume. Headphones: the sound should come only from the side you tap.\n\nThe top of the slider is 22,000 Hz. Most adults hear nothing above about 15,000 to 17,000 Hz: that is normal, so don\'t turn the volume up to find it.</string>
     <string name="playing_left">Playing LEFT</string>
     <string name="playing_right">Playing RIGHT</string>
     <string name="playing_both">Playing BOTH</string>
     <string name="playing_sweep">Sweeping left → right → left</string>
+    <string name="no_sound">Couldn\'t play the tone. Try again.</string>
     <string name="privacy_settings">Privacy settings</string>
     <string name="widget_description">Test left, right or both speakers with one tap</string>
     <string name="add_widget">Add widget to home screen</string>

@@ -71,12 +71,36 @@
             android:gravity="center"
             android:textSize="16sp" />
 
-        <SeekBar
-            android:id="@+id/freq"
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:max="1000" />
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/freqDown"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:contentDescription="@string/lower_tone"
+                android:text="@string/minus"
+                android:textSize="22sp" />
+
+            <SeekBar
+                android:id="@+id/freq"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:max="1000" />
+
+            <Button
+                android:id="@+id/freqUp"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:contentDescription="@string/higher_tone"
+                android:text="@string/plus"
+                android:textSize="22sp" />
+        </LinearLayout>
 
         <TextView
             android:layout_width="match_parent"

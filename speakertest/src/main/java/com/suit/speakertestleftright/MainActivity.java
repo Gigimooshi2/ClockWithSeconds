@@ -17,13 +17,16 @@ import com.google.android.gms.ads.AdView;
 
 public class MainActivity extends AppCompatActivity {
 
-    private static final int RATE = 44100;
-    private static final double MIN_HZ = 50, MAX_HZ = 15000;
+    private static final String STATE_HZ = "hz";
 
+    int rate = 48000;
     private AdView adView;
     private TextView status, freqLabel;
     private AudioTrack track;
-    private double freq = 440;
+    private SeekBar seek;
+    private View minus, plus;
+    private int freq = 440;
+    private final android.os.Handler repeat = new android.os.Handler(android.os.Looper.getMainLooper());
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -45,17 +48,26 @@ public class MainActivity extends AppCompatActivity {
         findViewById(R.id.both).setOnClickListener(v -> play(1, 1, 1.5, R.string.playing_both));
         findViewById(R.id.sweep).setOnClickListener(v -> playSweep());
 
-        SeekBar seek = findViewById(R.id.freq);
-        // Log scale so low and high frequencies get equal room on the slider.
-        seek.setProgress((int) Math.round(1000 * Math.log(440 / MIN_HZ) / Math.log(MAX_HZ / MIN_HZ)));
+        rate = Tone.sampleRate(deviceRate());
+        if (savedInstanceState != null) freq = Tone.clamp(savedInstanceState.getInt(STATE_HZ, freq));
+
+        seek = findViewById(R.id.freq);
+        seek.setMax(Tone.SLIDER_MAX);
+        seek.setProgress(Tone.toSlider(freq));
         seek.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
             @Override public void onProgressChanged(SeekBar s, int p, boolean fromUser) {
-                freq = MIN_HZ * Math.pow(MAX_HZ / MIN_HZ, p / 1000.0);
+                // Only a drag sets the tone from the slider: the − and + buttons set values between its stops.
+                if (!fromUser) return;
+                freq = Tone.fromSlider(p);
                 updateFreqLabel();
             }
             @Override public void onStartTrackingTouch(SeekBar s) { }
             @Override public void onStopTrackingTouch(SeekBar s) { }
         });
+        minus = findViewById(R.id.freqDown);
+        plus = findViewById(R.id.freqUp);
+        stepper(minus, -1);
+        stepper(plus, 1);
         updateFreqLabel();
         status.post(() -> handleWidgetIntent(getIntent()));
 
@@ -81,58 +93,84 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void updateFreqLabel() {
-        freqLabel.setText(getString(R.string.tone, (int) Math.round(freq)));
+        freqLabel.setText(getString(R.string.tone, freq));
+        minus.setEnabled(freq > Tone.MIN_HZ);
+        plus.setEnabled(freq < Tone.MAX_HZ);
     }
 
-    /** Plays a sine tone with the given left/right gains, with short fades so it doesn't click. */
+    /** The phone's own output rate, or 0 when it doesn't say. */
+    private int deviceRate() {
+        try {
+            android.media.AudioManager am = (android.media.AudioManager) getSystemService(AUDIO_SERVICE);
+            return Integer.parseInt(am.getProperty(android.media.AudioManager.PROPERTY_OUTPUT_SAMPLE_RATE));
+        } catch (RuntimeException e) {
+            return 0;
+        }
+    }
+
+    /** A tap moves the tone one round step; holding the button keeps it moving. */
+    private void stepper(View button, int direction) {
+        Runnable again = new Runnable() {
+            @Override public void run() {
+                if (!button.isPressed() || !nudge(direction)) return;
+                repeat.postDelayed(this, 70);
+            }
+        };
+        button.setOnClickListener(v -> nudge(direction));
+        button.setOnLongClickListener(v -> {
+            repeat.post(again);
+            return true;
+        });
+    }
+
+    /** Moves the tone one step; false at the end of the range. */
+    private boolean nudge(int direction) {
+        int next = Tone.step(freq, direction);
+        if (next == freq) return false;
+        freq = next;
+        seek.setProgress(Tone.toSlider(freq));
+        updateFreqLabel();
+        return true;
+    }
+
+    @Override
+    protected void onSaveInstanceState(Bundle outState) {
+        super.onSaveInstanceState(outState);
+        outState.putInt(STATE_HZ, freq);
+    }
+
     private void play(double leftGain, double rightGain, double seconds, int statusRes) {
-        int frames = (int) (RATE * seconds);
-        short[] pcm = new short[frames * 2];
-        int fade = RATE / 50;
-        for (int i = 0; i < frames; i++) {
-            double env = Math.min(1, Math.min(i, frames - 1 - i) / (double) fade);
-            double s = Math.sin(2 * Math.PI * freq * i / RATE) * env * 0.8 * Short.MAX_VALUE;
-            pcm[2 * i] = (short) (s * leftGain);
-            pcm[2 * i + 1] = (short) (s * rightGain);
-        }
-        start(pcm);
-        status.setText(statusRes);
+        status.setText(start(Tone.steady(rate, freq, leftGain, rightGain, seconds)) ? statusRes : R.string.no_sound);
     }
 
-    /** Pans the tone smoothly from left to right and back. */
     private void playSweep() {
-        double seconds = 4;
-        int frames = (int) (RATE * seconds);
-        short[] pcm = new short[frames * 2];
-        int fade = RATE / 50;
-        for (int i = 0; i < frames; i++) {
-            double env = Math.min(1, Math.min(i, frames - 1 - i) / (double) fade);
-            double pan = (1 - Math.cos(2 * Math.PI * i / frames)) / 2; // 0 = left, 1 = right, back to left
-            double s = Math.sin(2 * Math.PI * freq * i / RATE) * env * 0.8 * Short.MAX_VALUE;
-            pcm[2 * i] = (short) (s * Math.cos(pan * Math.PI / 2));
-            pcm[2 * i + 1] = (short) (s * Math.sin(pan * Math.PI / 2));
-        }
-        start(pcm);
-        status.setText(R.string.playing_sweep);
+        status.setText(start(Tone.sweep(rate, freq, 4)) ? R.string.playing_sweep : R.string.no_sound);
     }
 
-    private void start(short[] pcm) {
+    /** False when the phone would not take the tone. */
+    private boolean start(short[] pcm) {
         stopTrack();
-        track = new AudioTrack.Builder()
-                .setAudioAttributes(new AudioAttributes.Builder()
-                        .setUsage(AudioAttributes.USAGE_MEDIA)
-                        .setContentType(AudioAttributes.CONTENT_TYPE_MUSIC)
-                        .build())
-                .setAudioFormat(new AudioFormat.Builder()
-                        .setEncoding(AudioFormat.ENCODING_PCM_16BIT)
-                        .setSampleRate(RATE)
-                        .setChannelMask(AudioFormat.CHANNEL_OUT_STEREO)
-                        .build())
-                .setTransferMode(AudioTrack.MODE_STATIC)
-                .setBufferSizeInBytes(pcm.length * 2)
-                .build();
-        track.write(pcm, 0, pcm.length);
-        track.play();
+        try {
+            track = new AudioTrack.Builder()
+                    .setAudioAttributes(new AudioAttributes.Builder()
+                            .setUsage(AudioAttributes.USAGE_MEDIA)
+                            .setContentType(AudioAttributes.CONTENT_TYPE_MUSIC)
+                            .build())
+                    .setAudioFormat(new AudioFormat.Builder()
+                            .setEncoding(AudioFormat.ENCODING_PCM_16BIT)
+                            .setSampleRate(rate)
+                            .setChannelMask(AudioFormat.CHANNEL_OUT_STEREO)
+                            .build())
+                    .setTransferMode(AudioTrack.MODE_STATIC)
+                    .setBufferSizeInBytes(pcm.length * 2)
+                    .build();
+            track.write(pcm, 0, pcm.length);
+            track.play();
+            return true;
+        } catch (IllegalStateException | IllegalArgumentException | UnsupportedOperationException e) {
+            stopTrack();
+            return false;
+        }
     }
 
     private void stopTrack() {
@@ -145,6 +183,7 @@ public class MainActivity extends AppCompatActivity {
 
     @Override
     protected void onPause() {
+        repeat.removeCallbacksAndMessages(null);
         stopTrack();
         if (adView != null) adView.pause();
         super.onPause();
