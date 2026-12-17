@@ -139,3 +139,20 @@ Follow-up scheduled in the session for Dec 14 09:30 local to try again.
   the certificate upload is an owner step: Claude does not upload .pem through the browser).
 - Owner (Dec 15, 23:55): "please update the app when wish finds you" -> when the Wish relay with the remake arrives, build it and publish it as an update.
 - Other sessions' unmerged branches seen: claude/jolly-wozniak-2wvfg0 (Speaker Test 1.3), claude/jolly-wozniak-0hrxae (Teeth Brushing Timer 1.3).
+
+## Dec 17 – maintenance run
+- Updates sent for review: Teeth Brushing Timer 1.3 (code 4) and Speaker Test Left Right 1.3 (code 4). Both came from other sessions'
+  branches (jolly-wozniak-0hrxae, -2wvfg0), merged into main; batch6 run 50051277143 (unit tests + bundles) and emulator run 50051280353
+  green, no crash. Signed: up/aab/teethtimer-v4.aab, up/aab/speakertest-v4.aab. batch6 now runs each module's unit tests.
+- The weekly limit on new apps no longer blocked on Dec 17 (4 days after Dec 13). Created, fully set up and SENT FOR REVIEW (29 changes each):
+  Red Light Screen 4976307586314002937 (com.suit.redlightscreen), eSIM Checker 4975749931120644912, 64 Bit Checker 4973426893176406755.
+  Category Tools, contact gigimooshi2@gmail.com, 178 countries, 17 translations, ads = yes, ad ID = yes (advertising), audience 18+,
+  IARC all "no", data safety from up/data_safety.csv, release 1 (1.0).
+  The two scheduled tasks for Dec 21 (trig_01N8MRELdL1T4yCLhNVSJ9vs, trig_01GZrgmB5VPmAaxrm6q27hbE) are now redundant: nothing left for them to do.
+- If a release form is left before the bundle finishes processing, the bundle is not attached: reopen releases/1/prepare and use
+  "הוספה מהספרייה" (add from library), tick the bundle, "הוספה לגרסה".
+- Countries tab on a new app: tracks/production?tab=countryAvailability -> "הוספה של מדינות / אזורים" -> first checkbox (select all) -> "שמירה".
+- Play app list on Dec 17: 33 apps. 26 in production; drafts never published: Analog Clock with Seconds and Flip Clock with Seconds
+  (owner decided to skip), Timer with Seconds, Moon Phase Today, Hebrew Date Today (reason not recorded: ask before publishing);
+  removed: Simple Flashlight (update waiting for the new upload key, valid from Dec 18 00:39), Star Catcher.
+- Maya research for all 26 live apps: store/research/maya-ad-research-dec17.md.
