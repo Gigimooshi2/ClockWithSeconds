@@ -19,8 +19,7 @@ jobs:
         with: { gradle-version: "8.14.3" }
       - name: Build
         run: |
-          T=""; for m in ${{ inputs.mods }}; do T="$T :$m:assembleDebug :$m:bundleRelease"; done
-          case " ${{ inputs.mods }} " in *" flashlight "*) T="$T :flashlight:testDebugUnitTest";; esac
+          T=""; for m in ${{ inputs.mods }}; do T="$T :$m:assembleDebug :$m:bundleRelease :$m:testDebugUnitTest"; done
           gradle $T ${{ inputs.props }}
       - name: Print the unsigned bundles into the log (base64)
         run: |
