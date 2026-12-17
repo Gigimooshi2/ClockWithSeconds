@@ -175,3 +175,10 @@ Follow-up scheduled in the session for Dec 14 09:30 local to try again.
 - App content "needs attention" tab checked for 11 apps (Clock with Seconds, Simple Flashlight, Speaker Test, Teeth Brushing Timer, Military Time, Medical ID, Headphone Alarm, Extra Dim, Bingo Caller, Stopwatch, Weather Near Me): nothing pending (so no trader-status declaration waiting there).
 - 16 KB page size: all 34 signed bundles in the workspace contain 0 native .so libraries.
 - Comparable accounts (AppBrain, Dec 17): Multi Purpose Calculators 235 apps since Aug 2024; ToolToolNam about 130 apps since Jan 2021; LemonClip 23 apps since 2012; Techno Coders 27 apps since 2022; KTW Apps 13 since 2018; Toolkit 22 utility apps launched Nov 2026.
+
+## Dec 17 (18:30): owner decisions after the risk research
+
+- Medical ID: owner said "remove this app entirely". Unpublished in Play Console (Advanced settings -> App availability -> Unpublished, saved 18:3x). Not deleted (deletion is permanent; waiting for the owner's yes). The 18 description changes sent earlier today are still listed as in review. Module and kit stay in the repo.
+- Bingo Caller: "school" removed from the full description in English and the 17 translations; 18 changes sent for review.
+- New apps continue under the "no twins" rule.
+- Teeth Brushing Timer banner: owner doubts it is needed; left as is.

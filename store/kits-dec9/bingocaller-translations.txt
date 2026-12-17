@@ -11,7 +11,7 @@ Convierte tu teléfono en el cantador del bingo. Saca los números al azar, los 
 • Tablero completo con los números cantados iluminados, para comprobar un cartón
 • La partida se guarda si sales de la app
 
-Para partidas en familia, en la escuela o en el club con cartones de papel. En la app no hay dinero, premios ni apuestas. La voz usa la síntesis de voz del teléfono.
+Para partidas en familia o en el club con cartones de papel. En la app no hay dinero, premios ni apuestas. La voz usa la síntesis de voz del teléfono.
 
 Hecho por SUIT: una app, una tarea, bien hecha.
 
@@ -28,7 +28,7 @@ Transforme seu celular no cantador do bingo. Ele sorteia os números, lê em voz
 • Painel completo com os números cantados acesos, para conferir uma cartela
 • O jogo fica salvo se você sair do app
 
-Para jogos em família, na escola ou no clube com cartelas de papel. No app não há dinheiro, prêmios nem apostas. A voz usa a conversão de texto em fala do celular.
+Para jogos em família ou no clube com cartelas de papel. No app não há dinheiro, prêmios nem apostas. A voz usa a conversão de texto em fala do celular.
 
 Feito pela SUIT: um app, uma tarefa, bem feita.
 
@@ -45,7 +45,7 @@ Mach dein Handy zum Ausrufer für den Bingoabend. Die App zieht die Zahlen zufä
 • Komplette Tafel mit den gezogenen Zahlen, zum Prüfen eines Gewinnscheins
 • Das Spiel bleibt gespeichert, wenn du die App verlässt
 
-Für Spiele in Familie, Schule oder Verein mit Papierkarten. In der App gibt es kein Geld, keine Preise und kein Glücksspiel. Die Stimme nutzt die Sprachausgabe des Handys.
+Für Spiele in Familie oder Verein mit Papierkarten. In der App gibt es kein Geld, keine Preise und kein Glücksspiel. Die Stimme nutzt die Sprachausgabe des Handys.
 
 Von SUIT: eine App, eine Aufgabe, gut gemacht.
 
@@ -62,7 +62,7 @@ Full description:
 • Полное табло с названными номерами для проверки карточки
 • Игра сохраняется, если выйти из приложения
 
-Для игр в семье, школе или клубе с бумажными карточками. В приложении нет денег, призов и азартных игр. Голос использует синтез речи телефона.
+Для игр в семье или клубе с бумажными карточками. В приложении нет денег, призов и азартных игр. Голос использует синтез речи телефона.
 
 Сделано SUIT: одно приложение — одна задача.
 
@@ -79,7 +79,7 @@ Full description:
 • לוח מלא עם המספרים שהוכרזו, לבדיקת כרטיס זוכה
 • המשחק נשמר אם יוצאים מהאפליקציה
 
-למשחקים במשפחה, בבית הספר או במועדון עם כרטיסי נייר. באפליקציה אין כסף, אין פרסים ואין הימורים. הקול משתמש בהקראת הטקסט של הטלפון.
+למשחקים במשפחה או במועדון עם כרטיסי נייר. באפליקציה אין כסף, אין פרסים ואין הימורים. הקול משתמש בהקראת הטקסט של הטלפון.
 
 נוצר על ידי SUIT: אפליקציה אחת, משימה אחת, עשויה היטב.
 
@@ -96,7 +96,7 @@ Trasforma il telefono nel banditore della serata bingo. Estrae i numeri a caso, 
 • Tabellone completo con i numeri chiamati accesi, per controllare una cartella
 • La partita resta salvata se esci dall'app
 
-Per partite in famiglia, a scuola o al circolo con cartelle di carta. Nell'app non ci sono soldi, premi né scommesse. La voce usa la sintesi vocale del telefono.
+Per partite in famiglia o al circolo con cartelle di carta. Nell'app non ci sono soldi, premi né scommesse. La voce usa la sintesi vocale del telefono.
 
 Creata da SUIT: un'app, un compito, fatto bene.
 
@@ -113,7 +113,7 @@ Telefonunuzu tombala gecesinin çekicisine dönüştürün. Sayıları rastgele 
 • Çekilen sayıların yandığı tam tablo, kazanan kartı kontrol için
 • Uygulamadan çıkarsanız oyun kaydedilir
 
-Aile, okul ve kulüp oyunlarında kâğıt kartlarla kullanmak içindir. Uygulamada para, ödül veya kumar yoktur. Ses, telefonun metin okuma özelliğini kullanır.
+Aile ve kulüp oyunlarında kâğıt kartlarla kullanmak içindir. Uygulamada para, ödül veya kumar yoktur. Ses, telefonun metin okuma özelliğini kullanır.
 
 SUIT tarafından: tek uygulama, tek iş, iyi yapılmış.
 
@@ -130,7 +130,7 @@ Jadikan ponsel Anda pemanggil angka di malam bingo. Aplikasi mengundi angka seca
 • Papan lengkap dengan angka yang sudah dipanggil, untuk memeriksa kartu pemenang
 • Permainan tersimpan jika Anda keluar dari aplikasi
 
-Untuk permainan keluarga, sekolah, atau komunitas dengan kartu kertas. Tidak ada uang, hadiah, atau judi di dalam aplikasi. Suara memakai fitur text-to-speech ponsel.
+Untuk permainan keluarga atau komunitas dengan kartu kertas. Tidak ada uang, hadiah, atau judi di dalam aplikasi. Suara memakai fitur text-to-speech ponsel.
 
 Dibuat oleh SUIT: satu aplikasi, satu tugas, dikerjakan dengan baik.
 
@@ -147,7 +147,7 @@ Full description:
 • لوحة كاملة تضيء الأرقام التي نودي بها، للتحقق من البطاقة الفائزة
 • تُحفظ اللعبة إذا خرجت من التطبيق
 
-لألعاب العائلة والمدرسة والنادي ببطاقات ورقية. لا يوجد في التطبيق مال ولا جوائز ولا مقامرة. يستخدم الصوت خاصية تحويل النص إلى كلام في هاتفك.
+لألعاب العائلة والنادي ببطاقات ورقية. لا يوجد في التطبيق مال ولا جوائز ولا مقامرة. يستخدم الصوت خاصية تحويل النص إلى كلام في هاتفك.
 
 من SUIT: تطبيق واحد، مهمة واحدة، بإتقان.
 
@@ -164,7 +164,7 @@ Full description:
 • 出た番号が光るボードで、ビンゴの確認も簡単
 • アプリを閉じてもゲームを保存
 
-家族、学校、サークルなどで紙のカードを使って遊ぶためのアプリです。アプリ内にお金、賞品、ギャンブルの要素はありません。音声は端末の読み上げ機能を使います。
+家族やサークルなどで紙のカードを使って遊ぶためのアプリです。アプリ内にお金、賞品、ギャンブルの要素はありません。音声は端末の読み上げ機能を使います。
 
 SUIT製：ひとつのアプリに、ひとつの機能。
 
@@ -181,7 +181,7 @@ Full description:
 • 나온 번호가 켜지는 전체 보드로 당첨 카드를 확인
 • 앱을 나가도 게임이 저장됩니다
 
-가족, 학교, 동호회에서 종이 카드로 즐기는 게임용입니다. 앱에는 돈, 상품, 도박 요소가 없습니다. 음성은 휴대폰의 텍스트 음성 변환을 사용합니다.
+가족, 동호회에서 종이 카드로 즐기는 게임용입니다. 앱에는 돈, 상품, 도박 요소가 없습니다. 음성은 휴대폰의 텍스트 음성 변환을 사용합니다.
 
 SUIT 제작: 앱 하나, 기능 하나, 제대로.
 
@@ -198,7 +198,7 @@ Zamień telefon w prowadzącego wieczór bingo. Aplikacja losuje liczby, czyta j
 • Pełna tablica z podświetlonymi liczbami, do sprawdzenia zwycięskiej karty
 • Gra zapisuje się po wyjściu z aplikacji
 
-Do gier rodzinnych, szkolnych i klubowych z papierowymi kartami. W aplikacji nie ma pieniędzy, nagród ani hazardu. Głos korzysta z syntezatora mowy telefonu.
+Do gier rodzinnych i klubowych z papierowymi kartami. W aplikacji nie ma pieniędzy, nagród ani hazardu. Głos korzysta z syntezatora mowy telefonu.
 
 Od SUIT: jedna aplikacja, jedno zadanie, dobrze zrobione.
 
@@ -215,7 +215,7 @@ Maak van je telefoon de omroeper van de bingoavond. De app trekt de nummers will
 • Volledig bord met de getrokken nummers, om een winnende kaart te controleren
 • Het spel wordt bewaard als je de app verlaat
 
-Voor spellen thuis, op school of bij de vereniging met papieren kaarten. In de app zit geen geld, geen prijzen en geen gokken. De stem gebruikt de tekst-naar-spraak van je telefoon.
+Voor spellen thuis of bij de vereniging met papieren kaarten. In de app zit geen geld, geen prijzen en geen gokken. De stem gebruikt de tekst-naar-spraak van je telefoon.
 
 Gemaakt door SUIT: één app, één taak, goed gedaan.
 
@@ -232,7 +232,7 @@ Transformă telefonul în crainicul serii de bingo. Aplicația extrage numerele 
 • Tablă completă cu numerele strigate, pentru verificarea unui bilet câștigător
 • Jocul se salvează dacă ieși din aplicație
 
-Pentru jocuri în familie, la școală sau la club, cu bilete de hârtie. În aplicație nu există bani, premii sau jocuri de noroc. Vocea folosește funcția de citire a textului din telefon.
+Pentru jocuri în familie sau la club, cu bilete de hârtie. În aplicație nu există bani, premii sau jocuri de noroc. Vocea folosește funcția de citire a textului din telefon.
 
 Creat de SUIT: o aplicație, o sarcină, bine făcută.
 
@@ -249,7 +249,7 @@ Full description:
 • กระดานครบทุกเลขที่ไฮไลต์เลขที่ขานแล้ว ใช้ตรวจบัตรที่บิงโก
 • บันทึกเกมไว้เมื่อออกจากแอป
 
-สำหรับเล่นในครอบครัว โรงเรียน หรือชมรมด้วยบัตรกระดาษ ในแอปไม่มีเงิน ของรางวัล หรือการพนัน เสียงใช้ระบบอ่านออกเสียงของมือถือ
+สำหรับเล่นในครอบครัวหรือชมรมด้วยบัตรกระดาษ ในแอปไม่มีเงิน ของรางวัล หรือการพนัน เสียงใช้ระบบอ่านออกเสียงของมือถือ
 
 สร้างโดย SUIT: หนึ่งแอป หนึ่งหน้าที่ ทำได้ดี
 
@@ -266,7 +266,7 @@ Full description:
 • Повне табло з названими номерами для перевірки картки
 • Гра зберігається, якщо вийти із застосунку
 
-Для ігор у родині, школі чи клубі з паперовими картками. У застосунку немає грошей, призів та азартних ігор. Голос використовує синтез мовлення телефона.
+Для ігор у родині чи клубі з паперовими картками. У застосунку немає грошей, призів та азартних ігор. Голос використовує синтез мовлення телефона.
 
 Створено SUIT: один застосунок — одне завдання.
 
@@ -283,6 +283,6 @@ Biến điện thoại thành người gọi số cho buổi chơi bingo. Ứng 
 • Bảng đầy đủ làm sáng các số đã gọi, để kiểm tra vé trúng
 • Ván chơi được lưu nếu bạn thoát ứng dụng
 
-Dành cho các buổi chơi trong gia đình, trường học, câu lạc bộ với vé giấy. Ứng dụng không có tiền, giải thưởng hay cờ bạc. Giọng đọc dùng tính năng chuyển văn bản thành giọng nói của điện thoại.
+Dành cho các buổi chơi trong gia đình, câu lạc bộ với vé giấy. Ứng dụng không có tiền, giải thưởng hay cờ bạc. Giọng đọc dùng tính năng chuyển văn bản thành giọng nói của điện thoại.
 
 Do SUIT phát triển: một ứng dụng, một việc, làm thật tốt.
