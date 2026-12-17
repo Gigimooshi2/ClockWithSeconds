@@ -52,3 +52,24 @@ Her statement: only the Military Time US cost is measured (20 installs / 62.22 I
   stop after 5 days if under 10 installs or above 1.50 ILS per install. Not created; the owner told Maya at 14:07 to keep things as they are.
 - Claude's ranking is in the "Ad research" tab of the App Ideas sheet (rev 31): Days Between Dates, Clock with Seconds, Tola Gram Converter,
   Invisible Character, WiFi QR Code Generator. Same five as Maya's.
+
+## Dec 17 (evening): Clock with Seconds test in India started
+
+Nadav: "Okay let's add for clock and ask Maya for clock yeah".
+
+- Google Ads: new install conversion action for Clock with Seconds (Google Play installs, primary, Downloads goal now has 2 primary actions).
+- Maya created campaign "App installs - Clock with Seconds - India", id 24647741914: India only, English, 15 ILS a day, bidding on install volume (all users), ad group "Clock with Seconds - General". Created paused (card approved 17:38), activated (card approved 17:42).
+- Maya's card cannot set an end date; end date set by hand in the campaign settings: 30 Dec 2026 (17-30 Dec = 14 days, at most about 210 ILS).
+- Ad text (Maya): headlines "Clock with Seconds", "Exact Time, to the Second", "Simple Clock App", "Never Miss a Second"; three descriptions.
+- Stop rule: after 5 days, under 10 installs or above 1.50 ILS per install -> pause. Keep under 0.50 ILS after 100 installs.
+- US Military Time campaign unchanged at 20 ILS a day.
+
+## Dec 17 (evening): Hindi for Clock with Seconds
+
+- App 7.2 (code 11): values-hi/strings.xml + "hi" in resourceConfigurations. batch6 run 50088532558 green, API 26 and 34, Hindi screen and menu checked on API 34, no crash. Signed, uploaded as production release 11 (7.2), notes en-US + hi-IN.
+- Store page: a Hindi (hi-IN) page already existed with old machine-translated 2018 text. Replaced:
+  - old title: सेकंड वाली घड़ी
+  - old short: घंटे, मिनट और सेकंड वाली साधारण घड़ी.
+  - old full: उन लोगों के लिए साधारण घड़ी जिन्हें हमें सटीक दूसरे अनुभव का अनुभव करने की आवश्यकता है, आपकी घड़ी पर आपके फ़ोन के समान सटीक समय सेट करने के लिए बढ़िया!
+  - new title: Clock with Seconds: सेकंड घड़ी (30 chars); new short and full: translation of the current English page (my own translation, no native check).
+- Sent for review together: 4 changes (release + 3 Hindi page texts), status "in review".
