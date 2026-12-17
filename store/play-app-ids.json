@@ -178,5 +178,6 @@
   ],
   "waiting": "Simple Flashlight 6.0: upload key valid from Dec 18 00:39"
  },
- "status_2026-12-17b": "medicalid UNPUBLISHED on owner's request (not deleted). bingocaller description without 'school' in review. clock with seconds 7.2 (Hindi) + Hindi page (title in Hindi only) in review."
+ "status_2026-12-17b": "medicalid UNPUBLISHED on owner's request (not deleted). bingocaller description without 'school' in review. clock with seconds 7.2 (Hindi) + Hindi page (title in Hindi only) in review.",
+ "status_2026-12-17c": "medicalid DELETED from Play on owner's request (restorable until 2026-12-24; package com.suit.medicalid not reusable afterwards)."
 }
