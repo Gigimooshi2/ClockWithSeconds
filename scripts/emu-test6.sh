@@ -171,4 +171,16 @@ adb shell cmd locale set-app-locales $P --locales en >/dev/null 2>&1
 crashcheck $P
 fi
 
+# ---------- Clock with Seconds: Hindi (added Dec 17) ----------
+if want app; then
+P=com.ClockwithSeconds.gigim.basicclockwithseconds
+run_app app $P; shot cl_1_english; ui_texts 6
+adb shell cmd locale set-app-locales $P --locales hi-IN >/dev/null 2>&1
+adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5
+shot cl_2_hindi; ui_texts 6
+adb shell input keyevent 82; sleep 2; shot cl_3_hindi_menu; ui_texts 6; adb shell input keyevent 4
+adb shell cmd locale set-app-locales $P --locales "" >/dev/null 2>&1
+crashcheck $P
+fi
+
 cat $REPORT
