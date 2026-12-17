@@ -159,5 +159,14 @@
  },
  "status_2026-12-15": {
   "flashlight": "Remake 2.0 is module flashlight on branch claude/jolly-wozniak-9fzrfk (not merged). Old listing: Simple Flashlight, com.SimpleFlashLight.gigim.SimpleFlashLight, removed by Google 15 Apr 2024. Unsigned bundles for the old and for a new package are in test-app apps/flashlight/. Not signed, not uploaded: see store/flashlight-play-notes.md."
+ },
+ "apps_dec17": {
+  "redlight": "4976307586314002937",
+  "esimchecker": "4975749931120644912",
+  "bit64checker": "4973426893176406755"
+ },
+ "status_2026-12-17": {
+  "created": "Red Light Screen, eSIM Checker, 64 Bit Checker created on Play on Dec 17 (the weekly limit no longer blocked)",
+  "updates_in_review": "Teeth Brushing Timer 1.3 (code 4), Speaker Test Left Right 1.3 (code 4) sent for review Dec 17"
  }
 }
