@@ -156,3 +156,14 @@ Follow-up scheduled in the session for Dec 14 09:30 local to try again.
   (owner decided to skip), Timer with Seconds, Moon Phase Today, Hebrew Date Today (reason not recorded: ask before publishing);
   removed: Simple Flashlight (update waiting for the new upload key, valid from Dec 18 00:39), Star Catcher.
 - Maya research for all 26 live apps: store/research/maya-ad-research-dec17.md.
+
+## Dec 17 (17:10-17:40) – the three Dec 1 drafts published (owner: "feel free to publish things, that's a part of maintenance")
+- Timer with Seconds 4975063011776842384, Moon Phase Today 4975226469780731931, Hebrew Date Today 4972071611778233899: SENT FOR REVIEW
+  (12 changes each). Analog Clock and Flip Clock stay unpublished (owner's earlier decision to skip them).
+- What had been missing since Dec 1: only the last step of the store listing (page 2 of the listing form: AI-label answer + "שמירה").
+  Content rating, declarations, countries (178) and a draft release were already there.
+- The draft releases held the Dec 1 build 1 (1.0). Replaced by today's build of main, 3 (1.2) (batch6 run 50084596587, unit tests + bundles
+  green; emulator run 50051280353 of the same code green): up/aab/timer-v3.aab, moonphase-v3.aab, hebrewdate-v3.aab. In the release form:
+  upload the new bundle, then row "1 (1.0)" -> more_vert -> "הסרה של app bundle" -> "הסרה", set the release name to "3 (1.2)".
+- These three listings are English only (no translations imported), unlike the Dec 13+ apps.
+- scripts/dec17-tools/play-helper.js is the page helper used today (set in localStorage as suitH, eval per call, removed at the end).
